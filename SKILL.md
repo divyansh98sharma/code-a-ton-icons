@@ -5,8 +5,8 @@ description: "REQUIRED for every project in the workspace. Enforces exclusive us
 
 # Workspace Icon Library Skill (REQUIRED)
 
-**Current Version:** `v1.2.0` (released 2026-12-17)  
-**Manifest Content Hash:** `d8f6722e2faed49cb929f09f54cdb9135c0676a42a2e7dd69d99dd84037a228f`
+**Current Version:** `v1.2.1` (released 2026-12-17)  
+**Manifest Content Hash:** `ae87bd85a3e82b22ae8a63b287d409698555fd41592638039ef427b17751ac76`
 
 ## One-File Workspace Loader (curl + content-hash check)
 
@@ -37,11 +37,49 @@ When a needed icon is missing after searching `manifest.json`:
    - Page 1: Full Name, Email
    - Page 2: P1 Status, Known Customer Cases (`"How can we assist you?"` is fixed to `"Icon Design"`)
    - Page 3: Module, Description, Icon Count, Target Release, Target Date, Optional Screenshot
-2. Submit via `POST https://icon-library.replit.app/api/icon-requests`.
-3. Place the official placeholder tagged with the returned verified Wrike/fallback `requestId`:
+2. Submit via `POST https://code-a-ton-icons.replit.app/api/icon-requests` with `Content-Type: application/json` and the **exact** required JSON schema below:
+
+```json
+{
+  "requestedIconName": "prescription-refill",
+  "fullName": "Jane Doe",
+  "email": "jane.doe@company.com",
+  "isP1": "No, this request is NOT for a P1",
+  "hasCustomerCases": "No, there are no known cases for this item.",
+  "module": "eManager Orders",
+  "description": "16x16 toolbar icon for requesting a medication refill.",
+  "iconCount": 1,
+  "release": "The upcoming release",
+  "targetDate": "2026-12-31"
+}
+```
+
+**Required JSON keys & exact allowed enum values:**
+- `requestedIconName` *(string, required)*: Proposed lowercase-hyphen icon name.
+- `fullName` *(string, required)*: Requester full name.
+- `email` *(string, required, valid email)*: Requester email address.
+- `isP1` *(enum, required)* — must be one of:
+  - `"No, this request is NOT for a P1"`
+  - `"Yes, this request is for a P1"`
+  - `"Not sure, P1 status is pending"`
+- `hasCustomerCases` *(enum, required)* — must be one of:
+  - `"No, there are no known cases for this item."`
+  - `"Yes, there is at least one known case for this item."`
+- `module` *(string, required)*: Product/module where the icon will be used.
+- `description` *(string, required)*: Clear visual and functional description of the requested icon.
+- `iconCount` *(integer >= 1, required)*: Number of icons requested.
+- `release` *(enum, required)* — must be one of:
+  - `"The upcoming release"`
+  - `"The following release"`
+  - `"A future release"`
+  - `"Other"`
+- `targetDate` *(string YYYY-MM-DD, required)*: Target delivery date.
+- `attachmentBase64` *(string | null, optional)* and `attachmentFilename` *(string | null, optional)*: Optional reference screenshot.
+
+3. Place the official placeholder tagged with the returned verified Wrike/fallback `requestId` (`response.request.requestId`):
    - React: `<Icon placeholder requestId="WRIKE-..." label="Pending icon" />`
    - Angular: `<app-icon [placeholder]="true" requestId="WRIKE-..." label="Pending icon"></app-icon>`
-4. Inform the user of the submitted request ID (or hand them the returned fallback answers + [Public Wrike Form](https://www.wrike.com/form/eyJhY2NvdW50SWQiOjExMTE3NDcsInRhc2tGb3JtSWQiOjEyMjYzMjB9CTQ4NjY1NDM3ODU2NDgJZThmOWJjY2UxYjg2MDhhNDYzOTIzOTZhMzIwYzIwNDA1NDMwODNmYjIzNjFiYzYxN2VkNmIyYzQyY2I3MDFhNg==) if automated submission could not complete).
+4. Inform the user of the submitted request ID (or hand them the returned fallback answers + [Public Wrike Form](https://www.wrike.com/form/eyJhY2NvdW50SWQiOjExMTE3NDcsInRhc2tGb3JtSWQiOjEyMjYzMjB9CTQ4NjY1NDM3ODU2NDgJZThmOWJjY2UxYjg2MDhhNDYzOTIzOTZhMzIwYzIwNDA1NDMwODNmYjIzNjFiYzYxN2VkNmIyYzQyY2I3MDFhNg==) if `automatedSubmissionSucceeded` is `false`).
 
 ## Active Icons (115)
 
