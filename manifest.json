@@ -1,111 +1,896 @@
 {
-  "version": "1.1.0",
-  "releasedAt": "2026-12-17T01:36:49.152Z",
-  "contentHash": "324f0fcaa19cbe29961581522152941c9f1a439587f83fbc3849326d63e7d3e2",
+  "version": "1.2.0",
+  "releasedAt": "2026-12-17T09:23:15.128Z",
+  "contentHash": "d8f6722e2faed49cb929f09f54cdb9135c0676a42a2e7dd69d99dd84037a228f",
   "activeIcons": [
     {
-      "name": "alert-warning",
+      "name": "accessible",
       "keywords": [
-        "alert",
-        "warning",
-        "caution",
-        "triangle"
+        "accessible"
       ],
-      "sha256": "8d49f80720defd72106346e1759bc660d5e7212520de2f3fe0410e1dc448de5e"
+      "sha256": "79bade5be78bd5b36f58ab7feba71e196d99ded6d3d1474785475ce199ac91ef"
     },
     {
-      "name": "check-circle",
+      "name": "account-balance",
       "keywords": [
-        "check",
-        "success",
-        "valid",
-        "complete"
+        "account",
+        "balance"
       ],
-      "sha256": "935501c405126bc0d720abf7488ccad73b88e1b4181eda763dd2e9d661f238d7"
+      "sha256": "287cdd34be6abae0a65d213d6a41b2e51d839430d526e9d8f373e9dba6df0976"
     },
     {
-      "name": "close-x",
+      "name": "account-balance-wallet",
       "keywords": [
-        "close",
-        "dismiss",
-        "cancel",
-        "remove"
+        "account",
+        "balance",
+        "wallet"
       ],
-      "sha256": "b094b098ddd869de028dc6cee28b18f69f6571e96a59c42c69f135e9c0b35ec0"
+      "sha256": "62d4dd5e557bbe753ea0f0e47a32d670dfc69119e9616e27ae41478de0eaa8ce"
     },
     {
-      "name": "download-tray",
+      "name": "account-box",
       "keywords": [
-        "download",
-        "export",
-        "save",
-        "file"
+        "account",
+        "box"
       ],
-      "sha256": "ea357694719d97619ce47c1d036a7bf8754392121294acfb0be07ccced3796c4"
+      "sha256": "7324103dc511e9959696089d74ddf97b5a2151088aa2b5bf9204f6ee82eb2f6b"
     },
     {
-      "name": "edit-pencil",
+      "name": "account-circle",
       "keywords": [
-        "edit",
-        "pencil",
-        "modify",
-        "rename"
+        "account",
+        "circle"
       ],
-      "sha256": "67287a04183b73a1a70c4cbdb532764e84c5a13efffc690fac5dfd523aac0eec"
+      "sha256": "30e027ac7e2a47e5b9c8b8c490e3f6c63831e53084d3e6b75bc8606df2f62795"
     },
     {
-      "name": "filter-funnel",
+      "name": "aco",
       "keywords": [
-        "filter",
-        "funnel",
-        "sort",
-        "refine"
+        "aco"
       ],
-      "sha256": "eeca1d3a8b55a52f933ba97e555f46d64890fce7dd833c24c93da50530aa2039"
+      "sha256": "1f9d661f35ca17db0f1a787a35397bed826bd9ee218116af6d47fbd3199d003c"
     },
     {
-      "name": "info-circle",
+      "name": "add-alert",
       "keywords": [
-        "info",
-        "help",
-        "details",
-        "tooltip"
+        "add",
+        "alert"
       ],
-      "sha256": "3b7a77e65364608a983a751e9fc4abb31f93ed7b091581bf5e08d273acc7825d"
+      "sha256": "6bd2e798986bc242200f6975515dffe5707efd98d4e2369aba58e40529859d77"
     },
     {
-      "name": "search-magnifier",
+      "name": "add-card",
       "keywords": [
-        "search",
-        "find",
-        "lookup",
-        "magnifier"
+        "add",
+        "card"
       ],
-      "sha256": "13f057e97cfcd46c28198f38f52b504c12b729063222bb5bf692fb0484602e45"
+      "sha256": "fe103849c0fd4dc4fc908ce7f005c8ace6595c6fd5a50a0b5babdabf064c4e53"
     },
     {
-      "name": "settings-gear",
+      "name": "add-link",
       "keywords": [
-        "settings",
-        "gear",
-        "config",
-        "preferences"
+        "add",
+        "link"
       ],
-      "sha256": "75ebbf3c593d13e56034073887b9fcf5d5e25a5e97efbafcf0ce972658a6c454"
+      "sha256": "66610d3b24edb662d3fc5d2b5994e4d9451749254ae91ddff14600057e00e67d"
     },
     {
-      "name": "sync-refresh",
+      "name": "add-notes",
       "keywords": [
-        "sync",
-        "refresh",
-        "reload",
-        "figma"
+        "add",
+        "notes"
       ],
-      "sha256": "542233c9837f7c6d8ad87f6d5a0b8aecabf25b26a52c16a0cbc3a9fc0c7b8ec4"
+      "sha256": "bdc76242fb704d3b42c6279da1613651ba6e68185427e304fc34030557db9e6f"
+    },
+    {
+      "name": "admin-panel-settings",
+      "keywords": [
+        "admin",
+        "panel",
+        "settings"
+      ],
+      "sha256": "e946d20813801f0eafeb523874d46103dc35f5bbcc1660045c8b3b2122b95459"
+    },
+    {
+      "name": "ai-icon",
+      "keywords": [
+        "ai",
+        "icon"
+      ],
+      "sha256": "8dd0a494a413251e48c80fb50c3f128f6e7d798ca8e7856fc49d4961fe3fac95"
+    },
+    {
+      "name": "allergies",
+      "keywords": [
+        "allergies"
+      ],
+      "sha256": "bbfa62dd1d0953e0fa797fc2a9776252ef0b8ba0d26e74dbc2de386370fc6c8a"
+    },
+    {
+      "name": "assessment",
+      "keywords": [
+        "assessment"
+      ],
+      "sha256": "03c146793d360ffb5af8d04e501eed249ad709b437baef87deda3ee7c20b1c39"
+    },
+    {
+      "name": "attach-pages-to-patients",
+      "keywords": [
+        "attach",
+        "pages",
+        "patients",
+        "to"
+      ],
+      "sha256": "90219ebae43d0576a0a04abaaf3084e1f025af63580de5223f875d889a40cad4"
+    },
+    {
+      "name": "bh",
+      "keywords": [
+        "bh"
+      ],
+      "sha256": "bc059cb5696681976953a4fb1b1518b056a6fb829bb383cf193919c85af7e720"
+    },
+    {
+      "name": "billing",
+      "keywords": [
+        "billing"
+      ],
+      "sha256": "7a96727d606dba97181eea6d9738137ddd53d1fe15f9d9df8ef85cc043e39446"
+    },
+    {
+      "name": "blood-vessel",
+      "keywords": [
+        "blood",
+        "vessel"
+      ],
+      "sha256": "64f1751aa63699922f0e6ee9749c9ad77cf8074d29b06fa42cf04866e2381f03"
+    },
+    {
+      "name": "camera",
+      "keywords": [
+        "camera"
+      ],
+      "sha256": "c882adc28cf994c99a6813f371d792b673028cf813fd9c55a0814df059957af6"
+    },
+    {
+      "name": "carry-forward",
+      "keywords": [
+        "carry",
+        "forward"
+      ],
+      "sha256": "b595725bdc5fffb97351af90d735c06ae207d9718e13f7454be08cbbd2732db8"
+    },
+    {
+      "name": "chief-compliant",
+      "keywords": [
+        "chief",
+        "compliant"
+      ],
+      "sha256": "0e6cae91e4be4ee327f8ea66290cae4ab6c5b419df287a1a417eb119334a960b"
+    },
+    {
+      "name": "clr",
+      "keywords": [
+        "clr"
+      ],
+      "sha256": "7c2e5de992a99f0bb04e71c5f43dbbce8ea1bbfe5a1c3facf26d6bb122bc456b"
+    },
+    {
+      "name": "compare",
+      "keywords": [
+        "compare"
+      ],
+      "sha256": "b7243df92a6da0cb3279c1008adb0807066aeadfd767f68d0c8e4441800dea82"
+    },
+    {
+      "name": "concurrency",
+      "keywords": [
+        "concurrency"
+      ],
+      "sha256": "e954c958bd41d532ed101662bded73fc9bfb58cf8da45531014965f768f43c81"
+    },
+    {
+      "name": "confirmation-toast",
+      "keywords": [
+        "confirmation",
+        "toast"
+      ],
+      "sha256": "05a94c0d4a559de0a06c7eb94cf4ac1904a7958ac4084d52c24d04556df0f9bd"
+    },
+    {
+      "name": "coupon",
+      "keywords": [
+        "coupon"
+      ],
+      "sha256": "43d704fade49a42b6472407611df550ad574e347594854287c29e37ac99dbb57"
+    },
+    {
+      "name": "create-new-folder",
+      "keywords": [
+        "create",
+        "folder",
+        "new"
+      ],
+      "sha256": "7af87406c70632950d5d08c0d7f94feff4f2d81c1c35f1615f41362dfefa5183"
+    },
+    {
+      "name": "current-medication",
+      "keywords": [
+        "current",
+        "medication"
+      ],
+      "sha256": "4ba4f1c94f176c6c5bdd677164d38ae560449f5e1ff79ad8f6bbf26d4fe98561"
+    },
+    {
+      "name": "dental-exam",
+      "keywords": [
+        "dental",
+        "exam"
+      ],
+      "sha256": "098f2060f7c3c4c807b1657d0eddd06569c06af154a88151862c04da9b43bfbc"
+    },
+    {
+      "name": "dental-history",
+      "keywords": [
+        "dental",
+        "history"
+      ],
+      "sha256": "41612330a50d9f78473bbab7905b3a58437d9b98d080a39892d3aad801cf7e7f"
+    },
+    {
+      "name": "dermatology",
+      "keywords": [
+        "dermatology"
+      ],
+      "sha256": "9ea7e85f5ec6f5b2083a86556e27474d220c90b956cef1dc442bcbb9d06f205e"
+    },
+    {
+      "name": "desktop-windows",
+      "keywords": [
+        "desktop",
+        "windows"
+      ],
+      "sha256": "634395f511c1ec597982123e76ac0c01e72eeea959f3a61ed1eec0de6c6990db"
+    },
+    {
+      "name": "diagnostic-images",
+      "keywords": [
+        "diagnostic",
+        "images"
+      ],
+      "sha256": "5e83a78bbaa0754e6e857a62d6bd94820e9349cd10c2b3486e149858878a0e03"
+    },
+    {
+      "name": "discharge",
+      "keywords": [
+        "discharge"
+      ],
+      "sha256": "4658def079feb240127be2ee198d646ed4b34a652da3bfd69635d30c2668c9d2"
+    },
+    {
+      "name": "dock",
+      "keywords": [
+        "dock"
+      ],
+      "sha256": "4ff709276102a8a68ea5843ffec57bef7c8c621ccf4289ff5a407005e1e0cb23"
+    },
+    {
+      "name": "document",
+      "keywords": [
+        "document"
+      ],
+      "sha256": "956c2ca755188ed9fa66fccd6e553de94f527adff22b67f633aacf3c01381b26"
+    },
+    {
+      "name": "document-scanner",
+      "keywords": [
+        "document",
+        "scanner"
+      ],
+      "sha256": "08f39b97cff3061116684fcfadc2926010d6b26c4a643b59cc93fdf163d45576"
+    },
+    {
+      "name": "drive-file-move",
+      "keywords": [
+        "drive",
+        "file",
+        "move"
+      ],
+      "sha256": "f54b09e84d9cf677d867133d02549811671c591abf587ccdfec96dfea9d9c7ae"
+    },
+    {
+      "name": "dummy",
+      "keywords": [
+        "dummy"
+      ],
+      "sha256": "66ac40f42e1285cef6646c21896c24c63492f7733e438263b249fb2fc2b8642b"
+    },
+    {
+      "name": "e-mar",
+      "keywords": [
+        "mar"
+      ],
+      "sha256": "b65d03f9c12f1a29426518fff4a74dc06cb7ad2f697637298fe83d3a9133dd0c"
+    },
+    {
+      "name": "eclinisense",
+      "keywords": [
+        "eclinisense"
+      ],
+      "sha256": "9f175381528cde45169f9bc7fc20de9af930ada1b324e7d916dbe0b296754327"
+    },
+    {
+      "name": "edd",
+      "keywords": [
+        "edd"
+      ],
+      "sha256": "abfd8b6148a5eb60c2dbe1131f1765aa0f6fe7a3a929548ffa17eed9a429a147"
+    },
+    {
+      "name": "edit-document",
+      "keywords": [
+        "document",
+        "edit"
+      ],
+      "sha256": "42058789ba8559f83b8396ddb59f6cebe2d97e686e54e8e3a41bb0dab939dfe4"
+    },
+    {
+      "name": "eva",
+      "keywords": [
+        "eva"
+      ],
+      "sha256": "bbb8e55d76ca7b4b84421b6b7d7e10cfbbb7ef0d0fbfc31290574bf36de65fa0"
+    },
+    {
+      "name": "external-donor",
+      "keywords": [
+        "donor",
+        "external"
+      ],
+      "sha256": "0259bd3b65a424f0152fcd51d5a11f83b2385d1fb983553c5cb205007076857d"
+    },
+    {
+      "name": "family-history",
+      "keywords": [
+        "family",
+        "history"
+      ],
+      "sha256": "e78f63faa7489304b34c4810a94da2261c8765fdf65e2fa9083c5e8fce09f836"
+    },
+    {
+      "name": "fax-back",
+      "keywords": [
+        "back",
+        "fax"
+      ],
+      "sha256": "6d4e127b37891ffe6d316e961f2389c0d18b275f9856f55172b8da91ca38cc69"
+    },
+    {
+      "name": "flowsheet",
+      "keywords": [
+        "flowsheet"
+      ],
+      "sha256": "6e3a2b116f059eaf0dd9b51d0d7e9b90faefe67103dff764fae6ef1034f7e6df"
+    },
+    {
+      "name": "form-a",
+      "keywords": [
+        "form"
+      ],
+      "sha256": "0880bd80a123815b3c3b9cbfc160aa3c36dbadda318daa001515f30cd2ca574d"
+    },
+    {
+      "name": "genetics",
+      "keywords": [
+        "genetics"
+      ],
+      "sha256": "343b0271543374d2d7178c54b903eee2af7a8f35370cc63df9e5b151819a7522"
+    },
+    {
+      "name": "hand-pointing",
+      "keywords": [
+        "hand",
+        "pointing"
+      ],
+      "sha256": "ad302f123dfa68a00673e8c0cbe3de589e463d47b3f37eda02f028022d5dd8e3"
+    },
+    {
+      "name": "healow-insights",
+      "keywords": [
+        "healow",
+        "insights"
+      ],
+      "sha256": "ba32b14a85d9f803a0d71ce42fbf6217b0e62e4b7b6ad969bcb3da5780153190"
+    },
+    {
+      "name": "homunculus",
+      "keywords": [
+        "homunculus"
+      ],
+      "sha256": "b9504581ac24eb0e96c49fbd43216b0b773db3626d11d0859922f617cba1f29b"
+    },
+    {
+      "name": "hourglass-top",
+      "keywords": [
+        "hourglass",
+        "top"
+      ],
+      "sha256": "af327700d5ccf741698ff8196aa4e20df0edb8a27bf6a1413b8b44ea05150014"
+    },
+    {
+      "name": "hpi",
+      "keywords": [
+        "hpi"
+      ],
+      "sha256": "1441643d3b710d98f839e905f27108cde72a14d071632647f2fbac231fb316e7"
+    },
+    {
+      "name": "image",
+      "keywords": [
+        "image"
+      ],
+      "sha256": "1388e80199acad0af5c77992447c1d15e6a797e41b3bd160a4777b970beaef7b"
+    },
+    {
+      "name": "immunization",
+      "keywords": [
+        "immunization"
+      ],
+      "sha256": "a72d921f6772c8f9e90b163a9ae363aec3fd04887c6a925fa1825b30a463c667"
+    },
+    {
+      "name": "implant",
+      "keywords": [
+        "implant"
+      ],
+      "sha256": "b6e2cad7eb5ae10092130285a9bbbf786450ad673215b62eeff728d43e03dfa3"
+    },
+    {
+      "name": "lab",
+      "keywords": [
+        "lab"
+      ],
+      "sha256": "a100c18c34a0198912bbef102c27882e89af284f299f3b138ef444653ab68a9a"
+    },
+    {
+      "name": "lab-report",
+      "keywords": [
+        "lab",
+        "report"
+      ],
+      "sha256": "c82f39b10a774ad186816b8a26bdfe078af66b7ab6ff987dd9fe0ae19e2c86ca"
+    },
+    {
+      "name": "lab-requisition",
+      "keywords": [
+        "lab",
+        "requisition"
+      ],
+      "sha256": "83cbbd19fb0868169dd33b4874a9b2f79596def8480535d7d03e71dc5f3e484d"
+    },
+    {
+      "name": "manage-account",
+      "keywords": [
+        "account",
+        "manage"
+      ],
+      "sha256": "02db0bc66e359ee32932ccc285bf4ea496a0dc332b4f6a74e2fdec2b92e2ca8f"
+    },
+    {
+      "name": "mobile",
+      "keywords": [
+        "mobile"
+      ],
+      "sha256": "558bd0ea9b38458d29cdad06b58813d829626729529dfcfc56951667cb06feb3"
+    },
+    {
+      "name": "ndc",
+      "keywords": [
+        "ndc"
+      ],
+      "sha256": "5e24af60c2715758a07f29f25d4fb2fec70aad2dcefe51862fb193f31550b20a"
+    },
+    {
+      "name": "not-confidential-user",
+      "keywords": [
+        "confidential",
+        "not",
+        "user"
+      ],
+      "sha256": "3e3ffc1d7c6150dd72783ca7efb7e6d1f4765620c560b7c9c1cc1e4e58a05447"
+    },
+    {
+      "name": "obgyn",
+      "keywords": [
+        "obgyn"
+      ],
+      "sha256": "b435337742911363170701db679457875fd26bf67375e139f20f737d744cffb8"
+    },
+    {
+      "name": "ocular-history",
+      "keywords": [
+        "history",
+        "ocular"
+      ],
+      "sha256": "dd9785d4e851ba0f067ab46d0cc7e0734e2a26b5d76dba9a6343e2ccb29dd198"
+    },
+    {
+      "name": "order-set",
+      "keywords": [
+        "order",
+        "set"
+      ],
+      "sha256": "a0181b35401c2aabbff7bc11eec2845567ea18084c53ff196384bcb305d631b2"
+    },
+    {
+      "name": "physical",
+      "keywords": [
+        "physical"
+      ],
+      "sha256": "a56c3a7b49466a8219d1a7ae4af54b0407dd505945231c1fe3798efd669407f8"
+    },
+    {
+      "name": "physical-examination",
+      "keywords": [
+        "examination",
+        "physical"
+      ],
+      "sha256": "288f84b7fd35fc718b0506b47570594734378ea01d32e675d04bf032146f2b86"
+    },
+    {
+      "name": "pin",
+      "keywords": [
+        "pin"
+      ],
+      "sha256": "d7f081a64339becd2f6d01918329a28f8d49a21d0c0bef794bf6b78dfec19ad0"
+    },
+    {
+      "name": "plans",
+      "keywords": [
+        "plans"
+      ],
+      "sha256": "3535eb6ed6e34db3cac099d5e543f5d01c1b29c0c2d1f6d5b7e4e187548f53d5"
+    },
+    {
+      "name": "post-partum",
+      "keywords": [
+        "partum",
+        "post"
+      ],
+      "sha256": "03c0e42b572d951de96541ebf6a98f6de8b9855814469282e3b9e24c6b3ce6af"
+    },
+    {
+      "name": "preg-list",
+      "keywords": [
+        "list",
+        "preg"
+      ],
+      "sha256": "d173da60c8c0e888d6b741ae36b14a806343d4d3bb56b6edda0709b5a6d7df76"
+    },
+    {
+      "name": "preventive-medicine",
+      "keywords": [
+        "medicine",
+        "preventive"
+      ],
+      "sha256": "9a1ff79c12e602b5fe790c6bc0725693fad2604b3d939e37744c6c84c84ad90f"
+    },
+    {
+      "name": "problem-list",
+      "keywords": [
+        "list",
+        "problem"
+      ],
+      "sha256": "8f7ddd8c281c991f7c4880aac07348803af8d5e8646f78c02835aef8bd6a299e"
+    },
+    {
+      "name": "procedure",
+      "keywords": [
+        "procedure"
+      ],
+      "sha256": "fb0a84120dee19445ed442bc3277bc2dd3c1119a6ef2aa43221da0046c9524e2"
+    },
+    {
+      "name": "progress-note-template",
+      "keywords": [
+        "note",
+        "progress",
+        "template"
+      ],
+      "sha256": "527eaeedd66881aadd11b9db1dc88b0678fe7997d398b2f5cb9b8d5a908a610c"
+    },
+    {
+      "name": "referral",
+      "keywords": [
+        "referral"
+      ],
+      "sha256": "3eb4da7e6ae0e080734252713f0820ae68d2702015df39d1633f7877e0beab70"
+    },
+    {
+      "name": "regular-examination",
+      "keywords": [
+        "examination",
+        "regular"
+      ],
+      "sha256": "ab9e18ee402faf9dad6582608e6effa9417724303d28a733817d90c1b403f7ef"
+    },
+    {
+      "name": "reorder",
+      "keywords": [
+        "reorder"
+      ],
+      "sha256": "525720f74e00002bdf5906bc897ed6379ff8162c97b56dd049b13d8a8f4ea296"
+    },
+    {
+      "name": "reorder-ascending",
+      "keywords": [
+        "ascending",
+        "reorder"
+      ],
+      "sha256": "6350f6847800220ac1661a7c692e819693b12c022939f0c6c55f0bdb24ca2026"
+    },
+    {
+      "name": "reorder-descending",
+      "keywords": [
+        "descending",
+        "reorder"
+      ],
+      "sha256": "a39ea6cc923bcc073b0f388e0d0d996a5aaf29fbe84df4819dde9054d258c2cc"
+    },
+    {
+      "name": "reply-all",
+      "keywords": [
+        "all",
+        "reply"
+      ],
+      "sha256": "3632eba9a8177b314a345b4356c44dadb9bb9ca18aac01179e8634ca296dc7a0"
+    },
+    {
+      "name": "restore-from-trash",
+      "keywords": [
+        "from",
+        "restore",
+        "trash"
+      ],
+      "sha256": "886cd00d39520c11e792f4423b07e178ed2d5c69b0a934367606a6f58ce90e45"
+    },
+    {
+      "name": "ros",
+      "keywords": [
+        "ros"
+      ],
+      "sha256": "ae2da2f02a226b716011c5213cd1f1f616a327067774c7919aa6b3521f95a5a7"
+    },
+    {
+      "name": "rx",
+      "keywords": [
+        "rx"
+      ],
+      "sha256": "dfeeea974f7130020358de9f2ad2d5441047a00c0f35b9e5866edf8dae738b33"
+    },
+    {
+      "name": "save",
+      "keywords": [
+        "save"
+      ],
+      "sha256": "9f734d4232e5904e1b9b24fe4ac7e77d585b247f5ae0bce22d573bb15dc79606"
+    },
+    {
+      "name": "screening",
+      "keywords": [
+        "screening"
+      ],
+      "sha256": "f1082c5e621769dac595e73759c183cabf515a8905e87d1128d7dff3ccc35bd2"
+    },
+    {
+      "name": "sell",
+      "keywords": [
+        "sell"
+      ],
+      "sha256": "3f1faee920c7ddafc3898538067fadd4fcc14f4dffbef1f178ad8fb0f7991d3c"
+    },
+    {
+      "name": "sentiment-dissatisfied",
+      "keywords": [
+        "dissatisfied",
+        "sentiment"
+      ],
+      "sha256": "728ff59ff77276eba78ded8f15659e7803436e8cfbbf2e8b04216edf8bc0b7a7"
+    },
+    {
+      "name": "sentiment-neutral",
+      "keywords": [
+        "neutral",
+        "sentiment"
+      ],
+      "sha256": "19d2923110b04f0b47541520b320306f4eb13c62a1d098d3921371636d43c3de"
+    },
+    {
+      "name": "sentiment-satisfied",
+      "keywords": [
+        "satisfied",
+        "sentiment"
+      ],
+      "sha256": "d0d56ab5a2018294926d612bc53ecd63bb7fa2ae8b4485e66385775218bac08e"
+    },
+    {
+      "name": "share",
+      "keywords": [
+        "share"
+      ],
+      "sha256": "f370f4f67bd83836de48e894b1340f2489177b8ba9eb59531d6e29cefb6d421f"
+    },
+    {
+      "name": "smart-forms",
+      "keywords": [
+        "forms",
+        "smart"
+      ],
+      "sha256": "24a979c3c2810c46a7ac80e3bf44a4b48d0f1b9a9da10f4ce76a57bd8d00cc4f"
+    },
+    {
+      "name": "sms",
+      "keywords": [
+        "sms"
+      ],
+      "sha256": "dfadfa1874f6f6d57ea6394d0a9e12eb80787793fa7aa92fa9953640578481a1"
+    },
+    {
+      "name": "snapshot",
+      "keywords": [
+        "snapshot"
+      ],
+      "sha256": "2d96f319da92f8e0f108c83af1fb5c8528dd33e0e55d221b84070a42983d3ee7"
+    },
+    {
+      "name": "social-history",
+      "keywords": [
+        "history",
+        "social"
+      ],
+      "sha256": "8e7579000e3fb0c0e29e79b2ebe8a5fbd6d27d2abee96dbed685b6c39e4e714b"
+    },
+    {
+      "name": "sort",
+      "keywords": [
+        "sort"
+      ],
+      "sha256": "40448fd8fc5f4fbdba629042e3cd2368f12e2ed059cc9e46ec51981f051f43f0"
+    },
+    {
+      "name": "specialty-forms",
+      "keywords": [
+        "forms",
+        "specialty"
+      ],
+      "sha256": "75016291c467b6be11a2807515265ea32376b325a3cbd01b4e920179d31537c9"
+    },
+    {
+      "name": "sunoh",
+      "keywords": [
+        "sunoh"
+      ],
+      "sha256": "3d122e404d604697a62755dfbcacb3145b485c14c4be25b4c33a4b843473920d"
+    },
+    {
+      "name": "super-bill",
+      "keywords": [
+        "bill",
+        "super"
+      ],
+      "sha256": "95ccd796d878945c0ff6ef21b5fc9893f5d5ff0ec614cdf4df7daa3d9cd4b64f"
+    },
+    {
+      "name": "surgical-history",
+      "keywords": [
+        "history",
+        "surgical"
+      ],
+      "sha256": "18fa0e37b5a0ef03af425e3b1fff95c5e620dda66221464eced3d7dde6f4d6bc"
+    },
+    {
+      "name": "t-inj",
+      "keywords": [
+        "inj"
+      ],
+      "sha256": "703ad3e2bb1ff41c4896e77fba69c7ec8e8f648fb3af06727152277c20d40de3"
+    },
+    {
+      "name": "time-capture",
+      "keywords": [
+        "capture",
+        "time"
+      ],
+      "sha256": "b748b4962ac21dd3b0b5bd1d4c1b585e5ab4150a98a796b70807385a40e414d2"
+    },
+    {
+      "name": "treatment",
+      "keywords": [
+        "treatment"
+      ],
+      "sha256": "63e75096cd50e6f75913e9844dfcd5a67ea26cc2d9e55fe85996036942cb9e1e"
+    },
+    {
+      "name": "trend",
+      "keywords": [
+        "trend"
+      ],
+      "sha256": "801932f771bbae8c3855cc483d6621f267a455f082892b3fd0d4cb8e59c79887"
+    },
+    {
+      "name": "undock",
+      "keywords": [
+        "undock"
+      ],
+      "sha256": "39f52a2bcacd4db9d6cdfa3f5d48e8bcc3a9804c742ce5d15d5c9befa5d536e0"
+    },
+    {
+      "name": "unpin",
+      "keywords": [
+        "unpin"
+      ],
+      "sha256": "8f3f71deec425c3b0a229dc72b8c96ce98f6ae179a0fbb869f893e155d1bcdcd"
+    },
+    {
+      "name": "user-shield-orange",
+      "keywords": [
+        "orange",
+        "shield",
+        "user"
+      ],
+      "sha256": "bafef4f16ee8eaf85a8992a99df8e6b028f2339455ddd5c11e5f1c2e99f9632f"
+    },
+    {
+      "name": "verify-history",
+      "keywords": [
+        "history",
+        "verify"
+      ],
+      "sha256": "96911d10da92370954343d94f74a4a60ac7624f557bc9e60cc83796702ec3cd8"
+    },
+    {
+      "name": "view-orders",
+      "keywords": [
+        "orders",
+        "view"
+      ],
+      "sha256": "f387be28cb084363e6fd5e564f388878eeebed94e7ff8ffaa27234bd940d855f"
+    },
+    {
+      "name": "vision",
+      "keywords": [
+        "vision"
+      ],
+      "sha256": "4a262d968745d1b36343b8dd5a2dfe703bac141aebdf77459093d572eef9ca6d"
+    },
+    {
+      "name": "vitals",
+      "keywords": [
+        "vitals"
+      ],
+      "sha256": "bed2acc825e486acb6b6bdec655bf5a56520ef08ac01088f75457498024505d8"
+    },
+    {
+      "name": "web-encounter",
+      "keywords": [
+        "encounter",
+        "web"
+      ],
+      "sha256": "4f58012850191deb844dfaf9183b8681b98dd6ce83bce6de88528568f93ef815"
     }
   ],
   "deprecated": {
-    "gear-old": "settings-gear"
+    "alert-warning": null,
+    "check-circle": null,
+    "close-x": null,
+    "download-tray": null,
+    "edit-pencil": null,
+    "filter-funnel": null,
+    "gear-old": "settings-gear",
+    "info-circle": null,
+    "search-magnifier": null,
+    "settings-gear": null,
+    "sync-refresh": null
   },
   "retired": {
     "legacy-search": "search-magnifier"
