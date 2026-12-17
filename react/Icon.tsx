@@ -34,10 +34,20 @@ export type IconProps =
       name?: never;
     };
 
+function lockSvgTo16px(svg: string): string {
+  return svg.replace(/<svg([^>]*)>/i, (_match, attrs: string) => {
+    const cleaned = attrs
+      .replace(/s*widths*=s*["'][^"']*["']/gi, "")
+      .replace(/s*heights*=s*["'][^"']*["']/gi, "");
+    return `<svg width="16" height="16"${cleaned}>`;
+  });
+}
+
 function applyInternalTone(svg: string, tone: InternalIconTone): string {
-  if (tone === "default") return svg;
+  const sized = lockSvgTo16px(svg);
+  if (tone === "default") return sized;
   const targetColor = tone === "disabled" ? "#9CA3AF" : "#FFFFFF";
-  return svg
+  return sized
     .replace(/fill="(?!none)[^"]*"/gi, `fill="${targetColor}"`)
     .replace(/stroke="(?!none)[^"]*"/gi, `stroke="${targetColor}"`);
 }
