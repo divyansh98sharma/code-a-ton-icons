@@ -5,8 +5,8 @@ description: "REQUIRED for every project in the workspace. Enforces exclusive us
 
 # Workspace Icon Library Skill (REQUIRED)
 
-**Current Version:** `v2.0.0` (released 2026-12-17)  
-**Manifest Content Hash:** `fd8f1e1dad7564ff82a73a47b61971ed4e6590d283f345d18aec047ef5789f58`
+**Current Version:** `v3.0.1` (released 2026-12-17)  
+**Manifest Content Hash:** `9b5d3998af00521c574178a54007a8dea0b1ad82658f1acd55ac9fa925060487`
 
 ## One-File Workspace Loader (curl + content-hash check)
 

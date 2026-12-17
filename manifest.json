@@ -1,7 +1,7 @@
 {
-  "version": "2.0.0",
-  "releasedAt": "2026-12-17T17:41:13.614Z",
-  "contentHash": "fd8f1e1dad7564ff82a73a47b61971ed4e6590d283f345d18aec047ef5789f58",
+  "version": "3.0.1",
+  "releasedAt": "2026-12-17T18:00:00.497Z",
+  "contentHash": "9b5d3998af00521c574178a54007a8dea0b1ad82658f1acd55ac9fa925060487",
   "activeIcons": [
     {
       "name": "accessible",
@@ -6598,7 +6598,8 @@
       "sha256": "20066b64fb4aa17a3b7c5f305bfcd30d568332cd6e69e9dc48fac6e88144e83f"
     }
   ],
-  "deprecated": {
+  "deprecated": {},
+  "retired": {
     "alert-warning": null,
     "check-circle": null,
     "close-x": null,
@@ -6608,6 +6609,7 @@
     "filter-funnel": null,
     "gear-old": "settings-gear",
     "info-circle": null,
+    "legacy-search": "search-magnifier",
     "plans": null,
     "preg-list": null,
     "search-magnifier": null,
@@ -6616,9 +6618,6 @@
     "t-inj": null,
     "vitals": null,
     "web-encounter": "web-encounter-enabled"
-  },
-  "retired": {
-    "legacy-search": "search-magnifier"
   },
   "verifiedRequestIds": [
     "WRIKE-90481224"
