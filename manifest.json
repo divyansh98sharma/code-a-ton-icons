@@ -1,7 +1,7 @@
 {
-  "version": "1.2.0",
-  "releasedAt": "2026-12-17T09:23:15.128Z",
-  "contentHash": "17feba3a3b2203e52e56765d06cfcd9ec088336e2165c6f18f5ea3acac16c8fd",
+  "version": "3.0.1",
+  "releasedAt": "2026-12-17T18:00:00.497Z",
+  "contentHash": "9b5d3998af00521c574178a54007a8dea0b1ad82658f1acd55ac9fa925060487",
   "activeIcons": [
     {
       "name": "accessible",
@@ -11,12 +11,37 @@
       "sha256": "79bade5be78bd5b36f58ab7feba71e196d99ded6d3d1474785475ce199ac91ef"
     },
     {
+      "name": "accident-and-emergency",
+      "keywords": [
+        "accessible",
+        "accident",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "emergency",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "37bc7a5e851d44b81bf605e38ac90be2cb67a91e6f59cb694d22b88ec6eac0b2"
+    },
+    {
       "name": "account-balance",
       "keywords": [
         "account",
         "balance"
       ],
-      "sha256": "287cdd34be6abae0a65d213d6a41b2e51d839430d526e9d8f373e9dba6df0976"
+      "sha256": "e82eabfeb30e3e9e20ec228490a9d123e33e1f24bdf1d5319fce9ab3d01338be"
     },
     {
       "name": "account-balance-wallet",
@@ -44,11 +69,59 @@
       "sha256": "30e027ac7e2a47e5b9c8b8c490e3f6c63831e53084d3e6b75bc8606df2f62795"
     },
     {
+      "name": "account-circle-off",
+      "keywords": [
+        "account",
+        "circle",
+        "off"
+      ],
+      "sha256": "b558ed8e15c6421b80fc6b59a51cb768d34b1e62077b0c2d00f26cdba9128761"
+    },
+    {
       "name": "aco",
       "keywords": [
         "aco"
       ],
-      "sha256": "1f9d661f35ca17db0f1a787a35397bed826bd9ee218116af6d47fbd3199d003c"
+      "sha256": "c23ff7b0a843c0f4a57d11ac09d2d49d22904c1dbd4020c3936fec922f7a342f"
+    },
+    {
+      "name": "actions",
+      "keywords": [
+        "accessible",
+        "action",
+        "actions",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "4e3ab11f364dc590f570c90a535dcb75441bd8df6af2e6a4e51dd0df3079753a"
+    },
+    {
+      "name": "add",
+      "keywords": [
+        "add"
+      ],
+      "sha256": "79d82fb25033fc1147ada6ed0b4e14aa72d23f6c57e9e37b054d1e45086b2fb6"
+    },
+    {
+      "name": "add-a-photo",
+      "keywords": [
+        "add",
+        "photo"
+      ],
+      "sha256": "410179a6c872ad732222d30f918dd88e5ca71001bbbe61b84f3f9976ecbf6bae"
     },
     {
       "name": "add-alert",
@@ -59,6 +132,22 @@
       "sha256": "6bd2e798986bc242200f6975515dffe5707efd98d4e2369aba58e40529859d77"
     },
     {
+      "name": "add-business",
+      "keywords": [
+        "add",
+        "business"
+      ],
+      "sha256": "e77f8c3cf9dcead36b51056e2a5374202bfd7d1fe900542a29b75943abc37043"
+    },
+    {
+      "name": "add-call",
+      "keywords": [
+        "add",
+        "call"
+      ],
+      "sha256": "1e36952c7f7e82972698cfb20e86aa0c4f3382bef1511491acd23d8b7348c0e2"
+    },
+    {
       "name": "add-card",
       "keywords": [
         "add",
@@ -67,12 +156,28 @@
       "sha256": "fe103849c0fd4dc4fc908ce7f005c8ace6595c6fd5a50a0b5babdabf064c4e53"
     },
     {
+      "name": "add-home",
+      "keywords": [
+        "add",
+        "home"
+      ],
+      "sha256": "d6c8499a823486e1a47fe3f8895ef479968f9bbf6d6edaefa518f033f59dad7e"
+    },
+    {
       "name": "add-link",
       "keywords": [
         "add",
         "link"
       ],
       "sha256": "66610d3b24edb662d3fc5d2b5994e4d9451749254ae91ddff14600057e00e67d"
+    },
+    {
+      "name": "add-location",
+      "keywords": [
+        "add",
+        "location"
+      ],
+      "sha256": "1f91e79e92f7ea1b4d93ea971bc569fd41b61df8681b772558974c9959ac3937"
     },
     {
       "name": "add-notes",
@@ -92,12 +197,139 @@
       "sha256": "e946d20813801f0eafeb523874d46103dc35f5bbcc1660045c8b3b2122b95459"
     },
     {
+      "name": "admissions",
+      "keywords": [
+        "accessible",
+        "action",
+        "admissions",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "9738df57114a5dc789c05299c8356bc5a4bb05eb3fb24d3dd309d6666e49317e"
+    },
+    {
       "name": "ai-icon",
       "keywords": [
         "ai",
         "icon"
       ],
       "sha256": "8dd0a494a413251e48c80fb50c3f128f6e7d798ca8e7856fc49d4961fe3fac95"
+    },
+    {
+      "name": "alarm",
+      "keywords": [
+        "alarm"
+      ],
+      "sha256": "13a8c70bb2fd7daa07ef174f143dbc7b7293097aa179effed7c9dffe113ef059"
+    },
+    {
+      "name": "alarm-add",
+      "keywords": [
+        "add",
+        "alarm"
+      ],
+      "sha256": "4f7480869ff86c1cb1e3778b0e0c2c611403bdabcc356e79d08fd78ef50af1db"
+    },
+    {
+      "name": "alarm-off",
+      "keywords": [
+        "alarm",
+        "off"
+      ],
+      "sha256": "2a4776960c202bf0da2073ffd6b4d3cc7938982e101106632708b0ce240814f8"
+    },
+    {
+      "name": "alarm-on",
+      "keywords": [
+        "alarm",
+        "on"
+      ],
+      "sha256": "eab58da28469e1279e8e1e0e4159548395d40aa6575516cf3935c2edf3672fd6"
+    },
+    {
+      "name": "align-horizontal-center",
+      "keywords": [
+        "align",
+        "center",
+        "horizontal"
+      ],
+      "sha256": "01bcf9c26f1edfa58ef7c05a2c870dfa1abf6eb1291349461600490aa8bd4a49"
+    },
+    {
+      "name": "align-horizontal-left",
+      "keywords": [
+        "align",
+        "horizontal",
+        "left"
+      ],
+      "sha256": "0d88b2cf7540baeab0eb821cd3ac9036d0c16e1be283b2ad599c92f9df46bd48"
+    },
+    {
+      "name": "align-horizontal-right",
+      "keywords": [
+        "align",
+        "horizontal",
+        "right"
+      ],
+      "sha256": "0b7d702fd2e131370be077789e6cffd69dee5d9515ab27d8a4fb59db6631ab57"
+    },
+    {
+      "name": "align-justify-space-even",
+      "keywords": [
+        "align",
+        "even",
+        "justify",
+        "space"
+      ],
+      "sha256": "6bc3e4de07bbf8cd3ea24066bedc407320cd16e974e384dbfc02500726ad6d9e"
+    },
+    {
+      "name": "align-vertical-bottom",
+      "keywords": [
+        "align",
+        "bottom",
+        "vertical"
+      ],
+      "sha256": "b9fa183df15850236cb0e268e43b903c26f467a5cd47584ca28c4b7c0dea8969"
+    },
+    {
+      "name": "align-vertical-center",
+      "keywords": [
+        "align",
+        "center",
+        "vertical"
+      ],
+      "sha256": "d1722770cf360c0d376d4dd2ee80cf2dfd7abda97e06bc80ad2c09659494e20e"
+    },
+    {
+      "name": "align-vertical-top",
+      "keywords": [
+        "align",
+        "top",
+        "vertical"
+      ],
+      "sha256": "2bfd495c63d574ed21029ee2b3585f0ccda783b6d1c4f7a58d1aa60c2e9c6b22"
+    },
+    {
+      "name": "all-inbox",
+      "keywords": [
+        "all",
+        "inbox"
+      ],
+      "sha256": "e55d0e93317e465f9eebaeaf8f3a8b29c810c7c41fbb96563169cccfffcd7d64"
     },
     {
       "name": "allergies",
@@ -107,11 +339,220 @@
       "sha256": "bbfa62dd1d0953e0fa797fc2a9776252ef0b8ba0d26e74dbc2de386370fc6c8a"
     },
     {
+      "name": "ambulance",
+      "keywords": [
+        "accessible",
+        "action",
+        "ambulance",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "f4d0da3585a39b8b795b242ced60db1e70b0afb422da9c06b8d21d34d070f649"
+    },
+    {
+      "name": "anus",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "anus",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "8b6969b9337b3e61460faee73b0789b9e5ef5bd94272a28696254af5a8fa38ad"
+    },
+    {
+      "name": "approved-document",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "approved",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "document",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "f3a5bb44b2b9712533a24660bd6dc8b65a3caef41cb91b8d56d63d95c54a190b"
+    },
+    {
+      "name": "archive",
+      "keywords": [
+        "archive"
+      ],
+      "sha256": "fb10059ba79cad28e9b7450a046e1a47f62b138e57dab447af0604299bb59ab3"
+    },
+    {
+      "name": "arm",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "arm",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "627154a648e780d645ff904763bdaf5fd7e034f3168933956ebc03feb44b5be8"
+    },
+    {
+      "name": "arrow-back",
+      "keywords": [
+        "arrow",
+        "back"
+      ],
+      "sha256": "08edbe4895df91d894f68e103752a5c2085cddd83e9e135aabe26cb542a9cf74"
+    },
+    {
+      "name": "arrow-down",
+      "keywords": [
+        "arrow",
+        "down"
+      ],
+      "sha256": "4a74f06710e136441cd61007e1dc7295f5d75700a6eebd0c0132a25e02b5eead"
+    },
+    {
+      "name": "arrow-forward",
+      "keywords": [
+        "arrow",
+        "forward"
+      ],
+      "sha256": "42fcaaea432566ec0dce23b3ebada57672d6a770d6cc2356665c761e141a73d7"
+    },
+    {
+      "name": "arrow-up",
+      "keywords": [
+        "arrow",
+        "up"
+      ],
+      "sha256": "1e853fd1d49c1c4d605c60ff9357e61ffe3d6715c1e2a511f8a6b7c54c1195e4"
+    },
+    {
+      "name": "article",
+      "keywords": [
+        "article"
+      ],
+      "sha256": "171ef458d1861f6e26fb021cba24f4b8994debba4149bb188108952a3daee9d6"
+    },
+    {
       "name": "assessment",
       "keywords": [
         "assessment"
       ],
       "sha256": "03c146793d360ffb5af8d04e501eed249ad709b437baef87deda3ee7c20b1c39"
+    },
+    {
+      "name": "assignment-add",
+      "keywords": [
+        "add",
+        "assignment"
+      ],
+      "sha256": "885a9452c96d8f0f88bc891a1dda842ca8d54b8a82fed1e559822e628a5f3781"
+    },
+    {
+      "name": "assignment-late",
+      "keywords": [
+        "assignment",
+        "late"
+      ],
+      "sha256": "4b243c89b434b4ccb163f99bb541c8402c98bb9bffef27af5efad6710568c586"
+    },
+    {
+      "name": "assignment-returned",
+      "keywords": [
+        "assignment",
+        "returned"
+      ],
+      "sha256": "b3a2c188b13a083c4026d0ccd8acf1f30057a7075027fd7f6fd7f5a7a7aa9842"
+    },
+    {
+      "name": "assignment-turned-in",
+      "keywords": [
+        "assignment",
+        "in",
+        "turned"
+      ],
+      "sha256": "169b5440019e70e9d49da636122bbc9dac0f63eefe4a067c2b6b619d4de5b22b"
+    },
+    {
+      "name": "attach-email",
+      "keywords": [
+        "attach",
+        "email"
+      ],
+      "sha256": "24900b08352d54102e00440725c785f9f4993ff2505e1f6f30832c7d5b4e88fb"
+    },
+    {
+      "name": "attach-file",
+      "keywords": [
+        "attach",
+        "file"
+      ],
+      "sha256": "eb9028d7d06a2aad29b80524238a95e3466437476ef0dc37e6a319a010c1bab2"
+    },
+    {
+      "name": "attach-file-add",
+      "keywords": [
+        "add",
+        "attach",
+        "file"
+      ],
+      "sha256": "4fff7f9a5d1ebab525dda473e47ced0c8193ab0f06ea200d67046fb1c5e4229c"
+    },
+    {
+      "name": "attach-money",
+      "keywords": [
+        "attach",
+        "money"
+      ],
+      "sha256": "0707a2317dfb93a748cc8ea9a2847016cf01abd3deafe7363f26416e2220781a"
     },
     {
       "name": "attach-pages-to-patients",
@@ -122,6 +563,147 @@
         "to"
       ],
       "sha256": "90219ebae43d0576a0a04abaaf3084e1f025af63580de5223f875d889a40cad4"
+    },
+    {
+      "name": "attorney",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attorney",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "e5ee36e6a2d4cbb35f2aa5ae4b0a53d37615308f7b616c927e3d89e306b4b794"
+    },
+    {
+      "name": "auto-delete",
+      "keywords": [
+        "auto",
+        "delete"
+      ],
+      "sha256": "8bd201f676973ac3b6860428ff33dfc4b5fa541f559de66cb7338168d7fcff98"
+    },
+    {
+      "name": "auto-renew",
+      "keywords": [
+        "auto",
+        "renew"
+      ],
+      "sha256": "b9be2a378eafed7f228770410ad87a1f0d8a62cc6423f1ca6abb050d11dc5b74"
+    },
+    {
+      "name": "back-pain",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "back",
+        "before",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "pain",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "0199d51b89176ddff14ad36abb535cd2026f1bb18628118968650cacc981e037"
+    },
+    {
+      "name": "bacteria",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "bacteria",
+        "before",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "d228de0b59892dda96dc03d3dc3a7d3e31998d91b200717ecac4f8d005622f62"
+    },
+    {
+      "name": "barcode",
+      "keywords": [
+        "barcode"
+      ],
+      "sha256": "71ab0a4aa5494c27a4bf1b947b4f570668a2b88a1282feecdd3ec5db2b608aaa"
+    },
+    {
+      "name": "barcode-reader",
+      "keywords": [
+        "barcode",
+        "reader"
+      ],
+      "sha256": "8d52d05e9223c08a7bc761c11253e6bcede49804b661f7a79fad0e40e679406b"
+    },
+    {
+      "name": "barcode-scanner",
+      "keywords": [
+        "barcode",
+        "scanner"
+      ],
+      "sha256": "7e100d4fcf1867df7c756e920a46c65374836902276f1c9e5347293e2b906aff"
+    },
+    {
+      "name": "baredoot",
+      "keywords": [
+        "baredoot"
+      ],
+      "sha256": "295a7456e4269612c8cf02b14b8a2773e89d0f235fdc1d497376ebd82c414cd3"
+    },
+    {
+      "name": "bed",
+      "keywords": [
+        "bed"
+      ],
+      "sha256": "bb2e473f2aa777496de6ac542536d28a34912b932355960e06a730645da194e6"
+    },
+    {
+      "name": "bedtime",
+      "keywords": [
+        "bedtime"
+      ],
+      "sha256": "b4c99d0e28c81fa8ed9ba3b1811e58a1857b3877b79da8524ca1f04edd31c2b4"
+    },
+    {
+      "name": "bedtime-off",
+      "keywords": [
+        "bedtime",
+        "off"
+      ],
+      "sha256": "efbe8036f4714d47a88f454320dec7d91c011d8643028cfb6c4af443a9af7163"
     },
     {
       "name": "bh",
@@ -138,6 +720,346 @@
       "sha256": "7a96727d606dba97181eea6d9738137ddd53d1fe15f9d9df8ef85cc043e39446"
     },
     {
+      "name": "bladder",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "bladder",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "6de21bd350e26f710611a8116bac7cda0dd7eb65bb4b3974259aee30c5b57d58"
+    },
+    {
+      "name": "blind",
+      "keywords": [
+        "blind"
+      ],
+      "sha256": "48d416e44c36af98613dd5d7c60b2507c6fb82c7887e0290cffd74738e14e659"
+    },
+    {
+      "name": "block",
+      "keywords": [
+        "block"
+      ],
+      "sha256": "cf8952eb22e26ae702182aa6e1c03ab442da114c8dd3e0cf92e3c05f3c072582"
+    },
+    {
+      "name": "blood-a",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "blood",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "7d425a09e3d5392e27e080e04f35749140f7cdbc864a7974ab7845ee826d9e82"
+    },
+    {
+      "name": "blood-a-n",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "blood",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "b0817bc667e982b65549240c6b8fca05a91478e507347ffa1ed4aff8d68c266c"
+    },
+    {
+      "name": "blood-ab-n",
+      "keywords": [
+        "ab",
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "blood",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "86277ec4dcf3de6bbd89b08c57655959c44610e18f13e3a651f43a5de79576fa"
+    },
+    {
+      "name": "blood-ab-p",
+      "keywords": [
+        "ab",
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "blood",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "b5a8b7f9d8553c1d10d579ce5a06d6e43e6ee450dbb75bafd6611a97a9ab2ff6"
+    },
+    {
+      "name": "blood-b-n",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "blood",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "d22997913b273d47568155a4a4b5b880bdf37c68f8889328956b6ea976f8cc27"
+    },
+    {
+      "name": "blood-b-p",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "blood",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "0647c5c6c52ad9472179f7cffcce55f3b82ad947fcf9a1047ee2fdbfa4bc55ae"
+    },
+    {
+      "name": "blood-bag",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "bag",
+        "before",
+        "blood",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "5bcf0eb14b7c67a8ece10fa61706ca081c8b6291ce89aaa7400317cef7356500"
+    },
+    {
+      "name": "blood-cells",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "blood",
+        "cells",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "b10ec0d698a8a0b0ec46a664a91d013bbc450d7b30ed157ea41f0ead8e1cb976"
+    },
+    {
+      "name": "blood-o-n",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "blood",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "b2e232e0b544a7618770aff59226d9ef9a17b45990a5a9228b34d0a1df5fcf97"
+    },
+    {
+      "name": "blood-o-p",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "blood",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "fff23d986a0d33cc99fc318763350f7b8247c9e20e197e6843d4465e026ee88e"
+    },
+    {
+      "name": "blood-pressure",
+      "keywords": [
+        "blood",
+        "pressure"
+      ],
+      "sha256": "6efe66a388102a121c11ed7ab79dab88ce9a6a97c4d5d62efeacf6bce03d1ff6"
+    },
+    {
+      "name": "blood-rh-n",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "blood",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rh",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "db30b6e792092be4187dd7b3e97cb554ada4899e258fc68036a3d875ad0a1aae"
+    },
+    {
+      "name": "blood-rh-p",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "blood",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rh",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "fe2896eea4b6608666a5aa6d61c4b20be2f7619b8917117199290a62e124e395"
+    },
+    {
       "name": "blood-vessel",
       "keywords": [
         "blood",
@@ -146,11 +1068,315 @@
       "sha256": "64f1751aa63699922f0e6ee9749c9ad77cf8074d29b06fa42cf04866e2381f03"
     },
     {
+      "name": "blookdtype",
+      "keywords": [
+        "blookdtype"
+      ],
+      "sha256": "95b7a92960eb9b722f60cee1312948846e8a8dbb34efefd878c6268200f08250"
+    },
+    {
+      "name": "boy",
+      "keywords": [
+        "boy"
+      ],
+      "sha256": "a2efcbc9cf8a5c09b384dd2ecdc21bf709f252910f7095e254dcd4fda16eeeff"
+    },
+    {
+      "name": "brain",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "brain",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "3e7f446f30b1632fee7d8226ba9e1be7a62e24f64282b1acdd2c028db199f050"
+    },
+    {
+      "name": "breastfeeding",
+      "keywords": [
+        "breastfeeding"
+      ],
+      "sha256": "2f69af3e6b0e78e375efb1e006ffd0d0260538602066d9858856910a04a4a91e"
+    },
+    {
+      "name": "burn",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "burn",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "f68b822013c433cfe4d8f9d931de89c11e3895e5913b05ac48a41a171f0f09e1"
+    },
+    {
+      "name": "cake",
+      "keywords": [
+        "cake"
+      ],
+      "sha256": "d0ca078c20cbe3645684eaa399ad420ff91a10b6760a3f1fda765c742e55f8ab"
+    },
+    {
+      "name": "calendar-add-on",
+      "keywords": [
+        "add",
+        "calendar",
+        "on"
+      ],
+      "sha256": "e5d21cc7e050936caa6c8177afc80a3055e41019340dcb60bc3f9fb50a241160"
+    },
+    {
+      "name": "calendar-check",
+      "keywords": [
+        "calendar",
+        "check"
+      ],
+      "sha256": "c1ae102559171b906b725388cc00925812de2e074daaad1e33c0bdf667223d21"
+    },
+    {
+      "name": "calendar-clock",
+      "keywords": [
+        "calendar",
+        "clock"
+      ],
+      "sha256": "4146729764fe9489d767b87829680b8f6e7dd825a8ac71ff6f9155317db33268"
+    },
+    {
+      "name": "calendar-event",
+      "keywords": [
+        "calendar",
+        "event"
+      ],
+      "sha256": "489db6d9333928d683b0fd86ae19d0f4f9bf8678d0d424bcc7224a05b5b61d81"
+    },
+    {
+      "name": "calendar-event-busy",
+      "keywords": [
+        "busy",
+        "calendar",
+        "event"
+      ],
+      "sha256": "dc3ac4a7c73cc6f5388d72647e7886535f1217b1471a801dfe7377d7c6a15f4e"
+    },
+    {
+      "name": "calendar-event-repeat",
+      "keywords": [
+        "calendar",
+        "event",
+        "repeat"
+      ],
+      "sha256": "1006c141965c57357b9c510b7f4a5704bef63d6dfb670ea449a1f5cde79188d3"
+    },
+    {
+      "name": "calendar-event-upcoming",
+      "keywords": [
+        "calendar",
+        "event",
+        "upcoming"
+      ],
+      "sha256": "bb51b36cca44d62ef9a8ea584ebd7e64bc16b15e4c5c69e9b738fa0f9b2791cc"
+    },
+    {
+      "name": "calendar-lock",
+      "keywords": [
+        "calendar",
+        "lock"
+      ],
+      "sha256": "da38ca3333740809ad08075d56e07c8aa0b436d51d67335dcebd9fb9aa58f992"
+    },
+    {
+      "name": "calendar-month",
+      "keywords": [
+        "calendar",
+        "month"
+      ],
+      "sha256": "9c8ff4cf4867375f46979feb5568a0b7ebd66f4b921bdbc66b4bfb37580490d0"
+    },
+    {
+      "name": "calendar-today",
+      "keywords": [
+        "calendar",
+        "today"
+      ],
+      "sha256": "5761e69fff45c6b0c3587f70c8530ad52d490e088846baabc334eb3a6ee85db5"
+    },
+    {
+      "name": "calendar-view-day",
+      "keywords": [
+        "calendar",
+        "day",
+        "view"
+      ],
+      "sha256": "9d4022e04b91de54645f2af31f122b50c50e5ea0d2aab5ddc7436d7c997b0583"
+    },
+    {
+      "name": "calendar-view-month",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "calendar",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "month",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "view",
+        "visual",
+        "when"
+      ],
+      "sha256": "705938fd45909f851b8d13839e9f5ec820a813c55653f0f539fc4b3cc61ba013"
+    },
+    {
+      "name": "call",
+      "keywords": [
+        "call"
+      ],
+      "sha256": "93993aa494df772259cf59ad3dbe8df69fdf545a5dff0ca424967dcf84a4f2bd"
+    },
+    {
+      "name": "call-end",
+      "keywords": [
+        "call",
+        "end"
+      ],
+      "sha256": "71d50edd85fbe80cb6e806fe0bdfd4483cc88c88f350d0cebd7f175ae612ece5"
+    },
+    {
+      "name": "call-made",
+      "keywords": [
+        "call",
+        "made"
+      ],
+      "sha256": "9cce00201815bd053a9a60de0bf261b8351344511e98e076ab9a0a184ad66fa6"
+    },
+    {
+      "name": "call-merge",
+      "keywords": [
+        "call",
+        "merge"
+      ],
+      "sha256": "273bfbe334a1478798e6c01dd218563a74bcc80cc28267623dc4a79e6175c528"
+    },
+    {
+      "name": "call-received",
+      "keywords": [
+        "call",
+        "received"
+      ],
+      "sha256": "4cdc9bfbffc2e817300f30fc2ee037dd3b692c2f24d6d1c92d2cb38ca7d318aa"
+    },
+    {
+      "name": "call-split",
+      "keywords": [
+        "call",
+        "split"
+      ],
+      "sha256": "6b78a3066e0530c3dc3c41819d80308b7fcb52616ea6504daefd1186e03d768c"
+    },
+    {
       "name": "camera",
       "keywords": [
         "camera"
       ],
       "sha256": "c882adc28cf994c99a6813f371d792b673028cf813fd9c55a0814df059957af6"
+    },
+    {
+      "name": "campaign",
+      "keywords": [
+        "campaign"
+      ],
+      "sha256": "07a54c4ca3acb61445bb95aa1879caef96d5dbc2a43b4369cf532f8d61b514e4"
+    },
+    {
+      "name": "cancel-schedule-send",
+      "keywords": [
+        "cancel",
+        "schedule",
+        "send"
+      ],
+      "sha256": "fba5d460060434ae8f8b4d9214a5b89e78e668ab920d3207594632972b421dfc"
+    },
+    {
+      "name": "cannabis",
+      "keywords": [
+        "cannabis"
+      ],
+      "sha256": "69875cf6e5b2d4c0472cd1dadd98656bc3c46f8ee046e50edc694f4104512d19"
+    },
+    {
+      "name": "cardiology",
+      "keywords": [
+        "cardiology"
+      ],
+      "sha256": "fe57f3ac481c1b7c93b01f590d5037e205c81e0f9d692c9bdbc98e611ce1a73e"
+    },
+    {
+      "name": "caret-down",
+      "keywords": [
+        "caret",
+        "down"
+      ],
+      "sha256": "ac7bb744e698e6b032e8ec450d9697940a16a2858b50f6631c428964fb4c2090"
+    },
+    {
+      "name": "caret-left",
+      "keywords": [
+        "caret",
+        "left"
+      ],
+      "sha256": "364e111cdb6349f4da4a3e2e0e230b14c56e380bb7373445aef4e16ca62a9960"
+    },
+    {
+      "name": "caret-right",
+      "keywords": [
+        "caret",
+        "right"
+      ],
+      "sha256": "6bec3f3fa8fc7bd1c29390624f6d4c1a90c201b2210e8a1e70ae051fb987a6ee"
+    },
+    {
+      "name": "caret-up",
+      "keywords": [
+        "caret",
+        "up"
+      ],
+      "sha256": "08c4b940a6f5a4d720ebb9ac9aaea33259bbcf0d773abd8a84ee79c9fa455141"
     },
     {
       "name": "carry-forward",
@@ -161,12 +1387,274 @@
       "sha256": "b595725bdc5fffb97351af90d735c06ae207d9718e13f7454be08cbbd2732db8"
     },
     {
+      "name": "cell-nuclei",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "cell",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "nuclei",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "4fcfbd50997997a89a15201edc734127821a1a7229fd4bcba1d6664bed677189"
+    },
+    {
+      "name": "cell-wifi",
+      "keywords": [
+        "cell",
+        "wifi"
+      ],
+      "sha256": "0969831755c99ef5b8374d7f201c63621c97d93120548bc7571643843652b3f5"
+    },
+    {
+      "name": "chat",
+      "keywords": [
+        "chat"
+      ],
+      "sha256": "6a3316dad2a1d80fec45d4eb393f2d139752a9e1a6e1d3b7c3b33a96d5c46261"
+    },
+    {
+      "name": "chat-add-on",
+      "keywords": [
+        "add",
+        "chat",
+        "on"
+      ],
+      "sha256": "ce8fd3b45b82cc4920f91983dd134a5379674537a03844d9589f37935cf061ca"
+    },
+    {
+      "name": "check",
+      "keywords": [
+        "check"
+      ],
+      "sha256": "8503a41ad36228493ee7ae4c75cbc1a7daffca9b88eb7f49f334f52d0edd0598"
+    },
+    {
+      "name": "checkbook",
+      "keywords": [
+        "checkbook"
+      ],
+      "sha256": "157e4d433f1aa017670b6ea3e480fb97ec50326bf8096b3db1045ae0024f972b"
+    },
+    {
+      "name": "checkbox",
+      "keywords": [
+        "checkbox"
+      ],
+      "sha256": "44212ee519ba93a04f7db36a8491b76bc33f5c591b80db09e58bfcc3b872000d"
+    },
+    {
+      "name": "checkbox-blank",
+      "keywords": [
+        "blank",
+        "checkbox"
+      ],
+      "sha256": "450fb72a5c18dedf9345c3841077e6c96926785dac1bd47333ca601003397f34"
+    },
+    {
+      "name": "checklist",
+      "keywords": [
+        "checklist"
+      ],
+      "sha256": "587a4f5aac67faf1323b3e59605e5824fde74a92f44808fce8eb1ccef829b967"
+    },
+    {
+      "name": "chef-hat",
+      "keywords": [
+        "chef",
+        "hat"
+      ],
+      "sha256": "0fcc746e4d5c40d1392ae6a0ee38e88ce7e6039f924692c9bbf199e8c8c635d2"
+    },
+    {
+      "name": "chevron-down",
+      "keywords": [
+        "chevron",
+        "down"
+      ],
+      "sha256": "1bb812a2b98a034ec7cf8ee417e1199548887e026397acbc52469046537348c7"
+    },
+    {
+      "name": "chevron-left",
+      "keywords": [
+        "chevron",
+        "left"
+      ],
+      "sha256": "53cf77c422eb614d91bba40a9f6649a60edcbe35a9dc0ffebc569fe82331cdae"
+    },
+    {
+      "name": "chevron-right",
+      "keywords": [
+        "chevron",
+        "right"
+      ],
+      "sha256": "1b743e769771678fb637af7911243fddaded2631a5e78fa8278f632630841fd2"
+    },
+    {
+      "name": "chevron-up",
+      "keywords": [
+        "chevron",
+        "up"
+      ],
+      "sha256": "40878cfb46fa6424c0e6f03808649770bdd4fc707a9f464c5adf1b4692904d72"
+    },
+    {
       "name": "chief-compliant",
       "keywords": [
         "chief",
         "compliant"
       ],
       "sha256": "0e6cae91e4be4ee327f8ea66290cae4ab6c5b419df287a1a417eb119334a960b"
+    },
+    {
+      "name": "clean-hands",
+      "keywords": [
+        "clean",
+        "hands"
+      ],
+      "sha256": "a8d9c75b56d0d58395a0e2606dabad5961912f9710902d951a1f9c444c1c9a4c"
+    },
+    {
+      "name": "clear-day",
+      "keywords": [
+        "clear",
+        "day"
+      ],
+      "sha256": "8b93c163aba9e858b6d11f1d96016b7d2a59435ec573751334c66e341cc0dc31"
+    },
+    {
+      "name": "clinic",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "clinic",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "992c1a4f42279b491f6b5ffc64a2ea24373d978bf67230fa1bb556986cd7a672"
+    },
+    {
+      "name": "clinical-notes",
+      "keywords": [
+        "clinical",
+        "notes"
+      ],
+      "sha256": "bc1ce135ef1026947b054c3f4136fc680afb70d42eff222c61d6a80e45309c93"
+    },
+    {
+      "name": "close",
+      "keywords": [
+        "close"
+      ],
+      "sha256": "dfc5ebe6bae54ca6701b9429963f6d550f82b3a12c2c1326f9b5412d3a3f265c"
+    },
+    {
+      "name": "closed-caption-disabled",
+      "keywords": [
+        "caption",
+        "closed",
+        "disabled"
+      ],
+      "sha256": "2b7a1046b4ef03485c7ce0675f5f2db6f1304ceac170b62c04a16aee5dad8a53"
+    },
+    {
+      "name": "closed-caption-selected",
+      "keywords": [
+        "caption",
+        "closed",
+        "selected"
+      ],
+      "sha256": "9c07ff4fcc4e87201969cce0736f70c7afa8eaaaa75e3d129c832a80ea81d16c"
+    },
+    {
+      "name": "closed-caption-unselected",
+      "keywords": [
+        "caption",
+        "closed",
+        "unselected"
+      ],
+      "sha256": "6e0f92f0d65e53ae862c7cf87623dd337281bbc42be4e12dba45dc7ec0cd93da"
+    },
+    {
+      "name": "cloud",
+      "keywords": [
+        "cloud"
+      ],
+      "sha256": "ec43faed22397e237628fffa8bcc2d726024fdee41f19dc1c96763d9165012a0"
+    },
+    {
+      "name": "cloud-alert",
+      "keywords": [
+        "alert",
+        "cloud"
+      ],
+      "sha256": "bedc47dfe46d8ebf8b96ca5744a4d84b42cc67774ba269218efb0c1b42d063cf"
+    },
+    {
+      "name": "cloud-done",
+      "keywords": [
+        "cloud",
+        "done"
+      ],
+      "sha256": "bf82395113fea3e212fbe646a64aafe413456afff61fb1c00f4a34de10782440"
+    },
+    {
+      "name": "cloud-download",
+      "keywords": [
+        "cloud",
+        "download"
+      ],
+      "sha256": "633ebb9ceb123ac08d95f2b83b8c8f10f004e6294d71aa31f207908fb628b763"
+    },
+    {
+      "name": "cloud-lock",
+      "keywords": [
+        "cloud",
+        "lock"
+      ],
+      "sha256": "aaf2377e2388e9d0553aca175c7ed80bad53273bbee8abd7af05eda4f40bc960"
+    },
+    {
+      "name": "cloud-off",
+      "keywords": [
+        "cloud",
+        "off"
+      ],
+      "sha256": "19c062fc4941a2de483ce7f938079a200e3915812142ea75b0d27792fa981689"
+    },
+    {
+      "name": "cloud-upload",
+      "keywords": [
+        "cloud",
+        "upload"
+      ],
+      "sha256": "e20da58761913ed0a9679718bcc3ea997eae5a2c34949e8b3617e55d08e8c60e"
     },
     {
       "name": "clr",
@@ -176,11 +1664,115 @@
       "sha256": "7c2e5de992a99f0bb04e71c5f43dbbce8ea1bbfe5a1c3facf26d6bb122bc456b"
     },
     {
+      "name": "cold-temperature",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "cold",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "temperature",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "705cbcc053c02ad8bb3a316a5f498d91c8add299ebf846cfd4291f12756a32f2"
+    },
+    {
+      "name": "collapse-fill",
+      "keywords": [
+        "collapse",
+        "fill"
+      ],
+      "sha256": "f35f372f26ce8a04a356268c460751a63da20f358a79a200c40f4c2f7f5fae74"
+    },
+    {
+      "name": "colon",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "colon",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "2f813c9625f1b0456e7ceca00508bb00d44b900fa3341b86fb03246031617738"
+    },
+    {
+      "name": "comment",
+      "keywords": [
+        "comment"
+      ],
+      "sha256": "7c9dc8533de2763a28b5978b8c83dd5611e5516056c4139e9fd3a0a01897c39d"
+    },
+    {
+      "name": "comments-disabled",
+      "keywords": [
+        "comments",
+        "disabled"
+      ],
+      "sha256": "31445ab3bb539d5c754e76d40eb2d0639c19b88d3fe50b9654f3af28963c5d21"
+    },
+    {
+      "name": "community-care",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "care",
+        "communicates",
+        "community",
+        "confirm",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "9b545978b0c324b897a110b5a6f8fc9d3aa7918b7978bd6102bc6edbf40d143b"
+    },
+    {
       "name": "compare",
       "keywords": [
         "compare"
       ],
-      "sha256": "b7243df92a6da0cb3279c1008adb0807066aeadfd767f68d0c8e4441800dea82"
+      "sha256": "cc79d0e52a0c0e047d10730880b78a35817db06b847f536061a5f83938e56780"
+    },
+    {
+      "name": "computer",
+      "keywords": [
+        "computer"
+      ],
+      "sha256": "e753fb5c2b8a46c7d7022797001101f0379f0a9f14e9eed864e1ff8d3387bdb9"
     },
     {
       "name": "concurrency",
@@ -198,6 +1790,118 @@
       "sha256": "05a94c0d4a559de0a06c7eb94cf4ac1904a7958ac4084d52c24d04556df0f9bd"
     },
     {
+      "name": "contact-emergency",
+      "keywords": [
+        "contact",
+        "emergency"
+      ],
+      "sha256": "6cf1bebccf1b214a4c9bf48e04121ba21a9ec70e5de057f0dca7683e4f572a79"
+    },
+    {
+      "name": "contact-page",
+      "keywords": [
+        "contact",
+        "page"
+      ],
+      "sha256": "2e0193619239b36c26de819dc0695422f8f5f90e4dac99a40db3de6e0f2a36b1"
+    },
+    {
+      "name": "contacts",
+      "keywords": [
+        "contacts"
+      ],
+      "sha256": "596643ea19391f2bccd8f3a0ef5182eb614fe2d3cb1a6ee4e608cea6db7909da"
+    },
+    {
+      "name": "content-copy",
+      "keywords": [
+        "content",
+        "copy"
+      ],
+      "sha256": "8d55370aa359486f200cbd5301ef866f7014c724b099123f9fe277eeb6cf4435"
+    },
+    {
+      "name": "content-cut",
+      "keywords": [
+        "content",
+        "cut"
+      ],
+      "sha256": "ee08234407d3e5c175ef75d111377864d8e03cc7bc155f557e1431fdf4dcee26"
+    },
+    {
+      "name": "content-paste",
+      "keywords": [
+        "content",
+        "paste"
+      ],
+      "sha256": "de6ea44b199fd416a2d11ef848044f773a7332ec69d634a76d146568ec258bbb"
+    },
+    {
+      "name": "content-paste-off",
+      "keywords": [
+        "content",
+        "off",
+        "paste"
+      ],
+      "sha256": "edb41778abeac5727a34778f9a6556641e82093da906eb0a3be8b59eb5a578db"
+    },
+    {
+      "name": "cookie",
+      "keywords": [
+        "cookie"
+      ],
+      "sha256": "78c1b94d631cec585b976a8fe2e65005f9c4bb82eb61c24e807b7619e80e97bb"
+    },
+    {
+      "name": "cookie-off",
+      "keywords": [
+        "cookie",
+        "off"
+      ],
+      "sha256": "1f8035bd0ca9ea2ee4b3b981b8446c3dbba162818bd1585c0b67c5ee858b1985"
+    },
+    {
+      "name": "copper-intrauterine-device",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "copper",
+        "device",
+        "intrauterine",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "ffa081b4f2f1c13792726b85b6d899e1f098c9a351a024d45184fb5cd0cc6af3"
+    },
+    {
+      "name": "copy-all",
+      "keywords": [
+        "all",
+        "copy"
+      ],
+      "sha256": "27c9b5310d4d3e7ca6d5477bf0f144a34d9d84501fa2a0c5832fce9136765931"
+    },
+    {
+      "name": "coronavirus",
+      "keywords": [
+        "coronavirus"
+      ],
+      "sha256": "af99a434cb432ece7b20c8a37f91a1927bd5f3b9bdb95d2e5cd06748f8b5c29e"
+    },
+    {
       "name": "coupon",
       "keywords": [
         "coupon"
@@ -211,7 +1915,113 @@
         "folder",
         "new"
       ],
-      "sha256": "7af87406c70632950d5d08c0d7f94feff4f2d81c1c35f1615f41362dfefa5183"
+      "sha256": "fbfd5175cc4a26cbb6361e23a616458c43198e19e0d27b50574d9233f34ccac9"
+    },
+    {
+      "name": "credit-card",
+      "keywords": [
+        "card",
+        "credit"
+      ],
+      "sha256": "91819948dbd0d590bb4e7e78bd2728d382aaf5c16183f856a158034f3e58db5a"
+    },
+    {
+      "name": "credit-card-clock",
+      "keywords": [
+        "card",
+        "clock",
+        "credit"
+      ],
+      "sha256": "dfce13722d0be0ee3ed306ca3d4ef263ed3bb70128f1fa6ef22f2d746841cb41"
+    },
+    {
+      "name": "credit-card-off",
+      "keywords": [
+        "card",
+        "credit",
+        "off"
+      ],
+      "sha256": "9c15d6d97592309ecaf2662aa5cefe0ab87c13005393ffb858102a75f220a211"
+    },
+    {
+      "name": "credit-score",
+      "keywords": [
+        "credit",
+        "score"
+      ],
+      "sha256": "a87abb923db7380aeb703724a727edba47389e9034279d1018d923414339be97"
+    },
+    {
+      "name": "currency-bitcoin",
+      "keywords": [
+        "bitcoin",
+        "currency"
+      ],
+      "sha256": "f77fba850c4cfe6d408b94269055cc76ec5d04dc4536b70ba5ec74b2a75b856a"
+    },
+    {
+      "name": "currency-exchange",
+      "keywords": [
+        "currency",
+        "exchange"
+      ],
+      "sha256": "4f28ee5bcbb70fff3da9f6e8bae31f6136dd23ceb5bde7d33fd4b3cda6e58bc5"
+    },
+    {
+      "name": "currency-franc",
+      "keywords": [
+        "currency",
+        "franc"
+      ],
+      "sha256": "9b51418df2e9d8d6a8ae5242b752047a870b01977cff7393e0893e29ba3ae6eb"
+    },
+    {
+      "name": "currency-lira",
+      "keywords": [
+        "currency",
+        "lira"
+      ],
+      "sha256": "d138e8cf93c882bd9f0276422ae88060a9c8b02f6eaef927f888910367f4ba11"
+    },
+    {
+      "name": "currency-pound",
+      "keywords": [
+        "currency",
+        "pound"
+      ],
+      "sha256": "4e1a46893fe7a6276ce7a8c73df9dfd91368e498683819398170ca71097fa457"
+    },
+    {
+      "name": "currency-ruble",
+      "keywords": [
+        "currency",
+        "ruble"
+      ],
+      "sha256": "f4b5c630886bd0600b1691fb9b438ead31e0f0ebb7010e7e0a1c425d1c43a21a"
+    },
+    {
+      "name": "currency-rupee",
+      "keywords": [
+        "currency",
+        "rupee"
+      ],
+      "sha256": "20d75e788141bb1ca036715edabe5460cafc4318f5aa99d87ca07d4f6b6cea22"
+    },
+    {
+      "name": "currency-yen",
+      "keywords": [
+        "currency",
+        "yen"
+      ],
+      "sha256": "dd31075399fefb7aede3083517b17c351b1326d10b56eb70ffa615038d8278cd"
+    },
+    {
+      "name": "currency-yuan",
+      "keywords": [
+        "currency",
+        "yuan"
+      ],
+      "sha256": "d1a4fc6d04785087654949ac9d3d4e25044d5af036e778c30c05361c5d89efb1"
     },
     {
       "name": "current-medication",
@@ -220,6 +2030,116 @@
         "medication"
       ],
       "sha256": "4ba4f1c94f176c6c5bdd677164d38ae560449f5e1ff79ad8f6bbf26d4fe98561"
+    },
+    {
+      "name": "cyclone",
+      "keywords": [
+        "cyclone"
+      ],
+      "sha256": "68d5d7acebef528b5c7bd262d4dfe3746781e7f03f15ce87c1970e7db4da6eec"
+    },
+    {
+      "name": "dashboard",
+      "keywords": [
+        "dashboard"
+      ],
+      "sha256": "553320dd2d15d3378cf84c1108b68637586551b148cc118dbebe3906f07c6b91"
+    },
+    {
+      "name": "date-range",
+      "keywords": [
+        "date",
+        "range"
+      ],
+      "sha256": "fb842d3735663454ce355be51fb4b968ed5fc583b6927998b97fcd771aabdb07"
+    },
+    {
+      "name": "deaf",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "deaf",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "e1e0aec53afe6bdf2d5ac61f688d8f4fd7e02077d275f8b16a5fc9fd2a331206"
+    },
+    {
+      "name": "delete",
+      "keywords": [
+        "delete"
+      ],
+      "sha256": "4c58b8f372a60245743ec2bfba661786374a5b42578cf40ce4df63f5c0874d66"
+    },
+    {
+      "name": "delete-forever",
+      "keywords": [
+        "delete",
+        "forever"
+      ],
+      "sha256": "ffc9039de0e94bb2204c0439a51daee2e2fa67bfb319a2a37aec9990e4cc619d"
+    },
+    {
+      "name": "delete-history",
+      "keywords": [
+        "delete",
+        "history"
+      ],
+      "sha256": "9c5213f0d9c9cda7b976c7f3dbd5ed1b08390cea341c14eaf79a1c4b7660a4cb"
+    },
+    {
+      "name": "delivery-truck-speed",
+      "keywords": [
+        "delivery",
+        "speed",
+        "truck"
+      ],
+      "sha256": "67bd3769dd175cc99cff5c680b89df19f9bfe7c2742e50aee8ec29c09bcfb941"
+    },
+    {
+      "name": "demography",
+      "keywords": [
+        "demography"
+      ],
+      "sha256": "71b7cc7cd8d9653c98e8a50cf1fb2a43a38560ab914c2b1f776e9c53d17a3447"
+    },
+    {
+      "name": "denied-document",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "denied",
+        "document",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "e240fb4f1f1abbc8b3a8e1b81e60a2f5f36b0d038b594216baf1321e2175cc8f"
     },
     {
       "name": "dental-exam",
@@ -238,11 +2158,75 @@
       "sha256": "41612330a50d9f78473bbab7905b3a58437d9b98d080a39892d3aad801cf7e7f"
     },
     {
+      "name": "dental-hygiene",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "dental",
+        "hygiene",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "cee10b17af6fc0278a0ca76ce94e7c6faa0dedc86125af1256f5018f2130a7e7"
+    },
+    {
+      "name": "dental-summary",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "dental",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "summary",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "4a405fdb8397f31300b5388ced04e6edf1ce5da3b83d3421c3a73e9f45caa099"
+    },
+    {
+      "name": "dentistry",
+      "keywords": [
+        "dentistry"
+      ],
+      "sha256": "adb427a5e273b84c73255cf5d743f94677343c39158b6b1c57c4ad0d2d1cb92c"
+    },
+    {
       "name": "dermatology",
       "keywords": [
         "dermatology"
       ],
       "sha256": "9ea7e85f5ec6f5b2083a86556e27474d220c90b956cef1dc442bcbb9d06f205e"
+    },
+    {
+      "name": "description",
+      "keywords": [
+        "description"
+      ],
+      "sha256": "60cffdc74ccecf9715631ac2b423196d7785e3342a5bf71685d04b4c736ac2c0"
     },
     {
       "name": "desktop-windows",
@@ -253,12 +2237,26 @@
       "sha256": "634395f511c1ec597982123e76ac0c01e72eeea959f3a61ed1eec0de6c6990db"
     },
     {
+      "name": "diagnosis",
+      "keywords": [
+        "diagnosis"
+      ],
+      "sha256": "a2a09cfaab1fd141edc2da6d57e3576b95c8950e1c69d4464a3769786580683e"
+    },
+    {
       "name": "diagnostic-images",
       "keywords": [
         "diagnostic",
         "images"
       ],
       "sha256": "5e83a78bbaa0754e6e857a62d6bd94820e9349cd10c2b3486e149858878a0e03"
+    },
+    {
+      "name": "dialpad",
+      "keywords": [
+        "dialpad"
+      ],
+      "sha256": "a511f2d818c38f80b21e07a9889e852bd86307c396d617828dc512b72c7031ff"
     },
     {
       "name": "discharge",
@@ -268,6 +2266,37 @@
       "sha256": "4658def079feb240127be2ee198d646ed4b34a652da3bfd69635d30c2668c9d2"
     },
     {
+      "name": "dispense",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "dispense",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "3c8c549b2564d945df589f6a3b46753c4a13651c57c23910643fb8e1fd5f6041"
+    },
+    {
+      "name": "diversity",
+      "keywords": [
+        "diversity"
+      ],
+      "sha256": "16da58d2af989692e996989d475913a852ada12054f9a06804767d6d46a873d4"
+    },
+    {
       "name": "dock",
       "keywords": [
         "dock"
@@ -275,19 +2304,57 @@
       "sha256": "4ff709276102a8a68ea5843ffec57bef7c8c621ccf4289ff5a407005e1e0cb23"
     },
     {
-      "name": "document",
-      "keywords": [
-        "document"
-      ],
-      "sha256": "956c2ca755188ed9fa66fccd6e553de94f527adff22b67f633aacf3c01381b26"
-    },
-    {
       "name": "document-scanner",
       "keywords": [
         "document",
         "scanner"
       ],
-      "sha256": "08f39b97cff3061116684fcfadc2926010d6b26c4a643b59cc93fdf163d45576"
+      "sha256": "190a334d7272fb4b27cab27e6d09573fac464e47e9d424a979b8dca5c1089dbd"
+    },
+    {
+      "name": "done-all",
+      "keywords": [
+        "all",
+        "done"
+      ],
+      "sha256": "433157bb950a34f4475ef6664307783ac83a3f1d7f04baeb5ad5e318da40bb4e"
+    },
+    {
+      "name": "download",
+      "keywords": [
+        "download"
+      ],
+      "sha256": "5bfe94af6bbfa24049b8f1dc3e144cde530f4a0baf305b06bd4bb5b3fee115ef"
+    },
+    {
+      "name": "download-done",
+      "keywords": [
+        "done",
+        "download"
+      ],
+      "sha256": "22cb3c3653f42ee236afe99ea22b762ddca369f8a7d0a1166df61be77a5901a8"
+    },
+    {
+      "name": "draft",
+      "keywords": [
+        "draft"
+      ],
+      "sha256": "cd71cfb344ab8d8efaf35d698a1b7ada01a8078a380d83ae00a1a5a19499fe41"
+    },
+    {
+      "name": "drafts",
+      "keywords": [
+        "drafts"
+      ],
+      "sha256": "ef165e49a7d419bb85be1377860032eb9e6e957638adade2fcb95df6099f78da"
+    },
+    {
+      "name": "drag-indicator",
+      "keywords": [
+        "drag",
+        "indicator"
+      ],
+      "sha256": "8f75cdba8a09c011b46e175814ec2499c8e9f251b5810b73c038206d40e38997"
     },
     {
       "name": "drive-file-move",
@@ -313,11 +2380,50 @@
       "sha256": "b65d03f9c12f1a29426518fff4a74dc06cb7ad2f697637298fe83d3a9133dd0c"
     },
     {
+      "name": "ear",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "ear",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "31ebb7d1f94abc4e9d082096341ba27a376269b335f029e0169cf6461395e195"
+    },
+    {
+      "name": "ecg-heart",
+      "keywords": [
+        "ecg",
+        "heart"
+      ],
+      "sha256": "c2dedc027cafb55d8769e214e3b1938ec7d8f5b3b7d3c69fba021dfc23ff8fa4"
+    },
+    {
       "name": "eclinisense",
       "keywords": [
         "eclinisense"
       ],
       "sha256": "9f175381528cde45169f9bc7fc20de9af930ada1b324e7d916dbe0b296754327"
+    },
+    {
+      "name": "eco",
+      "keywords": [
+        "eco"
+      ],
+      "sha256": "cf10cf73bee2cefa5a459f50ce00a63b6994a9692659adc920896ba0f87969f5"
     },
     {
       "name": "edd",
@@ -327,12 +2433,120 @@
       "sha256": "abfd8b6148a5eb60c2dbe1131f1765aa0f6fe7a3a929548ffa17eed9a429a147"
     },
     {
+      "name": "edit",
+      "keywords": [
+        "edit"
+      ],
+      "sha256": "7ce012c2bab497dd45de96dddbf4f2d8e2edf9ba20d79a7c680b5f22ce94457e"
+    },
+    {
+      "name": "edit-calendar",
+      "keywords": [
+        "calendar",
+        "edit"
+      ],
+      "sha256": "7b9c7469bf5d0f90de5c23b6837e93c4f2f90cb3a7032d710973bb709b2adf9a"
+    },
+    {
       "name": "edit-document",
       "keywords": [
         "document",
         "edit"
       ],
-      "sha256": "42058789ba8559f83b8396ddb59f6cebe2d97e686e54e8e3a41bb0dab939dfe4"
+      "sha256": "ae859c69e5ee45f9ac82deaad31b80fd7832fbd6224e059c62d379831f5b7ad0"
+    },
+    {
+      "name": "edit-note",
+      "keywords": [
+        "edit",
+        "note"
+      ],
+      "sha256": "0a48d20dbfee24ec09e0ee29b4af240079c927c65e8496625f58651506e79293"
+    },
+    {
+      "name": "edit-notifications",
+      "keywords": [
+        "edit",
+        "notifications"
+      ],
+      "sha256": "69657071a800b0bb3476960a1c3a82fb156b9d3834cab785e10c83dfb3b86c2a"
+    },
+    {
+      "name": "edit-off",
+      "keywords": [
+        "edit",
+        "off"
+      ],
+      "sha256": "56dd77560ad5ac31d1ca4122c0a8f1f79fbcbb5fa09da71128565db02c70a77e"
+    },
+    {
+      "name": "edit-square",
+      "keywords": [
+        "edit",
+        "square"
+      ],
+      "sha256": "3abe4a4b4a5f894bafd9d3fae9d2b39d7ee27dda7d17db64925db52cdb65707d"
+    },
+    {
+      "name": "elderly",
+      "keywords": [
+        "elderly"
+      ],
+      "sha256": "ee94a234832dcfa14451b150c77e595e573eea11ea66134ca0cffaeeb3e7cc9a"
+    },
+    {
+      "name": "elderly-women",
+      "keywords": [
+        "elderly",
+        "women"
+      ],
+      "sha256": "3c5d7a7b055384b9aa677700aae77e4267a4748064f9ccbfd100abbd9236b3a5"
+    },
+    {
+      "name": "encrypted",
+      "keywords": [
+        "encrypted"
+      ],
+      "sha256": "4e12b277026ca0933a2d38975eb80d08bcb52450cd0b2871766074c9d9d8b11f"
+    },
+    {
+      "name": "endocrinology",
+      "keywords": [
+        "endocrinology"
+      ],
+      "sha256": "73b2210b18b4bb35ca3b71b24d88f40ab30b48f41763ae8a34d4e0656b9f3303"
+    },
+    {
+      "name": "error",
+      "keywords": [
+        "error"
+      ],
+      "sha256": "088bc3f1bfab0d9801171b9456e726cb5ec5d558b1c732ea0470221d7b248cef"
+    },
+    {
+      "name": "error-suppress-clicked",
+      "keywords": [
+        "clicked",
+        "error",
+        "suppress"
+      ],
+      "sha256": "3b49aa9f341eb1e530ee77c23112936d4db95001473fd71ee139c405f5a22d4e"
+    },
+    {
+      "name": "error-suppress-default",
+      "keywords": [
+        "default",
+        "error",
+        "suppress"
+      ],
+      "sha256": "931e08751735c2a97bc4933816ea5a518d54f05e351c51d18620dbcd21084c92"
+    },
+    {
+      "name": "euro",
+      "keywords": [
+        "euro"
+      ],
+      "sha256": "a149a56deb28d266270a801aabed08c1805652f95bdedc6a0f03b5e11a90f817"
     },
     {
       "name": "eva",
@@ -340,6 +2554,14 @@
         "eva"
       ],
       "sha256": "bbb8e55d76ca7b4b84421b6b7d7e10cfbbb7ef0d0fbfc31290574bf36de65fa0"
+    },
+    {
+      "name": "export-notes",
+      "keywords": [
+        "export",
+        "notes"
+      ],
+      "sha256": "574e3ed1b688caf6ae5db00cdf69515a74239dde350785cb1b46db8ff4e01b7f"
     },
     {
       "name": "external-donor",
@@ -350,12 +2572,100 @@
       "sha256": "0259bd3b65a424f0152fcd51d5a11f83b2385d1fb983553c5cb205007076857d"
     },
     {
+      "name": "external-records",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "external",
+        "label",
+        "meaningful",
+        "records",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "2891a481ed9dc20e6d2172f9d119a6617d23eb6d3c2980060abdb44a46256e52"
+    },
+    {
+      "name": "eyeglasses",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "eyeglasses",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "32831f8fdf8c7b4daaed7338336abe100f59f30b9351d0be9dbf0aa2fa4d3fcc"
+    },
+    {
+      "name": "falling",
+      "keywords": [
+        "falling"
+      ],
+      "sha256": "f326625e951d60d84cfd5e4bf363a705aff9ccfcca9446262de7250893b13c08"
+    },
+    {
+      "name": "family-group",
+      "keywords": [
+        "family",
+        "group"
+      ],
+      "sha256": "c2fa645f0ef3d5da2de5fa13d096aa3b7572bb0f79d0dbfbf90304a3ec7a1c20"
+    },
+    {
       "name": "family-history",
       "keywords": [
         "family",
         "history"
       ],
       "sha256": "e78f63faa7489304b34c4810a94da2261c8765fdf65e2fa9083c5e8fce09f836"
+    },
+    {
+      "name": "fast-rewind",
+      "keywords": [
+        "fast",
+        "rewind"
+      ],
+      "sha256": "59cc226822779269068edc31f942cb766a689bdca548b6fb27a0fe787caccb43"
+    },
+    {
+      "name": "favorite-filled",
+      "keywords": [
+        "favorite",
+        "filled"
+      ],
+      "sha256": "9687a1855f5415166ed83638d3069ccfa6b50c84c1550f5a62649909df7b34c5"
+    },
+    {
+      "name": "favorite-unfilled",
+      "keywords": [
+        "favorite",
+        "unfilled"
+      ],
+      "sha256": "b485d2d888afb4d1d5d0a7ab118eb014c4cd978c9b272546b2c3915188e7f7d3"
     },
     {
       "name": "fax-back",
@@ -366,25 +2676,611 @@
       "sha256": "6d4e127b37891ffe6d316e961f2389c0d18b275f9856f55172b8da91ca38cc69"
     },
     {
+      "name": "female",
+      "keywords": [
+        "female"
+      ],
+      "sha256": "47f99e2eee511a753ba75f41d8cb491d1b9a9577cc60afed61f7e0347f965364"
+    },
+    {
+      "name": "female-condom",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "condom",
+        "confirm",
+        "female",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "8189b6e6a82aca90d4ef5c57ec0046ba503cc524d4832c7b0910573afd92ad4d"
+    },
+    {
+      "name": "femur",
+      "keywords": [
+        "femur"
+      ],
+      "sha256": "1f03c951a59280d5de77d9bdf8cb24fb884a83c632fd04f711085a6506f3192f"
+    },
+    {
+      "name": "file-copy",
+      "keywords": [
+        "copy",
+        "file"
+      ],
+      "sha256": "c4590e10c471d2a6437077438e22de3ecc64559276e6958cff627d4382b36b42"
+    },
+    {
+      "name": "file-download-off",
+      "keywords": [
+        "download",
+        "file",
+        "off"
+      ],
+      "sha256": "861ad61039ec04232f97a354884f08156f2dfae0758e33c00ed54bd59fe0be37"
+    },
+    {
+      "name": "file-save",
+      "keywords": [
+        "file",
+        "save"
+      ],
+      "sha256": "b08902fe28e4a4d851bc54639d0f5f98e9600b699e695135616aa9dcca264020"
+    },
+    {
+      "name": "file-upload-off",
+      "keywords": [
+        "file",
+        "off",
+        "upload"
+      ],
+      "sha256": "5782e0124655a20c73e1727031e93db9af7c7ed4ff972297af82c3e805c6de17"
+    },
+    {
+      "name": "filter",
+      "keywords": [
+        "filter"
+      ],
+      "sha256": "bd5cd9b3f3b3550fb1016f8a4dae508a6026d133b8c928c3578be29486570903"
+    },
+    {
+      "name": "find-replace",
+      "keywords": [
+        "find",
+        "replace"
+      ],
+      "sha256": "43f3fea7e06716efca86c6918bfcfb0d3e5a6092040c8b5c6230899b5be38fd3"
+    },
+    {
+      "name": "fingerprint",
+      "keywords": [
+        "fingerprint"
+      ],
+      "sha256": "172cf0f1b1913ef24b9554db05d2535748dfdb9d933fe0151d1826b28a3d5836"
+    },
+    {
+      "name": "fingerprint-off",
+      "keywords": [
+        "fingerprint",
+        "off"
+      ],
+      "sha256": "d625854b5a23e8e397609e91dcbd730bf937b8b3d6fdd0fff8d564318f31a901"
+    },
+    {
+      "name": "first-page",
+      "keywords": [
+        "first",
+        "page"
+      ],
+      "sha256": "9a46ab63a30a14e1e6f65c6d24793955f473ae6f82a6b3dd331fbe611e38ae9f"
+    },
+    {
+      "name": "fit-screen",
+      "keywords": [
+        "fit",
+        "screen"
+      ],
+      "sha256": "f00ee75d28482f55bdc3b8bcd56dde85368b7339b6eab6698cd5cbdba5caaece"
+    },
+    {
+      "name": "flood",
+      "keywords": [
+        "flood"
+      ],
+      "sha256": "b9523b5529f87085c2d21f36a174936b191633baabb23d1c64fcf5a76b97ad2c"
+    },
+    {
       "name": "flowsheet",
       "keywords": [
         "flowsheet"
       ],
-      "sha256": "6e3a2b116f059eaf0dd9b51d0d7e9b90faefe67103dff764fae6ef1034f7e6df"
+      "sha256": "9dee952647f36fec0a828b5386165e1d285dd932b7dbf13c51b6437983b6626a"
+    },
+    {
+      "name": "fluid",
+      "keywords": [
+        "fluid"
+      ],
+      "sha256": "923b7450780371f01c2133b33e5d1b8f2b88dcea453ca427ca7cbb4c50f89ac6"
+    },
+    {
+      "name": "fluid-balance",
+      "keywords": [
+        "balance",
+        "fluid"
+      ],
+      "sha256": "db8394a00115ef634272dadab457e2bcd6d876f73db4cffc4f65babd5ce8b7c3"
+    },
+    {
+      "name": "fluid-med",
+      "keywords": [
+        "fluid",
+        "med"
+      ],
+      "sha256": "2e606a590f52d441c9254c2b82e1eb93d41ce279879b6cfb75424d69c91acfdd"
+    },
+    {
+      "name": "folder",
+      "keywords": [
+        "folder"
+      ],
+      "sha256": "f45a34aa774b3ddecba782e7759dfe3e811aab62932b8d430ca2982b39bb381a"
+    },
+    {
+      "name": "folder-copy",
+      "keywords": [
+        "copy",
+        "folder"
+      ],
+      "sha256": "18217fc5191be44f960e95e99496534148d5cbd338f54ef51f4b3fbf57f3ce3b"
+    },
+    {
+      "name": "folder-managed",
+      "keywords": [
+        "folder",
+        "managed"
+      ],
+      "sha256": "58e7e1768c8835ae59f8a9422d49913a5e266e47ee1875a9cff2a0a2f6a20155"
+    },
+    {
+      "name": "folder-off",
+      "keywords": [
+        "folder",
+        "off"
+      ],
+      "sha256": "b1bb5aca4e69f27eb9fe97c93f7bd80c6e5c0a1fede168fd360d955733049d14"
+    },
+    {
+      "name": "folder-shared",
+      "keywords": [
+        "folder",
+        "shared"
+      ],
+      "sha256": "5b4c162037334d7606367c255444550d5c911e6d1f3d58818ee673355c76497b"
+    },
+    {
+      "name": "foot",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "foot",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "69ecc63bc05693c996f00b4432bb246c186f1330d49ea545449a1ef1baeb6961"
+    },
+    {
+      "name": "foot-bones",
+      "keywords": [
+        "bones",
+        "foot"
+      ],
+      "sha256": "28e45b8c8f45617e5f22aaab2f0aaab583d0c7968288baccda45ee47959e5dfd"
     },
     {
       "name": "form-a",
       "keywords": [
         "form"
       ],
-      "sha256": "0880bd80a123815b3c3b9cbfc160aa3c36dbadda318daa001515f30cd2ca574d"
+      "sha256": "05b7f1377737a98aa41161dc2f66028bb95eca4026f0e0579d99d82e1c7febe8"
+    },
+    {
+      "name": "format-align-center",
+      "keywords": [
+        "align",
+        "center",
+        "format"
+      ],
+      "sha256": "9a545df2f2c2f3e40c383d237125d09834c554c3dcea0d505a07530d2f933769"
+    },
+    {
+      "name": "format-align-justify",
+      "keywords": [
+        "align",
+        "format",
+        "justify"
+      ],
+      "sha256": "d141ca5a1a531e47c1c73ae6ad41a7fe2b8a128a85233e28ac7451a50a933ea5"
+    },
+    {
+      "name": "format-align-left",
+      "keywords": [
+        "align",
+        "format",
+        "left"
+      ],
+      "sha256": "5f11ebfdc0ce23973fc2e3eb1dd9eb6e3c727ca8914ff18ce1766195f3073b6a"
+    },
+    {
+      "name": "format-align-right",
+      "keywords": [
+        "align",
+        "format",
+        "right"
+      ],
+      "sha256": "cb61ac96643d4b62dfb415ae0d7cbc52e8d8e21e613b4b89dfbe7b8311601c79"
+    },
+    {
+      "name": "format-bold",
+      "keywords": [
+        "bold",
+        "format"
+      ],
+      "sha256": "d7f9bc510356ddff6decc115eb46f5cffa922935595178ff011d85a8066183f4"
+    },
+    {
+      "name": "format-clear",
+      "keywords": [
+        "clear",
+        "format"
+      ],
+      "sha256": "8848cbef8ff609eff03b6369f5cee62085000c2c9d0cbcddc9c20cae1ac392a8"
+    },
+    {
+      "name": "format-color-text",
+      "keywords": [
+        "color",
+        "format",
+        "text"
+      ],
+      "sha256": "514340609a220114424e78632d72ba80b830352855470e210197bd507660a130"
+    },
+    {
+      "name": "format-image-back",
+      "keywords": [
+        "back",
+        "format",
+        "image"
+      ],
+      "sha256": "80ed9e1445cb4d465aacbc2c80179fe82556188de73714de7a088220a7be446c"
+    },
+    {
+      "name": "format-image-break-left",
+      "keywords": [
+        "break",
+        "format",
+        "image",
+        "left"
+      ],
+      "sha256": "79c8dcaebcfad0a4152ad49f1cd19af007477fdf652fd89ab881981c31cde6a8"
+    },
+    {
+      "name": "format-image-break-right",
+      "keywords": [
+        "break",
+        "format",
+        "image",
+        "right"
+      ],
+      "sha256": "d78c97102d63c95233f89a374b71196a02fe02bc2329cb7c5c933394949379e8"
+    },
+    {
+      "name": "format-image-front",
+      "keywords": [
+        "format",
+        "front",
+        "image"
+      ],
+      "sha256": "5f61d1561c98c75823f2fc62578a6014392d29cd25fc8de61161c65e883843aa"
+    },
+    {
+      "name": "format-italic",
+      "keywords": [
+        "format",
+        "italic"
+      ],
+      "sha256": "74d90458c63b325d9240ff51018fb9063ef6d89556e1dcda4cef5c70c624b8d5"
+    },
+    {
+      "name": "format-size",
+      "keywords": [
+        "format",
+        "size"
+      ],
+      "sha256": "7ac5e4a5b4196b23c3f30c97b2bfa3a6d075659ee06b088ee1f8922a55f48e2c"
+    },
+    {
+      "name": "format-strikethrough",
+      "keywords": [
+        "format",
+        "strikethrough"
+      ],
+      "sha256": "dbe1fe875cc1e3a9117c597a9b1b77b04e0ddac721aa080dd1b58ba51f341d6c"
+    },
+    {
+      "name": "format-text-wrap",
+      "keywords": [
+        "format",
+        "text",
+        "wrap"
+      ],
+      "sha256": "12469a34abb35aab5386a21feb640239cf4174c9887ef564e9266db87ae180a3"
+    },
+    {
+      "name": "format-underlined",
+      "keywords": [
+        "format",
+        "underlined"
+      ],
+      "sha256": "b31a02959b11d4f6f310399bc3748bd626b955bcfafc2f734d6a2490610b9957"
+    },
+    {
+      "name": "forms-hub",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "forms",
+        "hub",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "9b824dfe9a59b80bf0e3e568dfa7d05848aa34c55dc6495daa48d6fff85cb869"
+    },
+    {
+      "name": "forum",
+      "keywords": [
+        "forum"
+      ],
+      "sha256": "06a83ba695223932f2efffd7eaaa07c48911f764574f75b50a5d91b181d9708e"
+    },
+    {
+      "name": "forward",
+      "keywords": [
+        "forward"
+      ],
+      "sha256": "c81fd02b78a4873ed36bb75310eb811d6ebd281e5fc06d453c24b9ae6f4a1e5f"
+    },
+    {
+      "name": "forward-10",
+      "keywords": [
+        "10",
+        "forward"
+      ],
+      "sha256": "cadec5d15bf90e3db8f70211555d0d883460450771039be2fa6f190ae36b1a79"
+    },
+    {
+      "name": "forward-30",
+      "keywords": [
+        "30",
+        "forward"
+      ],
+      "sha256": "c0fee08583c2e7cdc0a6ab6deabfd3ee53c20ab8ba31e6c5ea57ca79919d3027"
+    },
+    {
+      "name": "forward-5",
+      "keywords": [
+        "forward"
+      ],
+      "sha256": "e34d589f18ca7a979baaabac3c65d084cbab38eb75d3f71a7172bc6274a7fc57"
+    },
+    {
+      "name": "forward-to-inbox",
+      "keywords": [
+        "forward",
+        "inbox",
+        "to"
+      ],
+      "sha256": "2a1a24f840ef5ea24af532784b027afa05ac171a6a5f82bb86efc31257c4c9fe"
+    },
+    {
+      "name": "free-cancellation",
+      "keywords": [
+        "cancellation",
+        "free"
+      ],
+      "sha256": "2667da799ba8fdf2efe2ff42e8f48d0562bb509168f42289da427e4025ca0cfb"
+    },
+    {
+      "name": "fullscreen",
+      "keywords": [
+        "fullscreen"
+      ],
+      "sha256": "5d58159af734b3b10549efe32fc88b79459fc0efa882ccb8a120d4fd09ab5b9d"
+    },
+    {
+      "name": "fullscreen-exit",
+      "keywords": [
+        "exit",
+        "fullscreen"
+      ],
+      "sha256": "0d2db00d1d856d7fc7a2b0fc6c16052976c3a0fffb73f034ce11db4c472d51cc"
+    },
+    {
+      "name": "gastroenterology",
+      "keywords": [
+        "gastroenterology"
+      ],
+      "sha256": "87995bce949c276a15048a8b0b329e7bf299283a7cdf6188bea767bdf68d6b3e"
+    },
+    {
+      "name": "gavel",
+      "keywords": [
+        "gavel"
+      ],
+      "sha256": "c97e2a7afc045f6d36e5dcc579c228022df145e750f405967a113b41d872c791"
+    },
+    {
+      "name": "geine-orange",
+      "keywords": [
+        "geine",
+        "orange"
+      ],
+      "sha256": "f9d179b48533927ddc8275788e5cca0e2fabd4afa44e8c1395b46fb008b71b4a"
+    },
+    {
+      "name": "geine-white",
+      "keywords": [
+        "geine",
+        "white"
+      ],
+      "sha256": "571ea386e6824a4f9211bb5514c12f74d86d2b0ad84ecd88821c201d82905d37"
     },
     {
       "name": "genetics",
       "keywords": [
         "genetics"
       ],
-      "sha256": "343b0271543374d2d7178c54b903eee2af7a8f35370cc63df9e5b151819a7522"
+      "sha256": "4e13b608f6bf48bd6b5660b3a8510a6bccbe1c405d5fa27a31bbbe8deed700f0"
+    },
+    {
+      "name": "girl",
+      "keywords": [
+        "girl"
+      ],
+      "sha256": "b84b14da47d9ffb8af85c8ea110e905266952c52aa4e487741db74ac6043eba0"
+    },
+    {
+      "name": "gpp-maybe",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "gpp",
+        "label",
+        "maybe",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "8e7fb4859653054fcefc5f47301fc4647f64caebf28601daf0f0dda9b7d065d4"
+    },
+    {
+      "name": "grid-view",
+      "keywords": [
+        "grid",
+        "view"
+      ],
+      "sha256": "c78a7231d98e3e3ceb6b87a409678359e33c1cff72c1ad8a80ad0fe40c2d6165"
+    },
+    {
+      "name": "group-add",
+      "keywords": [
+        "add",
+        "group"
+      ],
+      "sha256": "eeb9cc70c1855f8953e79c2c5e5ee8ae9484be18b56d1208dc59405b58616148"
+    },
+    {
+      "name": "group-off",
+      "keywords": [
+        "group",
+        "off"
+      ],
+      "sha256": "8554e9ac04e5f8ef50b0b0ff90bb6c14803163f3fb37fcc8504877971de66d42"
+    },
+    {
+      "name": "group-remove",
+      "keywords": [
+        "group",
+        "remove"
+      ],
+      "sha256": "0dbd1d9406f6b2121f847c0c29db5cba287d6830a5fd886ba8fc3b1745e3ed58"
+    },
+    {
+      "name": "group-search",
+      "keywords": [
+        "group",
+        "search"
+      ],
+      "sha256": "26d76382c5b2480d8e70aec4a2c7f8a7fd693b89935e6e293767b9ac81403f89"
+    },
+    {
+      "name": "guardian",
+      "keywords": [
+        "guardian"
+      ],
+      "sha256": "d82742b7734910baf1d6a001b42c077c92a1fd9df4902f54f89673f78fade8cb"
+    },
+    {
+      "name": "gynecology",
+      "keywords": [
+        "gynecology"
+      ],
+      "sha256": "49013b6f5278c4113c74d9c1036275843facddfccfd937cb2c29930340a6ba10"
+    },
+    {
+      "name": "hand-bones",
+      "keywords": [
+        "bones",
+        "hand"
+      ],
+      "sha256": "8b8112d8a445494a1f50757809ecdd0a0e66fd738552c27a82e71a0e249385c8"
+    },
+    {
+      "name": "hand-package",
+      "keywords": [
+        "hand",
+        "package"
+      ],
+      "sha256": "df8a8ecbf4b7418884220341d45a8223d684972cf6524f54166480d6cc0fce12"
     },
     {
       "name": "hand-pointing",
@@ -395,6 +3291,30 @@
       "sha256": "ad302f123dfa68a00673e8c0cbe3de589e463d47b3f37eda02f028022d5dd8e3"
     },
     {
+      "name": "healow",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "healow",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "b366fc362054160ba9daab9d66acc5b86ed1261a6370856f7c519835b37df1d9"
+    },
+    {
       "name": "healow-insights",
       "keywords": [
         "healow",
@@ -403,11 +3323,179 @@
       "sha256": "ba32b14a85d9f803a0d71ce42fbf6217b0e62e4b7b6ad969bcb3da5780153190"
     },
     {
+      "name": "health-and-safety",
+      "keywords": [
+        "and",
+        "health",
+        "safety"
+      ],
+      "sha256": "186dc05af0e36a46fab7ddd2259466035d11fe5655e13879d3b0e3b5ae629b2d"
+    },
+    {
+      "name": "hearing",
+      "keywords": [
+        "hearing"
+      ],
+      "sha256": "fc25edee511d2776031097e66e7ccae28dcfc8dc12050250e9037102837fc5c0"
+    },
+    {
+      "name": "hearing-disabled",
+      "keywords": [
+        "disabled",
+        "hearing"
+      ],
+      "sha256": "3ed0340e4d24b4925839d878716c20a2cb608711c7805f8034bf3df0d0ca8ce7"
+    },
+    {
+      "name": "help",
+      "keywords": [
+        "help"
+      ],
+      "sha256": "f13cc0fd795cc37fab4db8da63d7fa161ef45a442b91306f41ae14529967d5d6"
+    },
+    {
+      "name": "hematology",
+      "keywords": [
+        "hematology"
+      ],
+      "sha256": "75b9ee1f45d3c0fc2571182ef059e4c6afa1b1133ca10d16a6ea4133e4e0e4eb"
+    },
+    {
+      "name": "hide-image",
+      "keywords": [
+        "hide",
+        "image"
+      ],
+      "sha256": "3c33b185e8733d188dad5f7fbc84c6fec31fcb71f093033b0ee7ae7ff0252c10"
+    },
+    {
+      "name": "high-temperature",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "high",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "temperature",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "ea84668c2531e1be18152f0c60cce0558fa062aa2d2e2f0707555e6bf6f94caf"
+    },
+    {
+      "name": "history",
+      "keywords": [
+        "history"
+      ],
+      "sha256": "98ea1ea1c4e1c217dc26ac539bbbe037aac80e17d7b6cdf28381875b872c3959"
+    },
+    {
+      "name": "history-off",
+      "keywords": [
+        "history",
+        "off"
+      ],
+      "sha256": "4ab8212d467acf844b6d71b42d6c40d48dd175b67655f43c09a343a0adf5516a"
+    },
+    {
+      "name": "home",
+      "keywords": [
+        "home"
+      ],
+      "sha256": "f9bc80de2ca5e096569e6cb433a2baefe4048feee422e1399ff9be86958d67f5"
+    },
+    {
       "name": "homunculus",
       "keywords": [
         "homunculus"
       ],
       "sha256": "b9504581ac24eb0e96c49fbd43216b0b773db3626d11d0859922f617cba1f29b"
+    },
+    {
+      "name": "horizontal-align-left",
+      "keywords": [
+        "align",
+        "horizontal",
+        "left"
+      ],
+      "sha256": "c271325de32c61361fee61b81ad417a34ba8069113d3eaf32d700417f8972282"
+    },
+    {
+      "name": "horizontal-align-right",
+      "keywords": [
+        "align",
+        "horizontal",
+        "right"
+      ],
+      "sha256": "1d6d3e3de5326189a87e18acc4befdfca023ba47750ed91fe8d3f6918da08535"
+    },
+    {
+      "name": "horizontal-distribute",
+      "keywords": [
+        "distribute",
+        "horizontal"
+      ],
+      "sha256": "1f037cb59a70769d49426212d4127b0edb8e35a05ac2e3eef75f5ee832258e15"
+    },
+    {
+      "name": "hospital",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "hospital",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "4b975c5a6b1fd99602955cab1aa069e2668a9cca2f9c451b67d2c654ac772b34"
+    },
+    {
+      "name": "hospital-bed",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "bed",
+        "before",
+        "communicates",
+        "confirm",
+        "hospital",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "4e4adc3f8fba369f284a46ea32ed795d7f695866d0e9613b5995deac59c5cea2"
     },
     {
       "name": "hourglass-top",
@@ -425,11 +3513,42 @@
       "sha256": "1441643d3b710d98f839e905f27108cde72a14d071632647f2fbac231fb316e7"
     },
     {
+      "name": "humerus",
+      "keywords": [
+        "humerus"
+      ],
+      "sha256": "b1b2633be3a4637a7314b8471ecf89bdbbad622e200685bcfed348a88c093ac0"
+    },
+    {
+      "name": "hypertension",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "hypertension",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "3fbf0776e96d26346ed6dad38eca87d9d3da60c63163fe614f5a2ef979d83194"
+    },
+    {
       "name": "image",
       "keywords": [
         "image"
       ],
-      "sha256": "1388e80199acad0af5c77992447c1d15e6a797e41b3bd160a4777b970beaef7b"
+      "sha256": "99d5ae01e725bfe2fde0a5c545abcbba18c35d3e3951a7709b1fa7be63804c1f"
     },
     {
       "name": "immunization",
@@ -446,11 +3565,105 @@
       "sha256": "b6e2cad7eb5ae10092130285a9bbbf786450ad673215b62eeff728d43e03dfa3"
     },
     {
+      "name": "inbox",
+      "keywords": [
+        "inbox"
+      ],
+      "sha256": "cb117e049d6d87c856298e39bc5288cd78e1c4729b705dff0f3cda917f5f1027"
+    },
+    {
+      "name": "inbox-customize",
+      "keywords": [
+        "customize",
+        "inbox"
+      ],
+      "sha256": "526324133d86dd19ff721ad6a987300db12bd4967e2ffee783344fb24f8986e9"
+    },
+    {
+      "name": "indeterminate-checkbox",
+      "keywords": [
+        "checkbox",
+        "indeterminate"
+      ],
+      "sha256": "c967b026eb301ff49f5d6a269715e353a8e94219e8fc09a3add9f8aaecf210f7"
+    },
+    {
+      "name": "info",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "info",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "42e0df6d10e8a279aa66128c3b5abae2e8f69ed1aa7f88e3f206cb9d27fb30e3"
+    },
+    {
+      "name": "inpatient",
+      "keywords": [
+        "inpatient"
+      ],
+      "sha256": "7d5e874c23ab3e2026160b00ddd7ec66008943ccbefccf084df0794c4cb4a858"
+    },
+    {
+      "name": "internal-records",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "internal",
+        "label",
+        "meaningful",
+        "records",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "80b7f5cca3b2ec0809fe4641150205c8e832270352fed4ffc1ff0145fc95cee0"
+    },
+    {
+      "name": "inventory",
+      "keywords": [
+        "inventory"
+      ],
+      "sha256": "a38ba1f68aa60244bcbe7d10fb342ffd44a8ca318c811d50160d970357abcf83"
+    },
+    {
       "name": "lab",
       "keywords": [
         "lab"
       ],
-      "sha256": "a100c18c34a0198912bbef102c27882e89af284f299f3b138ef444653ab68a9a"
+      "sha256": "4044e4109e13c2ac39e70939ae37fdf665badf3a40eefed44ede6d745cccf4c5"
+    },
+    {
+      "name": "lab-panel",
+      "keywords": [
+        "lab",
+        "panel"
+      ],
+      "sha256": "c80bd5632e8ab6727bde86b2dac9767cc3c85c2d8640f686d0a9ec3b2822efdf"
     },
     {
       "name": "lab-report",
@@ -469,12 +3682,520 @@
       "sha256": "83cbbd19fb0868169dd33b4874a9b2f79596def8480535d7d03e71dc5f3e484d"
     },
     {
+      "name": "lab-research",
+      "keywords": [
+        "lab",
+        "research"
+      ],
+      "sha256": "23b1c0972fd81711c07409ec51456d78af91375eccd10aa990f0e6d5444578ee"
+    },
+    {
+      "name": "language",
+      "keywords": [
+        "language"
+      ],
+      "sha256": "feedefc3820d2af1b64fd519902b35cdc8eac219eba2aa67f102df371903b222"
+    },
+    {
+      "name": "language-spanish",
+      "keywords": [
+        "language",
+        "spanish"
+      ],
+      "sha256": "2763a21be0c6acaa4a7dae1a470bc11b78ddce37bf7ca1d39ba6752863deb5ff"
+    },
+    {
+      "name": "language-us",
+      "keywords": [
+        "language",
+        "us"
+      ],
+      "sha256": "9b7542cb009240152631cacf804830f5c340f473f3c71591b7ae52118561c5d8"
+    },
+    {
+      "name": "last-page",
+      "keywords": [
+        "last",
+        "page"
+      ],
+      "sha256": "b582499ebc2879532f824530fd2d8e156d4d9052f86da761cb0f075da90bcaa4"
+    },
+    {
+      "name": "lightbulb",
+      "keywords": [
+        "lightbulb"
+      ],
+      "sha256": "732fdb664f346314a234a7e369fd0d9ff86bb7acdba89dc48ef64ba297ca6d11"
+    },
+    {
+      "name": "link",
+      "keywords": [
+        "link"
+      ],
+      "sha256": "f574d2fd4cfd36f560bef82e6bb8231bc4b6c559fc3882873cc4e8d31343055e"
+    },
+    {
+      "name": "link-off",
+      "keywords": [
+        "link",
+        "off"
+      ],
+      "sha256": "00f1a3fb8377aabe32db3b81c68efd8df55975ad4267040491006b5582947924"
+    },
+    {
+      "name": "lips",
+      "keywords": [
+        "lips"
+      ],
+      "sha256": "09e86685f16c6fe352b425919a8002debd450b3dee884c50998e4be0bce48ed5"
+    },
+    {
+      "name": "lists",
+      "keywords": [
+        "lists"
+      ],
+      "sha256": "0bb51a79298dfcf5814d3957b19f61e25592a47311b96185d2502c38b1f4d570"
+    },
+    {
+      "name": "local-hospital",
+      "keywords": [
+        "hospital",
+        "local"
+      ],
+      "sha256": "7924210edb37c190cd525fd04432c89a2046939949ee9a232fc8c8d181ffd133"
+    },
+    {
+      "name": "local-pharmacy",
+      "keywords": [
+        "local",
+        "pharmacy"
+      ],
+      "sha256": "f8428d1134b5ae278f8bc077e5b51f4ad5fcbeadfa8839e0903a47c6b74feca8"
+    },
+    {
+      "name": "location-off",
+      "keywords": [
+        "location",
+        "off"
+      ],
+      "sha256": "a2142406969368d94ca9312bf5104e24616d479ad8e47764cac409d4aab90958"
+    },
+    {
+      "name": "lock",
+      "keywords": [
+        "lock"
+      ],
+      "sha256": "ee1ffe767dcd5690b177b2bf34134d444975df53e4be912492f02e774edb3e37"
+    },
+    {
+      "name": "lock-open",
+      "keywords": [
+        "lock",
+        "open"
+      ],
+      "sha256": "620c500e0155a2ac15d406446be11ed35188b75ab7f43d6b9978f819d30cb424"
+    },
+    {
+      "name": "lock-reset",
+      "keywords": [
+        "lock",
+        "reset"
+      ],
+      "sha256": "deb21c60f1f45819e7bbf92ec4bdcbb202f4917ffd3beb3fc7ce6ddc190a5c68"
+    },
+    {
+      "name": "login",
+      "keywords": [
+        "login"
+      ],
+      "sha256": "109ed9eba717a96043e68bf547b251c6014e28e280493cf1b5f195bd0df970a4"
+    },
+    {
+      "name": "logout",
+      "keywords": [
+        "logout"
+      ],
+      "sha256": "5975717c4366d1b8023161a875777280c51f8d4f342d43933c8ea9416723e52d"
+    },
+    {
+      "name": "lowercase",
+      "keywords": [
+        "lowercase"
+      ],
+      "sha256": "4718073f671b3782c58fd7da967dc44402ee33474366de2d61aa888a0f53382b"
+    },
+    {
+      "name": "lungs",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "label",
+        "lungs",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "02a3b3c5a964c4c09ffe515ef1c9ad566bc7d6766c099ea1c09e28dfa58ebb0a"
+    },
+    {
+      "name": "mail",
+      "keywords": [
+        "mail"
+      ],
+      "sha256": "5af2edbc0bd66c8f884df8ea90b45c8a3cb0c4fad215bd2e61eb5ce394cf6f7d"
+    },
+    {
+      "name": "mail-gear",
+      "keywords": [
+        "gear",
+        "mail"
+      ],
+      "sha256": "13e6f814676480b64ae5d485f2f801f3e19d4cd2d3368901e7b2b13b96956977"
+    },
+    {
+      "name": "mail-lock",
+      "keywords": [
+        "lock",
+        "mail"
+      ],
+      "sha256": "4882050aa9019069e3efa269a541f3718c2a905c4f7414e4ce6b6ce0486ea5a0"
+    },
+    {
+      "name": "mail-person",
+      "keywords": [
+        "mail",
+        "person"
+      ],
+      "sha256": "dfb7f4ab5c6d64a6a2f3099c5e073e4610cc239dff575285e1a51ed058e689b2"
+    },
+    {
+      "name": "main-order",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "label",
+        "main",
+        "meaningful",
+        "order",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "8a295d55f26a903c8d349b0d712b5ec4c76873dfbd138d9cd400b8305f46e83e"
+    },
+    {
+      "name": "male",
+      "keywords": [
+        "male"
+      ],
+      "sha256": "3e274678e2f764e1f8d53dcc2d694def36d9908d404a30147c278a63d930f9fc"
+    },
+    {
+      "name": "man",
+      "keywords": [
+        "man"
+      ],
+      "sha256": "c431965b6ca354c5dd9bf835e5dca03e06b24169b23067225fa88675e9bbf34b"
+    },
+    {
       "name": "manage-account",
       "keywords": [
         "account",
         "manage"
       ],
       "sha256": "02db0bc66e359ee32932ccc285bf4ea496a0dc332b4f6a74e2fdec2b92e2ca8f"
+    },
+    {
+      "name": "manage-history",
+      "keywords": [
+        "history",
+        "manage"
+      ],
+      "sha256": "d9cc5ebf9be43619bb2bb438d256dd85e948ea51b5b08ac2c8bb30d70d868981"
+    },
+    {
+      "name": "map",
+      "keywords": [
+        "map"
+      ],
+      "sha256": "ba9e58bb0a59805a06a76b9066e9b04c3df35e20e8369c8608ff1498dfa15f73"
+    },
+    {
+      "name": "map-search",
+      "keywords": [
+        "map",
+        "search"
+      ],
+      "sha256": "e71efb354fef0f2522c19e41ff4df37fa1144fe24fbdcc4966f7d73008358f92"
+    },
+    {
+      "name": "mark-as-unread",
+      "keywords": [
+        "as",
+        "mark",
+        "unread"
+      ],
+      "sha256": "6b122d34c05f64986e66da918d33c48fe7777d49ad6e0f365e8b073702e495d7"
+    },
+    {
+      "name": "mark-chat-read",
+      "keywords": [
+        "chat",
+        "mark",
+        "read"
+      ],
+      "sha256": "cfd98eccb0958b3bbef0c930b37ae295d37eec56af4098988df45b80bd521def"
+    },
+    {
+      "name": "mark-email-read",
+      "keywords": [
+        "email",
+        "mark",
+        "read"
+      ],
+      "sha256": "0c4d220149056800a16f7424a8efc056859e613b6311dedba1a5895471f48019"
+    },
+    {
+      "name": "mark-email-unread",
+      "keywords": [
+        "email",
+        "mark",
+        "unread"
+      ],
+      "sha256": "edcc4d58e3469284f39641636fd1984725ebaebe2b09674946c9af166c28ad98"
+    },
+    {
+      "name": "mark-unread-chat",
+      "keywords": [
+        "chat",
+        "mark",
+        "unread"
+      ],
+      "sha256": "50bdcb1c852ee6a1d0b5f002c7da7b51496f2fd99828014a64453bf520ddb0c5"
+    },
+    {
+      "name": "mask",
+      "keywords": [
+        "mask"
+      ],
+      "sha256": "599fa91ca2ea0d762daf8f1491bd542cedd1212a08fef7daa447755f58155736"
+    },
+    {
+      "name": "match-case",
+      "keywords": [
+        "case",
+        "match"
+      ],
+      "sha256": "07b0c85e84dc3cc48aad8933ac5b9978613ecc46e812d7a4ac7af9f46e09934e"
+    },
+    {
+      "name": "match-case-off",
+      "keywords": [
+        "case",
+        "match",
+        "off"
+      ],
+      "sha256": "e34adf69df7e3c29848bde0339a4cfb9e4cbcdb4cf5b02b5c710ab4f24c1278d"
+    },
+    {
+      "name": "maximize",
+      "keywords": [
+        "maximize"
+      ],
+      "sha256": "c5a876db330a98041f1911d8d4516231447c02c535d121ebf1cbb9aa8e9ebc4b"
+    },
+    {
+      "name": "me",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "label",
+        "me",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "9881c0db659273ee41bdb309546d520d1090d4897865a413545b95928a453753"
+    },
+    {
+      "name": "medical-information",
+      "keywords": [
+        "information",
+        "medical"
+      ],
+      "sha256": "f6c96d3f45720bb67682a464fb8594c06c1b7e105917237e679296de6da0e0e9"
+    },
+    {
+      "name": "medical-mask",
+      "keywords": [
+        "mask",
+        "medical"
+      ],
+      "sha256": "b179a9ac51fbbce61daf3024609e06b687403d014dff63786527606d697414a0"
+    },
+    {
+      "name": "medical-services",
+      "keywords": [
+        "medical",
+        "services"
+      ],
+      "sha256": "57f3feb6d657a28ef6aaf49a01e720d9d4ac4e4e08d5a6a4ea9db2f82346c2f0"
+    },
+    {
+      "name": "medical-summary",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "medical",
+        "redistribution",
+        "rights",
+        "status",
+        "summary",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "3400ca41bc460001f4710fd7306a19d36e5d4ec237a44da5accbed882a8fa283"
+    },
+    {
+      "name": "medication",
+      "keywords": [
+        "medication"
+      ],
+      "sha256": "d71781e616248a0f13c81f2499da621450cf48fc5aaa4ef00669567484dc9360"
+    },
+    {
+      "name": "medication-liquid",
+      "keywords": [
+        "liquid",
+        "medication"
+      ],
+      "sha256": "c86016dbf1667cb8f0137257124ec5261a3947f1bdc303e6978b236a1d7644e2"
+    },
+    {
+      "name": "medicine-container",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "container",
+        "label",
+        "meaningful",
+        "medicine",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "eaf564f80693e88f029f13d953b635fef0fe0679271efcef140b2535a000f916"
+    },
+    {
+      "name": "menu",
+      "keywords": [
+        "menu"
+      ],
+      "sha256": "ee254d74ce1e6915c0b1c20d7f27c6cb2a1148e33324c4792d8bb505163b52b5"
+    },
+    {
+      "name": "menu-book",
+      "keywords": [
+        "book",
+        "menu"
+      ],
+      "sha256": "9f20c45404e6e6a826321725d5aa6af48e71b17acac86a273fa379a2fad1a6ac"
+    },
+    {
+      "name": "merge",
+      "keywords": [
+        "merge"
+      ],
+      "sha256": "8148ac61b76f66f28acfbe564a7ae8ee86e808d07b27fc3a0ac31342124870bb"
+    },
+    {
+      "name": "merge-type",
+      "keywords": [
+        "merge",
+        "type"
+      ],
+      "sha256": "1b6700da289b4845e60376ba53ba5e96fad99fb58dc69bcbefb53fec6637de71"
+    },
+    {
+      "name": "mic",
+      "keywords": [
+        "mic"
+      ],
+      "sha256": "baa15f5904703ef76e6763f97299e266ac6b3f9544f7f97e723b446a2fd9266b"
+    },
+    {
+      "name": "mic-off",
+      "keywords": [
+        "mic",
+        "off"
+      ],
+      "sha256": "96e07375dc5ce094a05e0936919846aae643df6549ae1e625c5be533f5d51745"
+    },
+    {
+      "name": "microbiology",
+      "keywords": [
+        "microbiology"
+      ],
+      "sha256": "3dca7d16dd9e8c87fbc446a01311ceaddb99793497eb4c69153014d597ad0753"
+    },
+    {
+      "name": "minimize",
+      "keywords": [
+        "minimize"
+      ],
+      "sha256": "3122e793d27ca6779bcf151c119d840c170e2126af6a96553308010f7848418e"
     },
     {
       "name": "mobile",
@@ -484,11 +4205,128 @@
       "sha256": "558bd0ea9b38458d29cdad06b58813d829626729529dfcfc56951667cb06feb3"
     },
     {
+      "name": "money-off",
+      "keywords": [
+        "money",
+        "off"
+      ],
+      "sha256": "d22cbea654f2a9c18af69d92aaf470ccf5bec003425375d11a7db80db05f2417"
+    },
+    {
+      "name": "monitor-heart",
+      "keywords": [
+        "heart",
+        "monitor"
+      ],
+      "sha256": "776fc78f773daced41793aabc9aa5db4f72ad69be1c359336b313b660d3a9673"
+    },
+    {
+      "name": "monitoting",
+      "keywords": [
+        "monitoting"
+      ],
+      "sha256": "a9c424e6e54f83f899f85d6c76ea401678db3d9e45bb51b034def5ab460acb02"
+    },
+    {
+      "name": "mood",
+      "keywords": [
+        "mood"
+      ],
+      "sha256": "d6ea27f6f5cbbc34a316118b16cd040689e53f8c15b6243747d7a70b393e31a8"
+    },
+    {
+      "name": "mood-bad",
+      "keywords": [
+        "bad",
+        "mood"
+      ],
+      "sha256": "731e3bb0e4a0960f71b86e8b511f5f520a94c290526bb040fcac1bc9e09a8d57"
+    },
+    {
+      "name": "moon-stars",
+      "keywords": [
+        "moon",
+        "stars"
+      ],
+      "sha256": "303238e03d4291b36075bf268fa0be8cc45bd463fb5f05947293208baa82ca9a"
+    },
+    {
+      "name": "more-horiz",
+      "keywords": [
+        "horiz",
+        "more"
+      ],
+      "sha256": "7f9f539cb15d9266fbb12a3eacdb9951adcec0d1be59b251c37d68c2b148af84"
+    },
+    {
+      "name": "more-vert",
+      "keywords": [
+        "more",
+        "vert"
+      ],
+      "sha256": "4ca4c23f01ec7b3f2c977c9b22cbddb3bd9d40d784db29906aaee1561a62dd9e"
+    },
+    {
+      "name": "move-to-inbox",
+      "keywords": [
+        "inbox",
+        "move",
+        "to"
+      ],
+      "sha256": "0685042a8826dbb244c1883033972a5e8f0f108e1da1a0abb6f2e3fd872e5b32"
+    },
+    {
+      "name": "moving-beds",
+      "keywords": [
+        "beds",
+        "moving"
+      ],
+      "sha256": "d86e14a0dd6177bd93d84c56d40c764f543c152c70b6c220500be968aae6011e"
+    },
+    {
       "name": "ndc",
       "keywords": [
         "ndc"
       ],
       "sha256": "5e24af60c2715758a07f29f25d4fb2fec70aad2dcefe51862fb193f31550b20a"
+    },
+    {
+      "name": "nephrology",
+      "keywords": [
+        "nephrology"
+      ],
+      "sha256": "708a09343c507d989387597a207116be2fcb2025b6950e6d041fe2dbdf8fcf28"
+    },
+    {
+      "name": "network-manage",
+      "keywords": [
+        "manage",
+        "network"
+      ],
+      "sha256": "f081f9b2cf6770ea042f18a236f74955e2b1031adff1fc616c62541cd123a12a"
+    },
+    {
+      "name": "neurology",
+      "keywords": [
+        "neurology"
+      ],
+      "sha256": "d3dd882aa3bb1de6d955ddc16c78f795aad3ecb23f214b643af789dd418473c7"
+    },
+    {
+      "name": "no-sound",
+      "keywords": [
+        "no",
+        "sound"
+      ],
+      "sha256": "f95c2da3786bdd8bfe922632b653d83591a150c3733aa248927d616ad63acff3"
+    },
+    {
+      "name": "not-accessible",
+      "keywords": [
+        "accessible",
+        "not"
+      ],
+      "sha256": "f0f14c5d8fc2b5375dd9880674ed349447561c009412c54a19e5c6c49fbae1ca"
     },
     {
       "name": "not-confidential-user",
@@ -498,6 +4336,77 @@
         "user"
       ],
       "sha256": "3e3ffc1d7c6150dd72783ca7efb7e6d1f4765620c560b7c9c1cc1e4e58a05447"
+    },
+    {
+      "name": "note-add",
+      "keywords": [
+        "add",
+        "note"
+      ],
+      "sha256": "2f149f861fe5d3718f40eadedb871322dfeea74e583d19b12b6dd3e50f06693a"
+    },
+    {
+      "name": "notification-add",
+      "keywords": [
+        "add",
+        "notification"
+      ],
+      "sha256": "38dcc980f0cc00a5e57ff74f16db9c0a564013fe6e9416efe0a1771c47d84027"
+    },
+    {
+      "name": "notification-settings",
+      "keywords": [
+        "notification",
+        "settings"
+      ],
+      "sha256": "65796623a7734f92205969c73438c13d4a6374a9e579f5c16500bffc9072fd57"
+    },
+    {
+      "name": "notification-sound",
+      "keywords": [
+        "notification",
+        "sound"
+      ],
+      "sha256": "32030b4f740b797f74fb9257a03827421853467c610dc4fccd70f6f6b2739360"
+    },
+    {
+      "name": "notifications",
+      "keywords": [
+        "notifications"
+      ],
+      "sha256": "bfc64d280df4d4b6ee21ca1fd365bcd04fe07f297de575f6211c28832e455dc4"
+    },
+    {
+      "name": "notifications-important",
+      "keywords": [
+        "important",
+        "notifications"
+      ],
+      "sha256": "8c8c4b62c0adee2d1306c6f68b373be634cdf1222948acd2a847d1e8ef2123b4"
+    },
+    {
+      "name": "notifications-off",
+      "keywords": [
+        "notifications",
+        "off"
+      ],
+      "sha256": "5c5720c899ccd83671a11b13f7093c4303f69b2b6d639078d0494e1b4a325b11"
+    },
+    {
+      "name": "notifications-paused",
+      "keywords": [
+        "notifications",
+        "paused"
+      ],
+      "sha256": "e70dd35649f525b6fbbb8773dc6259eb3705b8e19b1e3cc0d47c867ebb219b2b"
+    },
+    {
+      "name": "notifications-unread",
+      "keywords": [
+        "notifications",
+        "unread"
+      ],
+      "sha256": "8c949fe198429404aa15adfd15ef1814e27288c1b6239118abaaabcbd60fa7f3"
     },
     {
       "name": "obgyn",
@@ -515,12 +4424,361 @@
       "sha256": "dd9785d4e851ba0f067ab46d0cc7e0734e2a26b5d76dba9a6343e2ccb29dd198"
     },
     {
+      "name": "odontology-implant",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "implant",
+        "label",
+        "meaningful",
+        "odontology",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "36a73a9aad3142da38edc5413166bc56c23bb813409a1c1775e469293796e1db"
+    },
+    {
+      "name": "oncology",
+      "keywords": [
+        "oncology"
+      ],
+      "sha256": "b139d00eb6117cd879a5a5d36db5fcca424aca666133840faff28edd8d1d08a3"
+    },
+    {
+      "name": "open-in-full",
+      "keywords": [
+        "full",
+        "in",
+        "open"
+      ],
+      "sha256": "65dc1b3ffe675e77a9ecfc26d2c5bf9dfd2778345d9fbe5cb368d281d5b95569"
+    },
+    {
+      "name": "open-in-new",
+      "keywords": [
+        "in",
+        "new",
+        "open"
+      ],
+      "sha256": "fba14f9053c9e7a360d137e75e4f106c947dd1f8c7b5b5149d996f038005ef87"
+    },
+    {
+      "name": "opthalmology",
+      "keywords": [
+        "opthalmology"
+      ],
+      "sha256": "390eb244423a4aca5a2dd035ebecb5610150252841cd8f99571ad3e9b4db30ca"
+    },
+    {
+      "name": "oral-disease",
+      "keywords": [
+        "disease",
+        "oral"
+      ],
+      "sha256": "53324aa73d03fe606ddfb2084f0dc2e4fa9906d0eec3205fad0043879f3368e1"
+    },
+    {
+      "name": "order-approve",
+      "keywords": [
+        "approve",
+        "order"
+      ],
+      "sha256": "6dee2fa88b29b60e321db0f7a7e880340bb98ba826cf03c01bb06a47f5b0f7c2"
+    },
+    {
       "name": "order-set",
       "keywords": [
         "order",
         "set"
       ],
       "sha256": "a0181b35401c2aabbff7bc11eec2845567ea18084c53ff196384bcb305d631b2"
+    },
+    {
+      "name": "orthopedics",
+      "keywords": [
+        "orthopedics"
+      ],
+      "sha256": "6c64d39ca1c3b3d1351b622411ce66c4cd137b99528b1ed4a420e8a20616638b"
+    },
+    {
+      "name": "outbox",
+      "keywords": [
+        "outbox"
+      ],
+      "sha256": "56f25f4bcf04962b495222d0ec633d79d5a474fead7215479186fe90947b135c"
+    },
+    {
+      "name": "outgoing-mail",
+      "keywords": [
+        "mail",
+        "outgoing"
+      ],
+      "sha256": "169015ab75645ca657a3fd9037f23dfa36e5289157f423846237839a826992c8"
+    },
+    {
+      "name": "outpatient",
+      "keywords": [
+        "outpatient"
+      ],
+      "sha256": "6eb210908f0948e677b09774dc17634e70700b49a2c15454edc7093d8addb93b"
+    },
+    {
+      "name": "outpatient-med",
+      "keywords": [
+        "med",
+        "outpatient"
+      ],
+      "sha256": "9388ab9e87fee9f29b2ab0f5e6b6918510c9c2af6ea3b6ed73b94ca0044ce765"
+    },
+    {
+      "name": "overview",
+      "keywords": [
+        "overview"
+      ],
+      "sha256": "976c941fd8819755211cb7a4d3277104ea4823dcc8e4c4fa13d6ad5b6fd71d86"
+    },
+    {
+      "name": "oxygen-saturation",
+      "keywords": [
+        "oxygen",
+        "saturation"
+      ],
+      "sha256": "5a81b2bbd25145dd5ea1e9c1ba255175d353bb3de0780ad036789f5846ac3f82"
+    },
+    {
+      "name": "package",
+      "keywords": [
+        "package"
+      ],
+      "sha256": "37aa29e332661763243287871cee054d7346502829497afdf531b7ec8b083527"
+    },
+    {
+      "name": "partly-cloudy-day",
+      "keywords": [
+        "cloudy",
+        "day",
+        "partly"
+      ],
+      "sha256": "d7786cbd8eda50d36e521d03aab43feb93b220e4aabf56f11ae9f5e2bcdd656e"
+    },
+    {
+      "name": "partly-cloudy-night",
+      "keywords": [
+        "cloudy",
+        "night",
+        "partly"
+      ],
+      "sha256": "9845f72f9bbbc303d58e2eb7f2af0bc43815c6113f751e52818550452ccf690a"
+    },
+    {
+      "name": "patient-education",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "education",
+        "label",
+        "meaningful",
+        "patient",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "4779e254045345b4540d7fa3d14aa84b5ef552b0cc0ea2b747a802c0cd05d292"
+    },
+    {
+      "name": "patient-list",
+      "keywords": [
+        "list",
+        "patient"
+      ],
+      "sha256": "8f5b1d389bf15f90957aa8d4747011fbfadef47949c95848ed5581a350398b47"
+    },
+    {
+      "name": "pause",
+      "keywords": [
+        "pause"
+      ],
+      "sha256": "8764655883a6da58d27949359de6bdec95875a30844e98c16f164b38f2dc1821"
+    },
+    {
+      "name": "payments",
+      "keywords": [
+        "payments"
+      ],
+      "sha256": "c14fccfdbfdb183c407cc7900423c2d647d35057cdb75f6b607df722f120fc3b"
+    },
+    {
+      "name": "pediatrics",
+      "keywords": [
+        "pediatrics"
+      ],
+      "sha256": "606539905ce795244eca0ee1f66ce8f117cd0bd2271ca473d237647b28dbbd09"
+    },
+    {
+      "name": "pending-actions",
+      "keywords": [
+        "actions",
+        "pending"
+      ],
+      "sha256": "563f1a1838689a79d4a8e9e18842b255777f9dee415f15efda15e15001139817"
+    },
+    {
+      "name": "percent-discount",
+      "keywords": [
+        "discount",
+        "percent"
+      ],
+      "sha256": "81bc21243b16abb84ebf03bb434baf29f21544d070b16771be768b1d396a617a"
+    },
+    {
+      "name": "person",
+      "keywords": [
+        "person"
+      ],
+      "sha256": "1bb18b2b2edd682cae6cf926f782118b066df399e985c226b187d81b67994d81"
+    },
+    {
+      "name": "person-add",
+      "keywords": [
+        "add",
+        "person"
+      ],
+      "sha256": "2556fb90bbc7b577ff59d97d0a9e4e1247ce7e6076a6235a983f36ff77f0d822"
+    },
+    {
+      "name": "person-add-disabled",
+      "keywords": [
+        "add",
+        "disabled",
+        "person"
+      ],
+      "sha256": "4738e9665c7bbfaa0b5a89fec8bdca30e3f6079af9a212a81cd137502e991b33"
+    },
+    {
+      "name": "person-cancel",
+      "keywords": [
+        "cancel",
+        "person"
+      ],
+      "sha256": "abf33100e875a304df36e6cc8205545ce2632771e2e2ed1eb4d088aa798f7b16"
+    },
+    {
+      "name": "person-check",
+      "keywords": [
+        "check",
+        "person"
+      ],
+      "sha256": "1f25b576d6a16e75e371ba2db1cfa2df7e965e7976048d4dc96f5082e5a0e173"
+    },
+    {
+      "name": "person-edit",
+      "keywords": [
+        "edit",
+        "person"
+      ],
+      "sha256": "5989f735b3fd34236f5ad9d67b9f689f4c2bb88dc2c054127d2bd5d68e5f8cf5"
+    },
+    {
+      "name": "person-remove",
+      "keywords": [
+        "person",
+        "remove"
+      ],
+      "sha256": "1205079eebbd870d1b4f6f335c71ccf3088d80388fbf8bcdfa23fb42185d06db"
+    },
+    {
+      "name": "person-search",
+      "keywords": [
+        "person",
+        "search"
+      ],
+      "sha256": "76eac7b3a077fd6a1783a22f015b6e170643a03d3805693809968521dc7d7e52"
+    },
+    {
+      "name": "phone-callback",
+      "keywords": [
+        "callback",
+        "phone"
+      ],
+      "sha256": "5898f40b9c9f00bd5c9d1f09d585f023370da0fa6e3408a77ede55872736fabd"
+    },
+    {
+      "name": "phone-cancel",
+      "keywords": [
+        "cancel",
+        "phone"
+      ],
+      "sha256": "e39f8edf2a12dfa9627fb8ea17c0a19562fae8953cb94b614540fd9346399878"
+    },
+    {
+      "name": "phone-forwarded",
+      "keywords": [
+        "forwarded",
+        "phone"
+      ],
+      "sha256": "5946a61fadc14bbaceaae91a6fe4e310c5bfd11d23dbd42a7b2d5157910dfdde"
+    },
+    {
+      "name": "phone-in-talk",
+      "keywords": [
+        "in",
+        "phone",
+        "talk"
+      ],
+      "sha256": "0adb43a31db096c93f1474724a80ce6e11e91d2407b165b603ec5db9ad34d03d"
+    },
+    {
+      "name": "phone-locked",
+      "keywords": [
+        "locked",
+        "phone"
+      ],
+      "sha256": "accaafbb966b9c761f5dd5d1734b074cbb7a64f15b3ed34d0a6c926785c9ae54"
+    },
+    {
+      "name": "phone-missed",
+      "keywords": [
+        "missed",
+        "phone"
+      ],
+      "sha256": "7a663b4fd99b3e412e6796482805e2d3b4377c0b9bfcbd6c902694ba0d688289"
+    },
+    {
+      "name": "phone-paused",
+      "keywords": [
+        "paused",
+        "phone"
+      ],
+      "sha256": "62b3abc1ecd10cd41400328237c86bdca0c14ac13424f0b8a5d14f377759d4b1"
+    },
+    {
+      "name": "photo-library",
+      "keywords": [
+        "library",
+        "photo"
+      ],
+      "sha256": "59d15c4c80e086594a88ccdd75c17a3e8df49768c6fe0e55fdf2f7a1fdd7f1ee"
     },
     {
       "name": "physical",
@@ -538,18 +4796,76 @@
       "sha256": "288f84b7fd35fc718b0506b47570594734378ea01d32e675d04bf032146f2b86"
     },
     {
+      "name": "pill",
+      "keywords": [
+        "pill"
+      ],
+      "sha256": "eb72ba97e275a1b7346f8770126b2804c067b30ef5a3b927611b5103977ada99"
+    },
+    {
       "name": "pin",
       "keywords": [
         "pin"
       ],
-      "sha256": "d7f081a64339becd2f6d01918329a28f8d49a21d0c0bef794bf6b78dfec19ad0"
+      "sha256": "843cebee43e3cbfd41fefcfecbcecb58ba7fecd714fb568b7a3f6c3b92c6b4db"
     },
     {
-      "name": "plans",
+      "name": "play-arrow",
       "keywords": [
-        "plans"
+        "arrow",
+        "play"
       ],
-      "sha256": "3535eb6ed6e34db3cac099d5e543f5d01c1b29c0c2d1f6d5b7e4e187548f53d5"
+      "sha256": "dbba02f49bd0589c8d08c77500ca3a276b34e73e5704740e9361472dd1d06a07"
+    },
+    {
+      "name": "play-disabled",
+      "keywords": [
+        "disabled",
+        "play"
+      ],
+      "sha256": "c8c1f6d007477c3f8d928f4d9929a4806cb79f526bb0764136ab12bb278ef394"
+    },
+    {
+      "name": "play-pause",
+      "keywords": [
+        "pause",
+        "play"
+      ],
+      "sha256": "bbfc70ad7969d4febeafb961ebb28a4f437e4f99a5ef1248a45897c7fcd651d7"
+    },
+    {
+      "name": "playlist-add",
+      "keywords": [
+        "add",
+        "playlist"
+      ],
+      "sha256": "bbbb968be15701c5ebca21fadbc9ed80807a4de1312f1400d4a81ff0e4403aad"
+    },
+    {
+      "name": "playlist-add-check",
+      "keywords": [
+        "add",
+        "check",
+        "playlist"
+      ],
+      "sha256": "bd37d6226210a279c08b4bc30bf40daaee11a4af2d7392899edfcc22759c123a"
+    },
+    {
+      "name": "playlist-remove",
+      "keywords": [
+        "playlist",
+        "remove"
+      ],
+      "sha256": "d9303bb8dd26324ce2f4977a6d218f96fc23b9e6f4fc4427c20ce28d7171e6e9"
+    },
+    {
+      "name": "point-of-sale",
+      "keywords": [
+        "of",
+        "point",
+        "sale"
+      ],
+      "sha256": "79c9e1c8e53736fb84774074a1b60257fac7fb12343146e9a0c617aac6729867"
     },
     {
       "name": "post-partum",
@@ -557,15 +4873,39 @@
         "partum",
         "post"
       ],
-      "sha256": "03c0e42b572d951de96541ebf6a98f6de8b9855814469282e3b9e24c6b3ce6af"
+      "sha256": "003efbc7ed697aaca54289ea7453d70c8aae53a12cc5538d1839de3c621dce5c"
     },
     {
-      "name": "preg-list",
+      "name": "pregnant-woman",
       "keywords": [
-        "list",
-        "preg"
+        "pregnant",
+        "woman"
       ],
-      "sha256": "d173da60c8c0e888d6b741ae36b14a806343d4d3bb56b6edda0709b5a6d7df76"
+      "sha256": "e61a4dacfb88eaca65ae8851518349049c4c3c9aba1783ab1c340b5ca8ba6c86"
+    },
+    {
+      "name": "prescription",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "prescription",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "ac0ce507891cba89a8f57f978295723f3e6703eef35b186355587a47e7ef3c96"
     },
     {
       "name": "preventive-medicine",
@@ -574,6 +4914,90 @@
         "preventive"
       ],
       "sha256": "9a1ff79c12e602b5fe790c6bc0725693fad2604b3d939e37744c6c84c84ad90f"
+    },
+    {
+      "name": "print",
+      "keywords": [
+        "print"
+      ],
+      "sha256": "0cb4c8add7be73b9d59ba0d3fb36c20620037c1d8fdba7fabc26978e608923bb"
+    },
+    {
+      "name": "print-disabled",
+      "keywords": [
+        "disabled",
+        "print"
+      ],
+      "sha256": "c491cf48a601ca6878b4164755937022a799e802e91512537adc253cca43b6d3"
+    },
+    {
+      "name": "priority-high",
+      "keywords": [
+        "high",
+        "priority"
+      ],
+      "sha256": "9fac47ad2205f56518bba2bd07f3a89bed60d7711e348ceafea89077713cd95b"
+    },
+    {
+      "name": "prisma-opted-out",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "opted",
+        "out",
+        "prisma",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "d14f6c806ca8508cba86fec60a3618122307cee16f32f5cbb15c6fd102a2f86c"
+    },
+    {
+      "name": "prisma-receive-only",
+      "keywords": [
+        "documents",
+        "only",
+        "opted",
+        "prisma",
+        "receive"
+      ],
+      "sha256": "b71a4cb1499953e5eb3df88d71a92df24acd66cb8662767c0c8907175af2ea0d"
+    },
+    {
+      "name": "prisma-send-and-receive",
+      "keywords": [
+        "and",
+        "documents",
+        "opted",
+        "prisma",
+        "receive",
+        "received",
+        "send"
+      ],
+      "sha256": "924ed3a1edc9bb0fd80bce1afa07cc2c4ee45e256594e619a5a5a2fd927305dc"
+    },
+    {
+      "name": "prisma-send-only",
+      "keywords": [
+        "documents",
+        "only",
+        "opted",
+        "prisma",
+        "send"
+      ],
+      "sha256": "dce73e998bdb97ff5cdb13655b722f84edda7d98d95f2e5a8a68b67ba62ac0c1"
     },
     {
       "name": "problem-list",
@@ -600,11 +5024,157 @@
       "sha256": "527eaeedd66881aadd11b9db1dc88b0678fe7997d398b2f5cb9b8d5a908a610c"
     },
     {
+      "name": "provider",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "provider",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "f725161b4da8e63dd27c9bc2bd9d0ccededaeac59ec683380bf954563d99683d"
+    },
+    {
+      "name": "publish",
+      "keywords": [
+        "publish"
+      ],
+      "sha256": "38ba939dfd321281e59369964163ded0fd6e9e1e402d06be87c2cef806d112f8"
+    },
+    {
+      "name": "pulmonology",
+      "keywords": [
+        "pulmonology"
+      ],
+      "sha256": "2ab695892fe239a5f1a8a66372a5593ffef9786198df1e9925ec16a2750f5433"
+    },
+    {
+      "name": "qr-code",
+      "keywords": [
+        "code",
+        "qr"
+      ],
+      "sha256": "723ecfaf7b70fc2bcf06aab102a5a7ae26c39592c52090921df12bd3595e91b3"
+    },
+    {
+      "name": "qr-code-scanner",
+      "keywords": [
+        "code",
+        "qr",
+        "scanner"
+      ],
+      "sha256": "c417f64ef0a472e4c18f59201ffe467c1416fcae04f54053186bf0070ebfcdf4"
+    },
+    {
+      "name": "quick-reference",
+      "keywords": [
+        "quick",
+        "reference"
+      ],
+      "sha256": "9aaaa31b53ea48e7d562502ccc773e053b3fbfc6bb03a96841da1057a0def768"
+    },
+    {
+      "name": "quick-reply",
+      "keywords": [
+        "quick",
+        "reply"
+      ],
+      "sha256": "9ced76e33455c3615acf425b9d63be0d32fd5f0e127b24aac0793b9c688a681d"
+    },
+    {
+      "name": "radio-checked",
+      "keywords": [
+        "checked",
+        "radio"
+      ],
+      "sha256": "40424e88048fc1cf734b1b288e716ba6647ae7dc4da203dcbe7c246a3c56937b"
+    },
+    {
+      "name": "radio-unchecked",
+      "keywords": [
+        "radio",
+        "unchecked"
+      ],
+      "sha256": "555aa39bef542859cb4bbc33aceae5b1a2cbde70c7acdbd2aa6d83781b7cca93"
+    },
+    {
+      "name": "radiology",
+      "keywords": [
+        "radiology"
+      ],
+      "sha256": "58b2725f5ad2d32c1c8421ae117b8529095cca98bec9dbc7248818e91b550382"
+    },
+    {
+      "name": "rainy",
+      "keywords": [
+        "rainy"
+      ],
+      "sha256": "e4fdd96ac09ee1c598b97aec2b63ad60de3c16140ab53fa2cec8aec5027c0362"
+    },
+    {
+      "name": "read-more",
+      "keywords": [
+        "more",
+        "read"
+      ],
+      "sha256": "efd3774a6c2814caad112cbc13d86bc3c9552208b7ff2c4282c0ae2f5e159bc2"
+    },
+    {
+      "name": "receipt-long",
+      "keywords": [
+        "long",
+        "receipt"
+      ],
+      "sha256": "dd0ecd61025649eaa46a8399e5b25fbecf613db4974857c5f9a1b0f3c2ccb169"
+    },
+    {
+      "name": "recent-patient",
+      "keywords": [
+        "patient",
+        "recent"
+      ],
+      "sha256": "95d1d3438270900efd1a42b14c98cd22a52b3f2db44538b487a8b325e6423bb1"
+    },
+    {
+      "name": "redeem",
+      "keywords": [
+        "redeem"
+      ],
+      "sha256": "bfcd71764a2d1f44642dd3cd1c096b4485760b976218f1528a1e351a51613960"
+    },
+    {
+      "name": "redo",
+      "keywords": [
+        "redo"
+      ],
+      "sha256": "b295b51e507a4378d987cfb4d791cc60b15dc98628435200886d6b9c841b9e9e"
+    },
+    {
       "name": "referral",
       "keywords": [
         "referral"
       ],
       "sha256": "3eb4da7e6ae0e080734252713f0820ae68d2702015df39d1633f7877e0beab70"
+    },
+    {
+      "name": "refresh",
+      "keywords": [
+        "refresh"
+      ],
+      "sha256": "0e51fc908008176b14aec36f71851345139d6f6ecba3fab25a44bc23b0ae5a96"
     },
     {
       "name": "regular-examination",
@@ -613,6 +5183,13 @@
         "regular"
       ],
       "sha256": "ab9e18ee402faf9dad6582608e6effa9417724303d28a733817d90c1b403f7ef"
+    },
+    {
+      "name": "remove",
+      "keywords": [
+        "remove"
+      ],
+      "sha256": "477ea85abced4a6b343fec53a20e80ffafc5626e244f7f12669b52d5efcf461e"
     },
     {
       "name": "reorder",
@@ -638,12 +5215,72 @@
       "sha256": "a39ea6cc923bcc073b0f388e0d0d996a5aaf29fbe84df4819dde9054d258c2cc"
     },
     {
+      "name": "repeat",
+      "keywords": [
+        "repeat"
+      ],
+      "sha256": "733c68720748e0f5ad1f3d8bf6f48246be27f2b0971a47d2003ee7ecbe99181a"
+    },
+    {
+      "name": "replay",
+      "keywords": [
+        "replay"
+      ],
+      "sha256": "2d8e20479e36fd98c7c0bb506dbf70cb5b42863cd161d2e44398e2b40ac62e69"
+    },
+    {
+      "name": "replay-10",
+      "keywords": [
+        "10",
+        "replay"
+      ],
+      "sha256": "ba483c26bbdded27ee23e128a9b2abbbff8e18857a6eafeea217542d19105a49"
+    },
+    {
+      "name": "replay-30",
+      "keywords": [
+        "30",
+        "replay"
+      ],
+      "sha256": "9b627e29d90e4dce790eca69d1c7c62152d08f417d7e2551ac69c69261225faa"
+    },
+    {
+      "name": "replay-5",
+      "keywords": [
+        "replay"
+      ],
+      "sha256": "268aecffae021b568eb6f220d23b1922c10397e223c35dac41c5bcb9daef3ca8"
+    },
+    {
+      "name": "reply",
+      "keywords": [
+        "reply"
+      ],
+      "sha256": "d095a9853780ca6ab6a9926e8ae6170e87bb33d1e19393787d66716b849ecaae"
+    },
+    {
       "name": "reply-all",
       "keywords": [
         "all",
         "reply"
       ],
-      "sha256": "3632eba9a8177b314a345b4356c44dadb9bb9ca18aac01179e8634ca296dc7a0"
+      "sha256": "da587f10b439e0e56e8887f99e36a5c7fc1185a3de8c69ce797511aeca5769b8"
+    },
+    {
+      "name": "request-quote",
+      "keywords": [
+        "quote",
+        "request"
+      ],
+      "sha256": "5ef975111cba48408176c903d9d083d6d29fcd099e00c7a89194e93cbc06d072"
+    },
+    {
+      "name": "respiratory-rate",
+      "keywords": [
+        "rate",
+        "respiratory"
+      ],
+      "sha256": "4ce9bbecbed33309c071b94a24f57d718bf0fd17245016d8aa0e684d3a83b6a5"
     },
     {
       "name": "restore-from-trash",
@@ -652,7 +5289,62 @@
         "restore",
         "trash"
       ],
-      "sha256": "886cd00d39520c11e792f4423b07e178ed2d5c69b0a934367606a6f58ce90e45"
+      "sha256": "86a2f7bbd7b031e35ca54586661675de0fb194fa03195ca0bfb292c952d81e34"
+    },
+    {
+      "name": "resume",
+      "keywords": [
+        "resume"
+      ],
+      "sha256": "85b78f1d79839045a905d71638471f350209db0604e9fc078aa5ece3218fe25e"
+    },
+    {
+      "name": "rheumatology",
+      "keywords": [
+        "rheumatology"
+      ],
+      "sha256": "88c0777969469547ce0c18607c5af884168b5fc198e5cd80c2dd140bf6c7c73b"
+    },
+    {
+      "name": "rib-cage",
+      "keywords": [
+        "cage",
+        "rib"
+      ],
+      "sha256": "3750c040f96c9acbbff82bdfa074434008b5a5490439fbe699b078884decec61"
+    },
+    {
+      "name": "ring-volume",
+      "keywords": [
+        "ring",
+        "volume"
+      ],
+      "sha256": "07c79d6ca007ed01f43dc5cf8eea78586b0689421597da6fc1e9f13fa27572a9"
+    },
+    {
+      "name": "rolai-ai",
+      "keywords": [
+        "accessible",
+        "action",
+        "ai",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "rolai",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "dcea4e6587f11543b7251d3d324adb07042f80f11b72887a963a5ef061dfc23c"
     },
     {
       "name": "ros",
@@ -662,18 +5354,94 @@
       "sha256": "ae2da2f02a226b716011c5213cd1f1f616a327067774c7919aa6b3521f95a5a7"
     },
     {
+      "name": "routine",
+      "keywords": [
+        "routine"
+      ],
+      "sha256": "c408cd5736449fc60e659d796aa7406bcae0bad2f34d56c35295bc4612f6b292"
+    },
+    {
       "name": "rx",
       "keywords": [
         "rx"
       ],
-      "sha256": "dfeeea974f7130020358de9f2ad2d5441047a00c0f35b9e5866edf8dae738b33"
+      "sha256": "e84ed2a1b52877bebc9b6cba01dda2cb6a520f2c770c5b1ec527084ed3bb0965"
+    },
+    {
+      "name": "rx-card",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "card",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "rx",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "b1978d2b31ea9dab37ed45adeed18625b0af59b0e3cb4e0575e914e027b3d1f0"
+    },
+    {
+      "name": "sanitizer",
+      "keywords": [
+        "sanitizer"
+      ],
+      "sha256": "cd944a9d897c59903174b4e3d8f8b2679bbb476cc59e680f0a501a7d8e566958"
     },
     {
       "name": "save",
       "keywords": [
         "save"
       ],
-      "sha256": "9f734d4232e5904e1b9b24fe4ac7e77d585b247f5ae0bce22d573bb15dc79606"
+      "sha256": "a38be62e486d64f6b48c6d4aa87d3f3d589485fef3d0d973d8db5bbfa799a8d9"
+    },
+    {
+      "name": "save-as",
+      "keywords": [
+        "as",
+        "save"
+      ],
+      "sha256": "5e88f88ead8c59af54761225f2582057bd4d248d01a05cc90bc8e93feb6f42b5"
+    },
+    {
+      "name": "savings",
+      "keywords": [
+        "savings"
+      ],
+      "sha256": "ba3c1e9d57febce120602a3b953c325dfea37a5396c3e1ce69c4897125f2674b"
+    },
+    {
+      "name": "schedule",
+      "keywords": [
+        "schedule"
+      ],
+      "sha256": "bc6640306360c3b6edd1920b3474b906a6d62e7196762bf565478fb96993f1c9"
+    },
+    {
+      "name": "schedule-send",
+      "keywords": [
+        "schedule",
+        "send"
+      ],
+      "sha256": "e47330dd3cc16bfddcbc064afaa04d0326a9c3bf2205777540e7687a41e782ba"
+    },
+    {
+      "name": "school",
+      "keywords": [
+        "school"
+      ],
+      "sha256": "8b75cdd9a22ff3993946f9e0e74b4e2300e3a2afc24e15cc5a6a278fd5b01b80"
     },
     {
       "name": "screening",
@@ -683,11 +5451,66 @@
       "sha256": "f1082c5e621769dac595e73759c183cabf515a8905e87d1128d7dff3ccc35bd2"
     },
     {
+      "name": "search",
+      "keywords": [
+        "search"
+      ],
+      "sha256": "7d40583c1bd38bfaede2a26e5e0daaab9a5be3f23217ab7d04b3639b42186ec9"
+    },
+    {
+      "name": "security",
+      "keywords": [
+        "security"
+      ],
+      "sha256": "41810cc7931501689cf6ee34d4184bed088237c611c67fbd50159da9b662f7a6"
+    },
+    {
       "name": "sell",
       "keywords": [
         "sell"
       ],
-      "sha256": "3f1faee920c7ddafc3898538067fadd4fcc14f4dffbef1f178ad8fb0f7991d3c"
+      "sha256": "fd732c702443e01e084806ed29b65ef9f68541781b3f055f43b59203aceb97cd"
+    },
+    {
+      "name": "send",
+      "keywords": [
+        "send"
+      ],
+      "sha256": "4189745bc659f7a9a70a29a68efe92ce9017515a75dd2b91e27ec92d817cbbcf"
+    },
+    {
+      "name": "send-and-archive",
+      "keywords": [
+        "and",
+        "archive",
+        "send"
+      ],
+      "sha256": "a803c640ac4a677556fd2ac5732f525ccc906171acf0dd5787a8bab5548bad42"
+    },
+    {
+      "name": "sentimenet-very-satisfied",
+      "keywords": [
+        "satisfied",
+        "sentimenet",
+        "very"
+      ],
+      "sha256": "fd448c9d899d75de3a58f5074fe99aaf394ae5b7fb2ce2b8f50d8d1b384918d9"
+    },
+    {
+      "name": "sentiment-calm",
+      "keywords": [
+        "calm",
+        "sentiment"
+      ],
+      "sha256": "cf2b9717361d0de0ce8b476b498a784e852b905d0430b31e6a6ed3c5610b7993"
+    },
+    {
+      "name": "sentiment-content",
+      "keywords": [
+        "content",
+        "sentiment"
+      ],
+      "sha256": "91a6cb3951eed8fbfc754656b6b6b92d7af14c18a1c0a5c382f6a597dd3cf4d3"
     },
     {
       "name": "sentiment-dissatisfied",
@@ -695,7 +5518,32 @@
         "dissatisfied",
         "sentiment"
       ],
-      "sha256": "728ff59ff77276eba78ded8f15659e7803436e8cfbbf2e8b04216edf8bc0b7a7"
+      "sha256": "d16c67247825ce15e82542858817a28af630e74a6e148e4719e922a8100f73b3"
+    },
+    {
+      "name": "sentiment-excited",
+      "keywords": [
+        "excited",
+        "sentiment"
+      ],
+      "sha256": "ec2734d1d67cceac90b51da7fc902dbb38f16b0f8cd1a662ba0d745c4e9eca95"
+    },
+    {
+      "name": "sentiment-extremely-dissatisfied",
+      "keywords": [
+        "dissatisfied",
+        "extremely",
+        "sentiment"
+      ],
+      "sha256": "840621124ef8a8607fd1920e0de1358568b1d3e30b02dc1696252fdee51ac1ca"
+    },
+    {
+      "name": "sentiment-frustrated",
+      "keywords": [
+        "frustrated",
+        "sentiment"
+      ],
+      "sha256": "47530976cb909243d4d419b5397a8cd0921323736ebf7c8ca37f3da1b81a6b51"
     },
     {
       "name": "sentiment-neutral",
@@ -703,7 +5551,15 @@
         "neutral",
         "sentiment"
       ],
-      "sha256": "19d2923110b04f0b47541520b320306f4eb13c62a1d098d3921371636d43c3de"
+      "sha256": "fbfe1b5f39ab2708dc76cf4a65cf678a7c7d392501a2c7d1bb2a46ce89e1bb52"
+    },
+    {
+      "name": "sentiment-sad",
+      "keywords": [
+        "sad",
+        "sentiment"
+      ],
+      "sha256": "1f42da6a58047d8141575a64169e33cfc4fdde94457ba4c7c538414e0d70ac63"
     },
     {
       "name": "sentiment-satisfied",
@@ -711,7 +5567,64 @@
         "satisfied",
         "sentiment"
       ],
-      "sha256": "d0d56ab5a2018294926d612bc53ecd63bb7fa2ae8b4485e66385775218bac08e"
+      "sha256": "2cc95cf030ca229d41d1d7bc6b68d8e55a6dac0ed93b8d49bfa56d76470f2cc5"
+    },
+    {
+      "name": "sentiment-stressed",
+      "keywords": [
+        "sentiment",
+        "stressed"
+      ],
+      "sha256": "d37c615085ecf370ecd2a0ed4b25ac1379bb7e07bbae8c767244c4fd52e8fa0e"
+    },
+    {
+      "name": "sentiment-very-dissatisfied",
+      "keywords": [
+        "dissatisfied",
+        "sentiment",
+        "very"
+      ],
+      "sha256": "ee4a09df907db18ed8c51414aa3b5b49690f6faaf24a7f02c4be1215f4b932e6"
+    },
+    {
+      "name": "sentiment-worried",
+      "keywords": [
+        "sentiment",
+        "worried"
+      ],
+      "sha256": "850c862631d61bd9e7f2a3d66da1aca719db6585538d5c1fd2c7dd9c5a1df463"
+    },
+    {
+      "name": "settings",
+      "keywords": [
+        "settings"
+      ],
+      "sha256": "bad0bde9a3586023e110af07b94a6acd1210f8d5ffdf45f500a0f1dddb1c1f8d"
+    },
+    {
+      "name": "settings-accessibility",
+      "keywords": [
+        "accessibility",
+        "settings"
+      ],
+      "sha256": "bb5faf99e2633fe57f5f18bff97f78a8f24096c498fde889ab8847dc1e4e14ab"
+    },
+    {
+      "name": "settings-account-box",
+      "keywords": [
+        "account",
+        "box",
+        "settings"
+      ],
+      "sha256": "e9f13f8d484bf7ab72081588e5d1d23c728ee05173c5ee8b649979ee463c7c09"
+    },
+    {
+      "name": "severe-cold",
+      "keywords": [
+        "cold",
+        "severe"
+      ],
+      "sha256": "7833ffd804c32f5e47f06bf4d361cecfc9ed4b026a98a0c6fd0581e6a2aaf4af"
     },
     {
       "name": "share",
@@ -719,6 +5632,96 @@
         "share"
       ],
       "sha256": "f370f4f67bd83836de48e894b1340f2489177b8ba9eb59531d6e29cefb6d421f"
+    },
+    {
+      "name": "shopping-bag",
+      "keywords": [
+        "bag",
+        "shopping"
+      ],
+      "sha256": "81d8b29fc67438488d97c66139eb4fb24c9f705e9f0b04417263af9dfda099a8"
+    },
+    {
+      "name": "shopping-cart",
+      "keywords": [
+        "cart",
+        "shopping"
+      ],
+      "sha256": "bccd4bfb842bd725f1333125c8ce35e0cb683a9543ed8b87a3ec22ca7025692f"
+    },
+    {
+      "name": "short-stay",
+      "keywords": [
+        "short",
+        "stay"
+      ],
+      "sha256": "2521817ade59da0b7aeadbf280c7cd7e94f8bb8bba5e0d19db29839dc18853cd"
+    },
+    {
+      "name": "short-text",
+      "keywords": [
+        "short",
+        "text"
+      ],
+      "sha256": "bfa1843f0c5b987c6f00bd1978193d7c54ed4c27c3ffd9e1909568e318cea0b7"
+    },
+    {
+      "name": "shuffle",
+      "keywords": [
+        "shuffle"
+      ],
+      "sha256": "2717ede91632e41a902cb22d5a4c95bc40414ea0154631a367115cf2d16d2745"
+    },
+    {
+      "name": "sick",
+      "keywords": [
+        "sick"
+      ],
+      "sha256": "a1a3ddbc8f56130bb1f1c5972aa156f84a2f37609ed833839d991bb4f1aa6194"
+    },
+    {
+      "name": "signature",
+      "keywords": [
+        "signature"
+      ],
+      "sha256": "bde4b26db34cc1d765e6df414b0daf8159d12a30aa3bcabbbbc07be9bd354e89"
+    },
+    {
+      "name": "siren",
+      "keywords": [
+        "siren"
+      ],
+      "sha256": "bf3962dd34f186e60ec4fafe6ddc89edb5ff4c10842d4ef71b0f40d0ca426f22"
+    },
+    {
+      "name": "skeleton",
+      "keywords": [
+        "skeleton"
+      ],
+      "sha256": "84024f99fe5490792ca1c03a2e7195e7f067f427331f9ebfc7af1fc33045bd57"
+    },
+    {
+      "name": "skip-next",
+      "keywords": [
+        "next",
+        "skip"
+      ],
+      "sha256": "0c7f8e6d44896a64f28498dfd1c693ca2e8aed4508f054bba76b3a46240a3db9"
+    },
+    {
+      "name": "skip-previous",
+      "keywords": [
+        "previous",
+        "skip"
+      ],
+      "sha256": "be046774efb9b785a63a414be549c30777531530badcb9441b13b9b4206077c9"
+    },
+    {
+      "name": "skull",
+      "keywords": [
+        "skull"
+      ],
+      "sha256": "e64d8ef9a27cf1f865061f9939c9c6544ebb546f4ffd8aa1e997b7f3defbb7c6"
     },
     {
       "name": "smart-forms",
@@ -733,7 +5736,7 @@
       "keywords": [
         "sms"
       ],
-      "sha256": "dfadfa1874f6f6d57ea6394d0a9e12eb80787793fa7aa92fa9953640578481a1"
+      "sha256": "ba6ecc13e6ed29a94fb19e6f9c1f838d255260e884c428d03249272ab4c1628b"
     },
     {
       "name": "snapshot",
@@ -741,6 +5744,20 @@
         "snapshot"
       ],
       "sha256": "2d96f319da92f8e0f108c83af1fb5c8528dd33e0e55d221b84070a42983d3ee7"
+    },
+    {
+      "name": "snooze",
+      "keywords": [
+        "snooze"
+      ],
+      "sha256": "347b093d3c82795cede6759b6900c49c2fdf39eaa88fb3e239870a7c8de959b3"
+    },
+    {
+      "name": "snowflake",
+      "keywords": [
+        "snowflake"
+      ],
+      "sha256": "57f5e7dda4ea5858e632323cc23a17a16a6f42dfba9f381493ebe4985c98443e"
     },
     {
       "name": "social-history",
@@ -751,11 +5768,19 @@
       "sha256": "8e7579000e3fb0c0e29e79b2ebe8a5fbd6d27d2abee96dbed685b6c39e4e714b"
     },
     {
+      "name": "solar-power",
+      "keywords": [
+        "power",
+        "solar"
+      ],
+      "sha256": "f7f9ebcffd44ecf2403cff850fa47f11a615f0b62a4a0aada5c04c08afc3b0a6"
+    },
+    {
       "name": "sort",
       "keywords": [
         "sort"
       ],
-      "sha256": "40448fd8fc5f4fbdba629042e3cd2368f12e2ed059cc9e46ec51981f051f43f0"
+      "sha256": "6446f3fc4dfa344d0a27676d8fb8bcffe5b1dbdbda4274fbbc2eac2aa3041c7c"
     },
     {
       "name": "specialty-forms",
@@ -764,6 +5789,97 @@
         "specialty"
       ],
       "sha256": "75016291c467b6be11a2807515265ea32376b325a3cbd01b4e920179d31537c9"
+    },
+    {
+      "name": "spellcheck",
+      "keywords": [
+        "spellcheck"
+      ],
+      "sha256": "40b79375e9f3008c133801ac528a9a95018499a0e2c6d3a7c87a13fa3af2daff"
+    },
+    {
+      "name": "sperm",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "sperm",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "51561113d3f7ddfbb6996a73691aa632ae640d4d45793a87acd8626921407cda"
+    },
+    {
+      "name": "stacked-email",
+      "keywords": [
+        "email",
+        "stacked"
+      ],
+      "sha256": "464f742681e7c8a5fd0aba7b27179a6c0e7e5f9319bd418688cc8287639926be"
+    },
+    {
+      "name": "star-filled",
+      "keywords": [
+        "filled",
+        "star"
+      ],
+      "sha256": "86a9287907eba82408a02db41c224b3bd99e1e1f0d767b1e4abdcfa92a03a7a5"
+    },
+    {
+      "name": "star-unfilled",
+      "keywords": [
+        "star",
+        "unfilled"
+      ],
+      "sha256": "cc22d76db0d3fe68011896418ef4ed1fbf9a5a06f9f66261bd53ad433061d071"
+    },
+    {
+      "name": "stethoscope",
+      "keywords": [
+        "stethoscope"
+      ],
+      "sha256": "b8c067a675e6a91a429f5bc2cb83739f467e7be1f13a7c103fb3a8d865061d10"
+    },
+    {
+      "name": "stop",
+      "keywords": [
+        "stop"
+      ],
+      "sha256": "ceaf99c9177d3d7d7fde5c7fc240034d313ec3cc41cf6e80c7ddbe4f0c10c5c9"
+    },
+    {
+      "name": "store",
+      "keywords": [
+        "store"
+      ],
+      "sha256": "c3a2cb7ac02dd0c9aa6569046373f1e0c7572cf5161b94fe8765fa38164522f4"
+    },
+    {
+      "name": "subscript",
+      "keywords": [
+        "subscript"
+      ],
+      "sha256": "cf0b22ca591a81013af7735fa88499f34f8cfd8600d9d655dbd2d6a0842ea8f5"
+    },
+    {
+      "name": "sunny-snowing",
+      "keywords": [
+        "snowing",
+        "sunny"
+      ],
+      "sha256": "e179b8263386a31bcee52833ad321824e014bb6074ecd4fac8134ad0381ce5d5"
     },
     {
       "name": "sunoh",
@@ -781,19 +5897,191 @@
       "sha256": "95ccd796d878945c0ff6ef21b5fc9893f5d5ff0ec614cdf4df7daa3d9cd4b64f"
     },
     {
+      "name": "superscript",
+      "keywords": [
+        "superscript"
+      ],
+      "sha256": "388610f3290c1f968c8d9073d65d973100f458f40ae8441661f7720c50e65cc7"
+    },
+    {
+      "name": "supervisor-account",
+      "keywords": [
+        "account",
+        "supervisor"
+      ],
+      "sha256": "8e1138726fbcd98ec2f3e4d8bf5c4978a779a55214c06d9c858bf8223682ac73"
+    },
+    {
+      "name": "support-agent",
+      "keywords": [
+        "agent",
+        "support"
+      ],
+      "sha256": "20b747704471f7bfd844fe2aca4d1787cd540a06eaf29894b6506dab9dda4166"
+    },
+    {
+      "name": "surgical",
+      "keywords": [
+        "surgical"
+      ],
+      "sha256": "904702f29e641a5de7cc6cafffee714ce74064d55f36b5ecfa46989d08f4650d"
+    },
+    {
       "name": "surgical-history",
       "keywords": [
         "history",
         "surgical"
       ],
-      "sha256": "18fa0e37b5a0ef03af425e3b1fff95c5e620dda66221464eced3d7dde6f4d6bc"
+      "sha256": "733cbc7dfa0d3bd74d230375f55486bf4067bcbbb8e5a027b6c762dc50006475"
     },
     {
-      "name": "t-inj",
+      "name": "swap-calls",
       "keywords": [
-        "inj"
+        "calls",
+        "swap"
       ],
-      "sha256": "703ad3e2bb1ff41c4896e77fba69c7ec8e8f648fb3af06727152277c20d40de3"
+      "sha256": "89d8d821bcbdf1f6edf2350d6cdb4e4cf3961f44e4db04920c5d6cfc59370e2e"
+    },
+    {
+      "name": "switch-account",
+      "keywords": [
+        "account",
+        "switch"
+      ],
+      "sha256": "2c83d628639cfbb7c55714eb269a5769b8eefbb9e4875ccd3261a5281ca54d82"
+    },
+    {
+      "name": "symptoms",
+      "keywords": [
+        "symptoms"
+      ],
+      "sha256": "77c6c94e1587f53fe1d6d8cd2ed630a9c45b7196ea7612068af8c7fa40b16ef3"
+    },
+    {
+      "name": "sync",
+      "keywords": [
+        "sync"
+      ],
+      "sha256": "23a89ec0b6ac98e80d23e710b395b846471b1262de3193d9f452ae773bbc1d8d"
+    },
+    {
+      "name": "sync-disabled",
+      "keywords": [
+        "disabled",
+        "sync"
+      ],
+      "sha256": "29bfae7ec3059fba12ac37f32229315bc24659e730e6df18197067f6f632e88f"
+    },
+    {
+      "name": "sync-problem",
+      "keywords": [
+        "problem",
+        "sync"
+      ],
+      "sha256": "96aff3d4dba2400c9e515231217067f3571e2ed82d13e745a0013320e307de50"
+    },
+    {
+      "name": "syrings",
+      "keywords": [
+        "syrings"
+      ],
+      "sha256": "8eabc4d8995d86190371cb9a55d8a2193d87ca149834f43655c37724c55213d9"
+    },
+    {
+      "name": "table",
+      "keywords": [
+        "table"
+      ],
+      "sha256": "dd51ba0e6f28e682b7bd7f9d47d340c05fb54b018c22846262326e1f80f9b605"
+    },
+    {
+      "name": "task",
+      "keywords": [
+        "task"
+      ],
+      "sha256": "6d9f98d3bdc01a43180db191dd17f8f98b778c84e6322b89c0c93df2b0608f3d"
+    },
+    {
+      "name": "text-compare",
+      "keywords": [
+        "compare",
+        "text"
+      ],
+      "sha256": "95b285ff2fe7b7aa0c36394964ad347992af8e244a7db02f01a5f283866e925e"
+    },
+    {
+      "name": "text-decrease",
+      "keywords": [
+        "decrease",
+        "text"
+      ],
+      "sha256": "67c9baf911afcb9d51fa03bdaddc8cb09235c687bb20e98a473fb530a357b8ed"
+    },
+    {
+      "name": "text-increase",
+      "keywords": [
+        "increase",
+        "text"
+      ],
+      "sha256": "43b195bec1ba027600c1bae2c57438b0e4c3125130af03936000155186d3c545"
+    },
+    {
+      "name": "thumbs-down-selected",
+      "keywords": [
+        "down",
+        "selected",
+        "thumbs"
+      ],
+      "sha256": "5b1f044517dd0ca3871c9f35efb655e317789a33444721eaaf46344e9ce89818"
+    },
+    {
+      "name": "thumbs-down-unselected",
+      "keywords": [
+        "down",
+        "thumbs",
+        "unselected"
+      ],
+      "sha256": "f71fbc127c3f93d6425df0ed3abad33cd504578b77e1fcf4bbacd2c1080a7d9e"
+    },
+    {
+      "name": "thumbs-up-selected",
+      "keywords": [
+        "selected",
+        "thumbs",
+        "up"
+      ],
+      "sha256": "3b579e0edcb851fa399d904261048b23548c2593ec3521b850fbaba9cef8e206"
+    },
+    {
+      "name": "thumbs-up-unselected",
+      "keywords": [
+        "thumbs",
+        "unselected",
+        "up"
+      ],
+      "sha256": "a7e7b2fb4799b9fd721279be4df316938c3f7e33001ba8cc9310ceb500b186f5"
+    },
+    {
+      "name": "thunderstorm",
+      "keywords": [
+        "thunderstorm"
+      ],
+      "sha256": "a2e3f42d9389daf0db535c70022cbcb1b6e71543876879ba92093838ef5320b0"
+    },
+    {
+      "name": "tibia",
+      "keywords": [
+        "tibia"
+      ],
+      "sha256": "ee6d1d9dcb19f66b264e3c53b8227d52fe7e7f251b409f1894b0aed689cf741f"
+    },
+    {
+      "name": "time-auto",
+      "keywords": [
+        "auto",
+        "time"
+      ],
+      "sha256": "08d6d6b1c0e5a114ee9ce1a031579085e0216fa36d2152c8699a6a0112f8dcb6"
     },
     {
       "name": "time-capture",
@@ -802,6 +6090,27 @@
         "time"
       ],
       "sha256": "b748b4962ac21dd3b0b5bd1d4c1b585e5ab4150a98a796b70807385a40e414d2"
+    },
+    {
+      "name": "timeline",
+      "keywords": [
+        "timeline"
+      ],
+      "sha256": "5c1f8dd52f0e481f8f1dd43957579719710b02eb583b1d578ef468a97f24c10e"
+    },
+    {
+      "name": "today",
+      "keywords": [
+        "today"
+      ],
+      "sha256": "3d53842310a9933cb2939fb71c8f40bb05d07fc6ea3fc37c6f9cdc9f5b5f5271"
+    },
+    {
+      "name": "transgender",
+      "keywords": [
+        "transgender"
+      ],
+      "sha256": "bd2f205ec2956c6728acd78ad961eba23ecdfb5ae0e64ce8acbc1f3918e5600d"
     },
     {
       "name": "treatment",
@@ -818,6 +6127,58 @@
       "sha256": "801932f771bbae8c3855cc483d6621f267a455f082892b3fd0d4cb8e59c79887"
     },
     {
+      "name": "trending-down",
+      "keywords": [
+        "down",
+        "trending"
+      ],
+      "sha256": "738d121949f5cbb213c102d0aabcaa3ca7928832794639c83f5646a9ac7ddb2d"
+    },
+    {
+      "name": "trending-up",
+      "keywords": [
+        "trending",
+        "up"
+      ],
+      "sha256": "c9db2aec3d239decbe07ef5275b90d7b76d6ee61269341297e99cdc079b9524d"
+    },
+    {
+      "name": "troubleshoot",
+      "keywords": [
+        "troubleshoot"
+      ],
+      "sha256": "a3e8cc3ed46804025258d6d94ec8943c5c9003a15d4f03cacddf28be5344ea1e"
+    },
+    {
+      "name": "tsunami",
+      "keywords": [
+        "tsunami"
+      ],
+      "sha256": "f3a10308b424512131877167bfc31f50a033d534a44c428528db7c9aa9258fcf"
+    },
+    {
+      "name": "ulna-radius",
+      "keywords": [
+        "radius",
+        "ulna"
+      ],
+      "sha256": "99c5f7f8696d092f18819716d36139543bf77cfaf27dd8864ea421f689402f61"
+    },
+    {
+      "name": "unarchive",
+      "keywords": [
+        "unarchive"
+      ],
+      "sha256": "934b68fa5a9f80197ce9e3e0db8c87a8f92b4a083830f4cda44d4c088fd5414d"
+    },
+    {
+      "name": "undo",
+      "keywords": [
+        "undo"
+      ],
+      "sha256": "f50ff3c7244864dc2bf5c7374c9a98f00f1dfa1c45a9da90bdbefd8a5c65b48c"
+    },
+    {
       "name": "undock",
       "keywords": [
         "undock"
@@ -832,6 +6193,57 @@
       "sha256": "8f3f71deec425c3b0a229dc72b8c96ce98f6ae179a0fbb869f893e155d1bcdcd"
     },
     {
+      "name": "unsubscribe",
+      "keywords": [
+        "unsubscribe"
+      ],
+      "sha256": "a3d2852c8bb0f98c320e438f524a4b29a6630575e2700746d9b2c82c146adc68"
+    },
+    {
+      "name": "update",
+      "keywords": [
+        "update"
+      ],
+      "sha256": "b0beb296e68e1b67bd514a7eb4ccbb879e690f14a672cdc0d4184d68b1ce3d8f"
+    },
+    {
+      "name": "update-disabled",
+      "keywords": [
+        "disabled",
+        "update"
+      ],
+      "sha256": "9acad83fe8a3dd7fc4ac1d1887d64ea33a516fdd1a6ced7b77eae2565bb1c00e"
+    },
+    {
+      "name": "upload",
+      "keywords": [
+        "upload"
+      ],
+      "sha256": "2c522dd78b5eed091162d47f0f7f299b3ec494855f9b65a70eb853445890ef34"
+    },
+    {
+      "name": "upload-file",
+      "keywords": [
+        "file",
+        "upload"
+      ],
+      "sha256": "62dd9c8890b65d5a38b2cf13638f6c9f0b459e13eafbd87a663fb363ddb03643"
+    },
+    {
+      "name": "uppercase",
+      "keywords": [
+        "uppercase"
+      ],
+      "sha256": "cb1b217fcb942e01290cd3b4bb1394500aadd30e41e1bd195c4cf5bbb660dad5"
+    },
+    {
+      "name": "urology",
+      "keywords": [
+        "urology"
+      ],
+      "sha256": "a4962b6e09462b9a9987a09057a4c29828af09481c8ddb98235ef2292f7d1185"
+    },
+    {
       "name": "user-shield-orange",
       "keywords": [
         "orange",
@@ -839,6 +6251,36 @@
         "user"
       ],
       "sha256": "bafef4f16ee8eaf85a8992a99df8e6b028f2339455ddd5c11e5f1c2e99f9632f"
+    },
+    {
+      "name": "vaccines",
+      "keywords": [
+        "vaccines"
+      ],
+      "sha256": "cf7e5a90cce4ca630f31d797e8c64e3d69c9ecf09dcf89c7913cc3e019896c4b"
+    },
+    {
+      "name": "verified",
+      "keywords": [
+        "verified"
+      ],
+      "sha256": "dd11ed16dcf8001a6394c35d885c8d9fa213813e92b4f93fc790d5f3a20beff8"
+    },
+    {
+      "name": "verified-off",
+      "keywords": [
+        "off",
+        "verified"
+      ],
+      "sha256": "d6e6649e451e0a8774b07b582a7b90b918b36a3f78bdd46f46c411f8ef00f9bb"
+    },
+    {
+      "name": "verified-user",
+      "keywords": [
+        "user",
+        "verified"
+      ],
+      "sha256": "4a632de639d7504d89530bddb9bf962d963e44525902f40415c4d7aa78ad2a4c"
     },
     {
       "name": "verify-history",
@@ -849,6 +6291,48 @@
       "sha256": "96911d10da92370954343d94f74a4a60ac7624f557bc9e60cc83796702ec3cd8"
     },
     {
+      "name": "vertical-align-bottom",
+      "keywords": [
+        "align",
+        "bottom",
+        "vertical"
+      ],
+      "sha256": "05c060979bee3fe4ece02bc47855fde03781e0ba3a97391a38939fb83e15daa9"
+    },
+    {
+      "name": "vertical-align-center",
+      "keywords": [
+        "align",
+        "center",
+        "vertical"
+      ],
+      "sha256": "cba01ff27115c6294ddf9902884696dae1195950bf18b599bdfb61f164c7f7cc"
+    },
+    {
+      "name": "vertical-distribute",
+      "keywords": [
+        "distribute",
+        "vertical"
+      ],
+      "sha256": "ecbacbc79028f091e35a96b9748574a000fd14e8da7d5690515c523733ef2818"
+    },
+    {
+      "name": "video-chat",
+      "keywords": [
+        "chat",
+        "video"
+      ],
+      "sha256": "7bd1121337a4b3d462462c9bdc0255ab9936f39f59bd7a759946d1690d062d8d"
+    },
+    {
+      "name": "view-day",
+      "keywords": [
+        "day",
+        "view"
+      ],
+      "sha256": "9351f8d74825b95fbdce20eef11094521db4a7379c1cdb4ee6fe6d7ac36d46a1"
+    },
+    {
       "name": "view-orders",
       "keywords": [
         "orders",
@@ -857,51 +6341,285 @@
       "sha256": "f387be28cb084363e6fd5e564f388878eeebed94e7ff8ffaa27234bd940d855f"
     },
     {
+      "name": "view-week",
+      "keywords": [
+        "view",
+        "week"
+      ],
+      "sha256": "25ef93e2e48fcf28f674eb18607e972b2f290710cdb707dcea69556b29fc5db4"
+    },
+    {
+      "name": "visibility",
+      "keywords": [
+        "visibility"
+      ],
+      "sha256": "75e1ace72a2274fa87d422ca63163fbdb6d8bcd15c4cbf18ccd48895d62faf62"
+    },
+    {
+      "name": "visibility-lock",
+      "keywords": [
+        "lock",
+        "visibility"
+      ],
+      "sha256": "9d96f937712cf468af34165713df6dc6655f957004557960b9c1dcca313b9cb3"
+    },
+    {
+      "name": "visibility-off",
+      "keywords": [
+        "off",
+        "visibility"
+      ],
+      "sha256": "fa8ac9292a6c5d08d7c1bc0aa4f39aefa20434e9e7a94848d5d78d4e6590b6f6"
+    },
+    {
       "name": "vision",
       "keywords": [
         "vision"
       ],
-      "sha256": "4a262d968745d1b36343b8dd5a2dfe703bac141aebdf77459093d572eef9ca6d"
+      "sha256": "b38967eb80e640029ef0f2713b69640bd155bcd5c689f7ecd7f1d2123ccb7735"
     },
     {
-      "name": "vitals",
+      "name": "vital-signs",
       "keywords": [
-        "vitals"
+        "signs",
+        "vital"
       ],
-      "sha256": "bed2acc825e486acb6b6bdec655bf5a56520ef08ac01088f75457498024505d8"
+      "sha256": "dfd6801b8f3fcd47dcf0095d2f9ac22c3602d90f1938ce6369aeb31f2b6bc6be"
     },
     {
-      "name": "web-encounter",
+      "name": "voice-chat",
       "keywords": [
+        "chat",
+        "voice"
+      ],
+      "sha256": "7b1cecbb8546d284c6d872ab42c51086c0d459abebb5dbb032e8d6ec2f033e02"
+    },
+    {
+      "name": "voicemail",
+      "keywords": [
+        "voicemail"
+      ],
+      "sha256": "c7ff643466ac126b862910d2c32c56c6515bc18afe01d36d5fc60896f86d451e"
+    },
+    {
+      "name": "volume-down",
+      "keywords": [
+        "down",
+        "volume"
+      ],
+      "sha256": "0e4170a163c574635a9a6742ac8ed7dfcd445193091678772ae7b107da4a2ef2"
+    },
+    {
+      "name": "volume-mute",
+      "keywords": [
+        "mute",
+        "volume"
+      ],
+      "sha256": "696ceabcd6d00150e61990df1195e2b0e96f4287ea64f76ebe54b88fdb6f42cd"
+    },
+    {
+      "name": "volume-off",
+      "keywords": [
+        "off",
+        "volume"
+      ],
+      "sha256": "8dae6ea55c592f2b73d3a23170aeff199cdbb819bb368ef91d8ca76df4c7593e"
+    },
+    {
+      "name": "volume-up",
+      "keywords": [
+        "up",
+        "volume"
+      ],
+      "sha256": "3067e45129620b82ace5e1e79ebdd7556d9c168b4790ca07fcc17af343dcbf30"
+    },
+    {
+      "name": "ward",
+      "keywords": [
+        "ward"
+      ],
+      "sha256": "ea9e3373322b0f3eb3dd9ddc5df749ef500a3746e70c0667426ee21671071d7d"
+    },
+    {
+      "name": "warehouse",
+      "keywords": [
+        "warehouse"
+      ],
+      "sha256": "2156626f1ad76ef852f9b2c3fd962878d36049199404484cc01e1a4bd6664d4f"
+    },
+    {
+      "name": "warning",
+      "keywords": [
+        "warning"
+      ],
+      "sha256": "e912fc66ffa799899524e105ac84263b806a69dea77e7670c961f0c0b7291187"
+    },
+    {
+      "name": "warning-oof",
+      "keywords": [
+        "oof",
+        "warning"
+      ],
+      "sha256": "13c7c928dc093f4f99272c00c4275f38aed82efbde3b1c492379529fec4eb30f"
+    },
+    {
+      "name": "water-bottle",
+      "keywords": [
+        "bottle",
+        "water"
+      ],
+      "sha256": "ddb1f8d01a3da1b49cde2ad38ea8383f3fb5d7e3d796c2aeb32fa2e1f3aa701b"
+    },
+    {
+      "name": "waterdrop",
+      "keywords": [
+        "waterdrop"
+      ],
+      "sha256": "c118f1c732bca1ab77a7c365f4e719e6aabe73ef2832be24e7fef8a314235b1d"
+    },
+    {
+      "name": "weather-hail",
+      "keywords": [
+        "hail",
+        "weather"
+      ],
+      "sha256": "05812dfe1c42f8ed1a424a77d6c9a3c4612088abfa7a19fb6ccf7aabfa656b08"
+    },
+    {
+      "name": "web-encounter-disabled",
+      "keywords": [
+        "disabled",
         "encounter",
         "web"
       ],
+      "sha256": "bd1905563924bda201694d07ee52a4b62f651905d5414163a15442a114ec635d"
+    },
+    {
+      "name": "web-encounter-enabled",
+      "keywords": [
+        "web",
+        "encounter",
+        "enabled"
+      ],
       "sha256": "4f58012850191deb844dfaf9183b8681b98dd6ce83bce6de88528568f93ef815"
+    },
+    {
+      "name": "width-full",
+      "keywords": [
+        "full",
+        "width"
+      ],
+      "sha256": "b25ad3f14daea49ccd44e208ba25ea4d8a9f109343a1671897334ce0f69c6d3f"
+    },
+    {
+      "name": "width-normal",
+      "keywords": [
+        "normal",
+        "width"
+      ],
+      "sha256": "319d314a6ec887ea70264ca1d35f32d39157bf846edaab852e00bbc13891b626"
+    },
+    {
+      "name": "width-wide",
+      "keywords": [
+        "wide",
+        "width"
+      ],
+      "sha256": "d925d3da502e31c7938a7e553753452199aff7e03dff06c7a4b34849fa59fa55"
+    },
+    {
+      "name": "wifi-calling",
+      "keywords": [
+        "calling",
+        "wifi"
+      ],
+      "sha256": "4ad3717b4dcd0921e0371ad54245f58cb0c4850046c0206377eda3c65c42b0aa"
+    },
+    {
+      "name": "wind-power",
+      "keywords": [
+        "power",
+        "wind"
+      ],
+      "sha256": "f5a2fce3b7f5f21f74c00c9a0ac65946b761ae29b08177a3e8d608c40cf217ac"
+    },
+    {
+      "name": "woman",
+      "keywords": [
+        "woman"
+      ],
+      "sha256": "7a64916bd3b82b4218edee4da64a779eb3af39662bf3b0453bd53d0458bb6ba9"
+    },
+    {
+      "name": "work",
+      "keywords": [
+        "work"
+      ],
+      "sha256": "7c64b6fb0f0ce63e3ac40609775fb86fee87cfaf5a0b90a46b1079809ac17545"
+    },
+    {
+      "name": "work-history",
+      "keywords": [
+        "history",
+        "work"
+      ],
+      "sha256": "419040f245912f9c7ccca4e66bbf04162f3673531c441b63ed47b8e697bde2a8"
+    },
+    {
+      "name": "wrap-text",
+      "keywords": [
+        "text",
+        "wrap"
+      ],
+      "sha256": "0dee1fbc863811d1a139fd64e5b7e5340af4ebc7e6837b2487018aaf79208eb2"
+    },
+    {
+      "name": "wrong-location",
+      "keywords": [
+        "location",
+        "wrong"
+      ],
+      "sha256": "7b412eda424c3c656856a1f8565395ea838c2a7b6911082036b58b19ea4d1938"
+    },
+    {
+      "name": "zoom-in",
+      "keywords": [
+        "in",
+        "zoom"
+      ],
+      "sha256": "eab3265c6020c19ebf00502e740ba04500ce7d518d291d02b19c4459f59155d2"
+    },
+    {
+      "name": "zoom-out",
+      "keywords": [
+        "out",
+        "zoom"
+      ],
+      "sha256": "20066b64fb4aa17a3b7c5f305bfcd30d568332cd6e69e9dc48fac6e88144e83f"
     }
   ],
-  "deprecated": {
+  "deprecated": {},
+  "retired": {
     "alert-warning": null,
     "check-circle": null,
     "close-x": null,
+    "document": null,
     "download-tray": null,
     "edit-pencil": null,
     "filter-funnel": null,
     "gear-old": "settings-gear",
     "info-circle": null,
+    "legacy-search": "search-magnifier",
+    "plans": null,
+    "preg-list": null,
     "search-magnifier": null,
     "settings-gear": null,
-    "sync-refresh": null
-  },
-  "retired": {
-    "legacy-search": "search-magnifier"
+    "sync-refresh": null,
+    "t-inj": null,
+    "vitals": null,
+    "web-encounter": "web-encounter-enabled"
   },
   "verifiedRequestIds": [
-    "ICON-REQ-20261217-40EC60",
-    "ICON-REQ-20261217-7E1E73",
-    "ICON-REQ-20261217-7F7AFD",
-    "ICON-REQ-20261217-89A615",
-    "ICON-REQ-20261217-AFF066",
-    "ICON-REQ-20261217-DF83EA",
     "WRIKE-90481224"
   ]
 }
