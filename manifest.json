@@ -1,7 +1,7 @@
 {
-  "version": "3.0.1",
-  "releasedAt": "2026-12-17T18:00:00.497Z",
-  "contentHash": "9b5d3998af00521c574178a54007a8dea0b1ad82658f1acd55ac9fa925060487",
+  "version": "3.0.2",
+  "releasedAt": "2026-12-18T06:32:21.402Z",
+  "contentHash": "85f0da43be6889010ef4c6a3b5875bcf6221f57d88bfad83c425d490117f4e43",
   "activeIcons": [
     {
       "name": "accessible",
@@ -33,7 +33,7 @@
         "visual",
         "when"
       ],
-      "sha256": "37bc7a5e851d44b81bf605e38ac90be2cb67a91e6f59cb694d22b88ec6eac0b2"
+      "sha256": "bc2faa10b694c82386476c2714c1b946db6df98b710d0baf5bb5599d0d214cb3"
     },
     {
       "name": "account-balance",
@@ -75,14 +75,14 @@
         "circle",
         "off"
       ],
-      "sha256": "b558ed8e15c6421b80fc6b59a51cb768d34b1e62077b0c2d00f26cdba9128761"
+      "sha256": "7c84c9f793bea13f9692214ecbac437e211458299417a4012577386762c01fa2"
     },
     {
       "name": "aco",
       "keywords": [
         "aco"
       ],
-      "sha256": "c23ff7b0a843c0f4a57d11ac09d2d49d22904c1dbd4020c3936fec922f7a342f"
+      "sha256": "3fab41a2af5723172768cb0a5603f8d9febcca111849623ec527ceadcab21103"
     },
     {
       "name": "actions",
@@ -1533,7 +1533,7 @@
         "clear",
         "day"
       ],
-      "sha256": "8b93c163aba9e858b6d11f1d96016b7d2a59435ec573751334c66e341cc0dc31"
+      "sha256": "bceb96fba041f9bb8061d78cfabbe52d27b3bda5be6ade12fbec0a5e145dd3ff"
     },
     {
       "name": "clinic",
@@ -1884,7 +1884,7 @@
         "visual",
         "when"
       ],
-      "sha256": "ffa081b4f2f1c13792726b85b6d899e1f098c9a351a024d45184fb5cd0cc6af3"
+      "sha256": "1d0362a900be3393155e4c04a5e1d59b7bc79a9afba380ed0e2cecf0a70c8a8f"
     },
     {
       "name": "copy-all",
@@ -1899,7 +1899,7 @@
       "keywords": [
         "coronavirus"
       ],
-      "sha256": "af99a434cb432ece7b20c8a37f91a1927bd5f3b9bdb95d2e5cd06748f8b5c29e"
+      "sha256": "d1aa3fa3f1d392b984c9b0a73aafe967f386f0909f34f438063e504bf9185c1c"
     },
     {
       "name": "coupon",
@@ -1941,7 +1941,7 @@
         "credit",
         "off"
       ],
-      "sha256": "9c15d6d97592309ecaf2662aa5cefe0ab87c13005393ffb858102a75f220a211"
+      "sha256": "22f47582302aa7e809ef85861a60221242375c5a74a7184a297a32b20630faff"
     },
     {
       "name": "credit-score",
@@ -1965,7 +1965,7 @@
         "currency",
         "exchange"
       ],
-      "sha256": "4f28ee5bcbb70fff3da9f6e8bae31f6136dd23ceb5bde7d33fd4b3cda6e58bc5"
+      "sha256": "a38cd4adf19b6fcc8ffa05cabc978ca0cfa9e0ac2f4c1e1ea2a4661a28076f38"
     },
     {
       "name": "currency-franc",
@@ -2098,7 +2098,7 @@
         "delete",
         "history"
       ],
-      "sha256": "9c5213f0d9c9cda7b976c7f3dbd5ed1b08390cea341c14eaf79a1c4b7660a4cb"
+      "sha256": "29e8a54a636e46b8d93197e76781751a48d6d1828b8002337a9dbca537d9e846"
     },
     {
       "name": "delivery-truck-speed",
@@ -2354,7 +2354,7 @@
         "drag",
         "indicator"
       ],
-      "sha256": "8f75cdba8a09c011b46e175814ec2499c8e9f251b5810b73c038206d40e38997"
+      "sha256": "0a72f8bfb1b3766abcc89ab8af472ad8e2784f82288aedb8d0cc61dbad1e48b6"
     },
     {
       "name": "drive-file-move",
@@ -2423,14 +2423,14 @@
       "keywords": [
         "eco"
       ],
-      "sha256": "cf10cf73bee2cefa5a459f50ce00a63b6994a9692659adc920896ba0f87969f5"
+      "sha256": "3ea1483906d7c304147947b7eae8fdf37b9cd2e17491302d1b4eebc2f47afc14"
     },
     {
       "name": "edd",
       "keywords": [
         "edd"
       ],
-      "sha256": "abfd8b6148a5eb60c2dbe1131f1765aa0f6fe7a3a929548ffa17eed9a429a147"
+      "sha256": "34a918f73ec96cf90e6ea002e4861590f77efbdeb5624a058aa659d9df3a3796"
     },
     {
       "name": "edit",
@@ -2469,7 +2469,7 @@
         "edit",
         "notifications"
       ],
-      "sha256": "69657071a800b0bb3476960a1c3a82fb156b9d3834cab785e10c83dfb3b86c2a"
+      "sha256": "2b6e3dfc0456234249de3141014161494b19cc181dc33b165c0978583defac9d"
     },
     {
       "name": "edit-off",
@@ -2492,7 +2492,7 @@
       "keywords": [
         "elderly"
       ],
-      "sha256": "ee94a234832dcfa14451b150c77e595e573eea11ea66134ca0cffaeeb3e7cc9a"
+      "sha256": "1e42c0af43708a5833bfb6e10ab4d98ffd3d1ee43febc8992044dca0ae5dfd35"
     },
     {
       "name": "elderly-women",
@@ -2500,7 +2500,7 @@
         "elderly",
         "women"
       ],
-      "sha256": "3c5d7a7b055384b9aa677700aae77e4267a4748064f9ccbfd100abbd9236b3a5"
+      "sha256": "338e556de9104b59d2e664ac47d239bda7757796f5311cc7b8cdf858c0e6ee39"
     },
     {
       "name": "encrypted",
@@ -2514,14 +2514,14 @@
       "keywords": [
         "endocrinology"
       ],
-      "sha256": "73b2210b18b4bb35ca3b71b24d88f40ab30b48f41763ae8a34d4e0656b9f3303"
+      "sha256": "12e418dc75b4826c18b9cb527efde5106e10d380f76be59922d793f2f415e4ee"
     },
     {
       "name": "error",
       "keywords": [
         "error"
       ],
-      "sha256": "088bc3f1bfab0d9801171b9456e726cb5ec5d558b1c732ea0470221d7b248cef"
+      "sha256": "4467015c5ae464a6fc1aa03289877ac7f665f63cf218f60a83854539df6366a1"
     },
     {
       "name": "error-suppress-clicked",
@@ -2546,14 +2546,14 @@
       "keywords": [
         "euro"
       ],
-      "sha256": "a149a56deb28d266270a801aabed08c1805652f95bdedc6a0f03b5e11a90f817"
+      "sha256": "ded6d6364ce2ad94056510eeafc1ecf7f56a5c5b21677faf25e37e8f71517519"
     },
     {
       "name": "eva",
       "keywords": [
         "eva"
       ],
-      "sha256": "bbb8e55d76ca7b4b84421b6b7d7e10cfbbb7ef0d0fbfc31290574bf36de65fa0"
+      "sha256": "809db331bfb7fb230b4d8c8cb09f17030bea3b0e8acfacb75644b0c21ec3667c"
     },
     {
       "name": "export-notes",
@@ -2618,7 +2618,7 @@
         "visual",
         "when"
       ],
-      "sha256": "32831f8fdf8c7b4daaed7338336abe100f59f30b9351d0be9dbf0aa2fa4d3fcc"
+      "sha256": "267d5712c0ab28f0972276b33685f69f4f457ce6f1a17dd687638ed64e1b7df9"
     },
     {
       "name": "falling",
@@ -2768,7 +2768,7 @@
       "keywords": [
         "fingerprint"
       ],
-      "sha256": "172cf0f1b1913ef24b9554db05d2535748dfdb9d933fe0151d1826b28a3d5836"
+      "sha256": "248f531432aedf68333831e8af2423e54ff1819701560487241f3d1319f7156c"
     },
     {
       "name": "fingerprint-off",
@@ -2776,7 +2776,7 @@
         "fingerprint",
         "off"
       ],
-      "sha256": "d625854b5a23e8e397609e91dcbd730bf937b8b3d6fdd0fff8d564318f31a901"
+      "sha256": "8c2ec191e5ff395c68e24602f6940f4ee234edaffa3ffd62bfa2003f07f2402a"
     },
     {
       "name": "first-page",
@@ -2860,7 +2860,7 @@
         "folder",
         "off"
       ],
-      "sha256": "b1bb5aca4e69f27eb9fe97c93f7bd80c6e5c0a1fede168fd360d955733049d14"
+      "sha256": "2875bc1be3abfd416830224a778d7642f1a86f504bd78f199bb25cd8f1f43b81"
     },
     {
       "name": "folder-shared",
@@ -2900,7 +2900,7 @@
         "bones",
         "foot"
       ],
-      "sha256": "28e45b8c8f45617e5f22aaab2f0aaab583d0c7968288baccda45ee47959e5dfd"
+      "sha256": "5acf579ace8e03e5a183b19883e9d47f480e56d77d7cd93cbdf55d772ff879e4"
     },
     {
       "name": "form-a",
@@ -2959,7 +2959,7 @@
         "clear",
         "format"
       ],
-      "sha256": "8848cbef8ff609eff03b6369f5cee62085000c2c9d0cbcddc9c20cae1ac392a8"
+      "sha256": "226d7a10f8585f65b16419a5ec0451ac08f409eac2c52485765606a99b90be06"
     },
     {
       "name": "format-color-text",
@@ -3047,7 +3047,7 @@
         "format",
         "underlined"
       ],
-      "sha256": "b31a02959b11d4f6f310399bc3748bd626b955bcfafc2f734d6a2490610b9957"
+      "sha256": "447f233ef54a4d3b5978595b3f105a90e75ae08b600999e2edc08f56f3c533fc"
     },
     {
       "name": "forms-hub",
@@ -3148,7 +3148,7 @@
       "keywords": [
         "gastroenterology"
       ],
-      "sha256": "87995bce949c276a15048a8b0b329e7bf299283a7cdf6188bea767bdf68d6b3e"
+      "sha256": "c05e0c248c3e674a0edba3984bf7b576da714ffac83c2e73521a9c8c2a07d30a"
     },
     {
       "name": "gavel",
@@ -3185,7 +3185,7 @@
       "keywords": [
         "girl"
       ],
-      "sha256": "b84b14da47d9ffb8af85c8ea110e905266952c52aa4e487741db74ac6043eba0"
+      "sha256": "342bd840cf2ea28001644d6e3a871cbdcfc92b013fb1c5c92f60a00f3635081c"
     },
     {
       "name": "gpp-maybe",
@@ -3210,7 +3210,7 @@
         "visual",
         "when"
       ],
-      "sha256": "8e7fb4859653054fcefc5f47301fc4647f64caebf28601daf0f0dda9b7d065d4"
+      "sha256": "4f456a3a1a9d88d8154f534ebc84a9b6c99d8ae4a1d0040c8700e3106f485dff"
     },
     {
       "name": "grid-view",
@@ -3257,7 +3257,7 @@
       "keywords": [
         "guardian"
       ],
-      "sha256": "d82742b7734910baf1d6a001b42c077c92a1fd9df4902f54f89673f78fade8cb"
+      "sha256": "4b2b5951d2878182558fc2c38dcf9ed9954d0ee76b0e69b5e4a8d6bbdc1f8a36"
     },
     {
       "name": "gynecology",
@@ -3272,7 +3272,7 @@
         "bones",
         "hand"
       ],
-      "sha256": "8b8112d8a445494a1f50757809ecdd0a0e66fd738552c27a82e71a0e249385c8"
+      "sha256": "c6b0969c78c91bb5007b2d2308fc6dc24c29509c8b25f3ff5d7e1df6009ddd76"
     },
     {
       "name": "hand-package",
@@ -3320,7 +3320,7 @@
         "healow",
         "insights"
       ],
-      "sha256": "ba32b14a85d9f803a0d71ce42fbf6217b0e62e4b7b6ad969bcb3da5780153190"
+      "sha256": "b71710a2c2b0dba6473b9e651729ba99f5f5cfadd428a8869497cc47f890b2ac"
     },
     {
       "name": "health-and-safety",
@@ -3336,7 +3336,7 @@
       "keywords": [
         "hearing"
       ],
-      "sha256": "fc25edee511d2776031097e66e7ccae28dcfc8dc12050250e9037102837fc5c0"
+      "sha256": "a5fe84ee9f629e42926c6ab873afb33b4ae6c2e5d0c762f242fbde352c92b43e"
     },
     {
       "name": "hearing-disabled",
@@ -3344,7 +3344,7 @@
         "disabled",
         "hearing"
       ],
-      "sha256": "3ed0340e4d24b4925839d878716c20a2cb608711c7805f8034bf3df0d0ca8ce7"
+      "sha256": "a4aadfee0e11a6f1ba825e0187cdbed470347899e8b01cee97cc3ccccc7a052c"
     },
     {
       "name": "help",
@@ -3366,7 +3366,7 @@
         "hide",
         "image"
       ],
-      "sha256": "3c33b185e8733d188dad5f7fbc84c6fec31fcb71f093033b0ee7ae7ff0252c10"
+      "sha256": "e5f1e3b753678ad9e2166e36bed69c8e062764ca8637f3a093b1d975f4eca08b"
     },
     {
       "name": "high-temperature",
@@ -3398,7 +3398,7 @@
       "keywords": [
         "history"
       ],
-      "sha256": "98ea1ea1c4e1c217dc26ac539bbbe037aac80e17d7b6cdf28381875b872c3959"
+      "sha256": "a1e563d08a530b00562b9545d7b148e473f4d4e38dc5fd4f8ddb3dbd2f21659b"
     },
     {
       "name": "history-off",
@@ -3406,14 +3406,14 @@
         "history",
         "off"
       ],
-      "sha256": "4ab8212d467acf844b6d71b42d6c40d48dd175b67655f43c09a343a0adf5516a"
+      "sha256": "07c52c5b78af0880c394414342b9ed3fedb0ce7204fb2bb9975aa788c072c601"
     },
     {
       "name": "home",
       "keywords": [
         "home"
       ],
-      "sha256": "f9bc80de2ca5e096569e6cb433a2baefe4048feee422e1399ff9be86958d67f5"
+      "sha256": "b21977bfa24b2a8f8a74fc0836a6c5595afbf78d13e83a279530d5941eb0250b"
     },
     {
       "name": "homunculus",
@@ -3663,7 +3663,7 @@
         "lab",
         "panel"
       ],
-      "sha256": "c80bd5632e8ab6727bde86b2dac9767cc3c85c2d8640f686d0a9ec3b2822efdf"
+      "sha256": "e76ceeb3bbce55e577ba0a78bfe241f4f4aac9702eac00e3d82af4878ab7cd93"
     },
     {
       "name": "lab-report",
@@ -3740,7 +3740,7 @@
         "link",
         "off"
       ],
-      "sha256": "00f1a3fb8377aabe32db3b81c68efd8df55975ad4267040491006b5582947924"
+      "sha256": "da8db92bc29a83f6caa46b95a315ac0c9528e863d9f4b22c349d244df249b145"
     },
     {
       "name": "lips",
@@ -3916,7 +3916,7 @@
       "keywords": [
         "man"
       ],
-      "sha256": "c431965b6ca354c5dd9bf835e5dca03e06b24169b23067225fa88675e9bbf34b"
+      "sha256": "68be5253f8c19d0ab1af09e08bcaeb3a9ee6a6acb5f65913742af6c99d67394a"
     },
     {
       "name": "manage-account",
@@ -3924,7 +3924,7 @@
         "account",
         "manage"
       ],
-      "sha256": "02db0bc66e359ee32932ccc285bf4ea496a0dc332b4f6a74e2fdec2b92e2ca8f"
+      "sha256": "ca0556c502394b5e4f3cecd4f1aecf97eaf89da0ed59fd18cc5d02f47ad56331"
     },
     {
       "name": "manage-history",
@@ -3932,7 +3932,7 @@
         "history",
         "manage"
       ],
-      "sha256": "d9cc5ebf9be43619bb2bb438d256dd85e948ea51b5b08ac2c8bb30d70d868981"
+      "sha256": "91b8d1dd355b01eaf42eb6399ad1fe59d5fb135523f54c9c950aee60a935220a"
     },
     {
       "name": "map",
@@ -4007,7 +4007,7 @@
         "case",
         "match"
       ],
-      "sha256": "07b0c85e84dc3cc48aad8933ac5b9978613ecc46e812d7a4ac7af9f46e09934e"
+      "sha256": "4f524b0815723f11f90f5b47d9bb84bdd03a374250f4cf46359a990bb773fdb2"
     },
     {
       "name": "match-case-off",
@@ -4063,7 +4063,7 @@
         "mask",
         "medical"
       ],
-      "sha256": "b179a9ac51fbbce61daf3024609e06b687403d014dff63786527606d697414a0"
+      "sha256": "8ba97f5f4f7e78136a295081999f942450d8006b059bb42dbf0425b481b6b41e"
     },
     {
       "name": "medical-services",
@@ -4166,14 +4166,14 @@
         "merge",
         "type"
       ],
-      "sha256": "1b6700da289b4845e60376ba53ba5e96fad99fb58dc69bcbefb53fec6637de71"
+      "sha256": "2d191f7b6e54fe22507d508b780c42422779e632f374e1c325d3cc13e15dab69"
     },
     {
       "name": "mic",
       "keywords": [
         "mic"
       ],
-      "sha256": "baa15f5904703ef76e6763f97299e266ac6b3f9544f7f97e723b446a2fd9266b"
+      "sha256": "d45e624c8dd7c4db1b69ce2d7b01042f2cebc93d687b51379903dfa052f55f53"
     },
     {
       "name": "mic-off",
@@ -4181,14 +4181,14 @@
         "mic",
         "off"
       ],
-      "sha256": "96e07375dc5ce094a05e0936919846aae643df6549ae1e625c5be533f5d51745"
+      "sha256": "83945ad756a111204055924ba284481920be67224d9c48a7213e0ecc8d31b9df"
     },
     {
       "name": "microbiology",
       "keywords": [
         "microbiology"
       ],
-      "sha256": "3dca7d16dd9e8c87fbc446a01311ceaddb99793497eb4c69153014d597ad0753"
+      "sha256": "bfbb689f2857a759b3ae86fc8c0aa584d79f2f88c2037f989515ed00894c90c8"
     },
     {
       "name": "minimize",
@@ -4225,7 +4225,7 @@
       "keywords": [
         "monitoting"
       ],
-      "sha256": "a9c424e6e54f83f899f85d6c76ea401678db3d9e45bb51b034def5ab460acb02"
+      "sha256": "d239fe7b08ee8c5a0ea5cbe6c1c4a00729674b7b982f0346e35f04cba5136339"
     },
     {
       "name": "mood",
@@ -4248,7 +4248,7 @@
         "moon",
         "stars"
       ],
-      "sha256": "303238e03d4291b36075bf268fa0be8cc45bd463fb5f05947293208baa82ca9a"
+      "sha256": "25871b44f6fef004aaa97e06ca6d504960af0c17f50132748749eade49692921"
     },
     {
       "name": "more-horiz",
@@ -4310,7 +4310,7 @@
       "keywords": [
         "neurology"
       ],
-      "sha256": "d3dd882aa3bb1de6d955ddc16c78f795aad3ecb23f214b643af789dd418473c7"
+      "sha256": "cf535bf8276ded1bd280acb7d85cd594c3fbf96bfc01e43c3b6c1e027aebee3b"
     },
     {
       "name": "no-sound",
@@ -4351,7 +4351,7 @@
         "add",
         "notification"
       ],
-      "sha256": "38dcc980f0cc00a5e57ff74f16db9c0a564013fe6e9416efe0a1771c47d84027"
+      "sha256": "826272763f3a32649e5ae762ae7c2fa7bab124ca3088dfed0b6eac970918bbae"
     },
     {
       "name": "notification-settings",
@@ -4367,14 +4367,14 @@
         "notification",
         "sound"
       ],
-      "sha256": "32030b4f740b797f74fb9257a03827421853467c610dc4fccd70f6f6b2739360"
+      "sha256": "b460d669ead987794bfb8f524451dc3f4380bee6c677dcc86443cc9ff69c237b"
     },
     {
       "name": "notifications",
       "keywords": [
         "notifications"
       ],
-      "sha256": "bfc64d280df4d4b6ee21ca1fd365bcd04fe07f297de575f6211c28832e455dc4"
+      "sha256": "5491c9dd16a8e373f57ad82e1465c1a6bc96f3cfbcf82463f069a2d17a185aca"
     },
     {
       "name": "notifications-important",
@@ -4382,7 +4382,7 @@
         "important",
         "notifications"
       ],
-      "sha256": "8c8c4b62c0adee2d1306c6f68b373be634cdf1222948acd2a847d1e8ef2123b4"
+      "sha256": "b09a03f237192d1e236e43cb836728799141017b625dc3991ff0f02ca4f39b49"
     },
     {
       "name": "notifications-off",
@@ -4390,7 +4390,7 @@
         "notifications",
         "off"
       ],
-      "sha256": "5c5720c899ccd83671a11b13f7093c4303f69b2b6d639078d0494e1b4a325b11"
+      "sha256": "459346c7c351fc0b942f770abd7c8e27370c9fd54049cac090a20e4c440f2637"
     },
     {
       "name": "notifications-paused",
@@ -4398,7 +4398,7 @@
         "notifications",
         "paused"
       ],
-      "sha256": "e70dd35649f525b6fbbb8773dc6259eb3705b8e19b1e3cc0d47c867ebb219b2b"
+      "sha256": "bec534d7cc9d3b6cf43231ef37df10c1ad3cc79f42cf3820771d6ab42f6ecb81"
     },
     {
       "name": "notifications-unread",
@@ -4406,7 +4406,7 @@
         "notifications",
         "unread"
       ],
-      "sha256": "8c949fe198429404aa15adfd15ef1814e27288c1b6239118abaaabcbd60fa7f3"
+      "sha256": "891fbfebb070b430368e2246720c176beee061a325af2c884b3aa4bfe1c628bd"
     },
     {
       "name": "obgyn",
@@ -4478,7 +4478,7 @@
       "keywords": [
         "opthalmology"
       ],
-      "sha256": "390eb244423a4aca5a2dd035ebecb5610150252841cd8f99571ad3e9b4db30ca"
+      "sha256": "a50b74f45087e835e6f1881e48c55e02eac60b83e67a9b8f0d94ed8ad034e059"
     },
     {
       "name": "oral-disease",
@@ -4486,7 +4486,7 @@
         "disease",
         "oral"
       ],
-      "sha256": "53324aa73d03fe606ddfb2084f0dc2e4fa9906d0eec3205fad0043879f3368e1"
+      "sha256": "64420e247c54b693520c346faad2855ee2e75d1ec73dbc2a053a2e5f53e65659"
     },
     {
       "name": "order-approve",
@@ -4554,7 +4554,7 @@
         "oxygen",
         "saturation"
       ],
-      "sha256": "5a81b2bbd25145dd5ea1e9c1ba255175d353bb3de0780ad036789f5846ac3f82"
+      "sha256": "e5eb93c9cbba28bcb56efe0a2f548cadfc7932ca7797848194d4649fae7870ec"
     },
     {
       "name": "package",
@@ -4579,7 +4579,7 @@
         "night",
         "partly"
       ],
-      "sha256": "9845f72f9bbbc303d58e2eb7f2af0bc43815c6113f751e52818550452ccf690a"
+      "sha256": "53cc3404acc02b5cf5c6c1dac0990d4332f8c2e813b7e6a5ec824f632e6f2821"
     },
     {
       "name": "patient-education",
@@ -4604,7 +4604,7 @@
         "visual",
         "when"
       ],
-      "sha256": "4779e254045345b4540d7fa3d14aa84b5ef552b0cc0ea2b747a802c0cd05d292"
+      "sha256": "045b2b63ecf7962f9611460ec3d1efb4f3f730a32a356dbf9e43a404a38447a8"
     },
     {
       "name": "patient-list",
@@ -4626,14 +4626,14 @@
       "keywords": [
         "payments"
       ],
-      "sha256": "c14fccfdbfdb183c407cc7900423c2d647d35057cdb75f6b607df722f120fc3b"
+      "sha256": "39c1f7701376cbef4d8b2cd38a54591aede6394a8327990562ba3bd14c958f31"
     },
     {
       "name": "pediatrics",
       "keywords": [
         "pediatrics"
       ],
-      "sha256": "606539905ce795244eca0ee1f66ce8f117cd0bd2271ca473d237647b28dbbd09"
+      "sha256": "8458dc5d3602e978c83e28bf63ead37e35166e79fb62f69749f81d30b1194402"
     },
     {
       "name": "pending-actions",
@@ -4673,7 +4673,7 @@
         "disabled",
         "person"
       ],
-      "sha256": "4738e9665c7bbfaa0b5a89fec8bdca30e3f6079af9a212a81cd137502e991b33"
+      "sha256": "0915f1d37924e4c108630ada598fcb029eb8d4a623eda40933b15a998c76ddf1"
     },
     {
       "name": "person-cancel",
@@ -4737,7 +4737,7 @@
         "forwarded",
         "phone"
       ],
-      "sha256": "5946a61fadc14bbaceaae91a6fe4e310c5bfd11d23dbd42a7b2d5157910dfdde"
+      "sha256": "79e40315bf00df6d106cdb646643060897cec38cf7ed75b4d1d29a2a64a60f81"
     },
     {
       "name": "phone-in-talk",
@@ -4746,7 +4746,7 @@
         "phone",
         "talk"
       ],
-      "sha256": "0adb43a31db096c93f1474724a80ce6e11e91d2407b165b603ec5db9ad34d03d"
+      "sha256": "753fbc711671d5b68d83f4888e7d2b4261f98739adb535d0b13be64fdc0926d5"
     },
     {
       "name": "phone-locked",
@@ -4754,7 +4754,7 @@
         "locked",
         "phone"
       ],
-      "sha256": "accaafbb966b9c761f5dd5d1734b074cbb7a64f15b3ed34d0a6c926785c9ae54"
+      "sha256": "83dda14cbe7e413c595231d9f9f024dd7eea65ecac5ecb73163c67f42d19ecfe"
     },
     {
       "name": "phone-missed",
@@ -4762,7 +4762,7 @@
         "missed",
         "phone"
       ],
-      "sha256": "7a663b4fd99b3e412e6796482805e2d3b4377c0b9bfcbd6c902694ba0d688289"
+      "sha256": "55b394a986464bd5a9e496c6ce1878789018881ec153eac270f87aa1d6aa15b6"
     },
     {
       "name": "phone-paused",
@@ -4823,7 +4823,7 @@
         "disabled",
         "play"
       ],
-      "sha256": "c8c1f6d007477c3f8d928f4d9929a4806cb79f526bb0764136ab12bb278ef394"
+      "sha256": "4b2fd139970f92755b009068e20e3f5db45a0867785918779654bce9d9eb82c4"
     },
     {
       "name": "play-pause",
@@ -4873,7 +4873,7 @@
         "partum",
         "post"
       ],
-      "sha256": "003efbc7ed697aaca54289ea7453d70c8aae53a12cc5538d1839de3c621dce5c"
+      "sha256": "439aabfdbd09234ceacfce41f4879466196761cceb20be93d364d4c2dab60a29"
     },
     {
       "name": "pregnant-woman",
@@ -5067,7 +5067,7 @@
         "code",
         "qr"
       ],
-      "sha256": "723ecfaf7b70fc2bcf06aab102a5a7ae26c39592c52090921df12bd3595e91b3"
+      "sha256": "30c9fd705a82769f6e159b1fc187f7194e747007914363fa1f72ca7f98b467ff"
     },
     {
       "name": "qr-code-scanner",
@@ -5153,7 +5153,7 @@
       "keywords": [
         "redeem"
       ],
-      "sha256": "bfcd71764a2d1f44642dd3cd1c096b4485760b976218f1528a1e351a51613960"
+      "sha256": "93acca340c05bc4e569a518a51cbc5f57205c70434e27665d350b1e637390037"
     },
     {
       "name": "redo",
@@ -5616,7 +5616,7 @@
         "box",
         "settings"
       ],
-      "sha256": "e9f13f8d484bf7ab72081588e5d1d23c728ee05173c5ee8b649979ee463c7c09"
+      "sha256": "80ef82b1d0fd70c78e3161518fdb80a342a6601ce65c271da0574fdf7e2c53dc"
     },
     {
       "name": "severe-cold",
@@ -5970,7 +5970,7 @@
         "disabled",
         "sync"
       ],
-      "sha256": "29bfae7ec3059fba12ac37f32229315bc24659e730e6df18197067f6f632e88f"
+      "sha256": "fe287467b624fb098e17922e3f41ee797ba68256d6ce11d0d48cf50dc5cba3c7"
     },
     {
       "name": "sync-problem",
@@ -6353,7 +6353,7 @@
       "keywords": [
         "visibility"
       ],
-      "sha256": "75e1ace72a2274fa87d422ca63163fbdb6d8bcd15c4cbf18ccd48895d62faf62"
+      "sha256": "9e6c93eb019f82680e9af072d0ab59550e65e05ac0ae46d49b3498047b2da913"
     },
     {
       "name": "visibility-lock",
@@ -6399,7 +6399,7 @@
       "keywords": [
         "voicemail"
       ],
-      "sha256": "c7ff643466ac126b862910d2c32c56c6515bc18afe01d36d5fc60896f86d451e"
+      "sha256": "e5b516e320facabf0b5c646ab61427bde8cbd8dccbd8ad2032f8299be2647e64"
     },
     {
       "name": "volume-down",
