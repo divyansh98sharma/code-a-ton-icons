@@ -1,14 +1,14 @@
 {
-  "version": "3.0.2",
-  "releasedAt": "2026-12-18T06:32:21.402Z",
-  "contentHash": "85f0da43be6889010ef4c6a3b5875bcf6221f57d88bfad83c425d490117f4e43",
+  "version": "3.1.0",
+  "releasedAt": "2026-12-28T11:18:59.257Z",
+  "contentHash": "a2df1de9c6b01b011b7f22bcea97639f3b7085ba85acc11b933f61e505d5d1ae",
   "activeIcons": [
     {
       "name": "accessible",
       "keywords": [
         "accessible"
       ],
-      "sha256": "79bade5be78bd5b36f58ab7feba71e196d99ded6d3d1474785475ce199ac91ef"
+      "sha256": "d4dea305eb467942e4b60b524fb4a50fce72ea3637fb7f4320557fe94bc5be27"
     },
     {
       "name": "accident-and-emergency",
@@ -33,7 +33,7 @@
         "visual",
         "when"
       ],
-      "sha256": "bc2faa10b694c82386476c2714c1b946db6df98b710d0baf5bb5599d0d214cb3"
+      "sha256": "20ce4d9067bc7efe3406cef601f4e5edd4e87e73cc6270cbe9d98185cac883f1"
     },
     {
       "name": "account-balance",
@@ -75,14 +75,14 @@
         "circle",
         "off"
       ],
-      "sha256": "7c84c9f793bea13f9692214ecbac437e211458299417a4012577386762c01fa2"
+      "sha256": "b558ed8e15c6421b80fc6b59a51cb768d34b1e62077b0c2d00f26cdba9128761"
     },
     {
       "name": "aco",
       "keywords": [
         "aco"
       ],
-      "sha256": "3fab41a2af5723172768cb0a5603f8d9febcca111849623ec527ceadcab21103"
+      "sha256": "1f9d661f35ca17db0f1a787a35397bed826bd9ee218116af6d47fbd3199d003c"
     },
     {
       "name": "actions",
@@ -129,7 +129,7 @@
         "add",
         "alert"
       ],
-      "sha256": "6bd2e798986bc242200f6975515dffe5707efd98d4e2369aba58e40529859d77"
+      "sha256": "c5e3fa79c2456e018fa6650c0d070e3e37ad131ac6ef58f0c6725a5c5ffde83d"
     },
     {
       "name": "add-business",
@@ -161,7 +161,7 @@
         "add",
         "home"
       ],
-      "sha256": "d6c8499a823486e1a47fe3f8895ef479968f9bbf6d6edaefa518f033f59dad7e"
+      "sha256": "6d73b78e16017c81643cdf5a95a9c6e56bc1d126811463f2bbc25731d31afe5e"
     },
     {
       "name": "add-link",
@@ -218,7 +218,7 @@
         "visual",
         "when"
       ],
-      "sha256": "9738df57114a5dc789c05299c8356bc5a4bb05eb3fb24d3dd309d6666e49317e"
+      "sha256": "723bc1546f390f8f997f5747906a73043f590c4ddb0e62b76d2847cf7464a28a"
     },
     {
       "name": "ai-icon",
@@ -226,14 +226,14 @@
         "ai",
         "icon"
       ],
-      "sha256": "8dd0a494a413251e48c80fb50c3f128f6e7d798ca8e7856fc49d4961fe3fac95"
+      "sha256": "da2c43b6f76c7f1aa387c9dcba3e814e56000655bac3ed305aa99bb17ed608ab"
     },
     {
       "name": "alarm",
       "keywords": [
         "alarm"
       ],
-      "sha256": "13a8c70bb2fd7daa07ef174f143dbc7b7293097aa179effed7c9dffe113ef059"
+      "sha256": "58cec85195471ac50299dd8ff63e234c318f4ee7d662fe473175e14f6b45f59f"
     },
     {
       "name": "alarm-add",
@@ -241,7 +241,7 @@
         "add",
         "alarm"
       ],
-      "sha256": "4f7480869ff86c1cb1e3778b0e0c2c611403bdabcc356e79d08fd78ef50af1db"
+      "sha256": "d45bce626a4046650c796dbbb89d8d6320b47784ce9f1819515600af779b9ca8"
     },
     {
       "name": "alarm-off",
@@ -257,7 +257,7 @@
         "alarm",
         "on"
       ],
-      "sha256": "eab58da28469e1279e8e1e0e4159548395d40aa6575516cf3935c2edf3672fd6"
+      "sha256": "9e413c017ec7dba3672e748a3522b8e8494b7e23e708b61bcb08aebca479ed83"
     },
     {
       "name": "align-horizontal-center",
@@ -303,7 +303,7 @@
         "bottom",
         "vertical"
       ],
-      "sha256": "b9fa183df15850236cb0e268e43b903c26f467a5cd47584ca28c4b7c0dea8969"
+      "sha256": "8deca464ccd3eb5818144b4cf370c6d5b06306c2c656d533057974b2f232ac44"
     },
     {
       "name": "align-vertical-center",
@@ -321,7 +321,7 @@
         "top",
         "vertical"
       ],
-      "sha256": "2bfd495c63d574ed21029ee2b3585f0ccda783b6d1c4f7a58d1aa60c2e9c6b22"
+      "sha256": "a55db4eeddaee8c97be32a5b26c743aed0264574309bda4f3789968afb072949"
     },
     {
       "name": "all-inbox",
@@ -360,7 +360,7 @@
         "visual",
         "when"
       ],
-      "sha256": "f4d0da3585a39b8b795b242ced60db1e70b0afb422da9c06b8d21d34d070f649"
+      "sha256": "c3d77fb681cd915f48b9756b6a49c9f6473ad075d469df63c66c0f21b62dcd01"
     },
     {
       "name": "anus",
@@ -494,7 +494,7 @@
         "add",
         "assignment"
       ],
-      "sha256": "885a9452c96d8f0f88bc891a1dda842ca8d54b8a82fed1e559822e628a5f3781"
+      "sha256": "4d9834f86aa4a633cf67d0c50a090a2dd6f0bf8362c77af023b98893abeecd17"
     },
     {
       "name": "assignment-late",
@@ -502,7 +502,7 @@
         "assignment",
         "late"
       ],
-      "sha256": "4b243c89b434b4ccb163f99bb541c8402c98bb9bffef27af5efad6710568c586"
+      "sha256": "296a2daa5d4f49efd9cb15f7f87d84c3cd5515fcc27e28b53dbf28bab8b12912"
     },
     {
       "name": "assignment-returned",
@@ -510,7 +510,7 @@
         "assignment",
         "returned"
       ],
-      "sha256": "b3a2c188b13a083c4026d0ccd8acf1f30057a7075027fd7f6fd7f5a7a7aa9842"
+      "sha256": "329563a34bad8abf0655cced3f59da34ddc4e5b9216d3e97e2f306d2454cd9b6"
     },
     {
       "name": "assignment-turned-in",
@@ -519,7 +519,7 @@
         "in",
         "turned"
       ],
-      "sha256": "169b5440019e70e9d49da636122bbc9dac0f63eefe4a067c2b6b619d4de5b22b"
+      "sha256": "91b80f28b5173812202a0cbb5ddc6bb129e367aa148a2c25ebc87ceb0c09de30"
     },
     {
       "name": "attach-email",
@@ -602,7 +602,7 @@
         "auto",
         "renew"
       ],
-      "sha256": "b9be2a378eafed7f228770410ad87a1f0d8a62cc6423f1ca6abb050d11dc5b74"
+      "sha256": "a2290b3954eff29ec831b81faa15be14386487d275ac17543c296897a87ab064"
     },
     {
       "name": "back-pain",
@@ -627,7 +627,7 @@
         "visual",
         "when"
       ],
-      "sha256": "0199d51b89176ddff14ad36abb535cd2026f1bb18628118968650cacc981e037"
+      "sha256": "98f7b4d5f9159f0bef12fe663429902b897bbce5c20fcd70cbe7f2984795317c"
     },
     {
       "name": "bacteria",
@@ -658,7 +658,7 @@
       "keywords": [
         "barcode"
       ],
-      "sha256": "71ab0a4aa5494c27a4bf1b947b4f570668a2b88a1282feecdd3ec5db2b608aaa"
+      "sha256": "ac69e03328aa35ddafaba50eb7766ed8fee336d06edf4edd125fceed5df8f062"
     },
     {
       "name": "barcode-reader",
@@ -666,7 +666,7 @@
         "barcode",
         "reader"
       ],
-      "sha256": "8d52d05e9223c08a7bc761c11253e6bcede49804b661f7a79fad0e40e679406b"
+      "sha256": "d9ab3c2c0ca0be4a494e94f6011c8e9f3265f11221433d3aae875d2dd4cde981"
     },
     {
       "name": "barcode-scanner",
@@ -677,11 +677,11 @@
       "sha256": "7e100d4fcf1867df7c756e920a46c65374836902276f1c9e5347293e2b906aff"
     },
     {
-      "name": "baredoot",
+      "name": "barefoot",
       "keywords": [
-        "baredoot"
+        "barefoot"
       ],
-      "sha256": "295a7456e4269612c8cf02b14b8a2773e89d0f235fdc1d497376ebd82c414cd3"
+      "sha256": "77f1e1fa8ff6fc158b8bbf4479049d04467e9d4b920612e6fa6c81137c6db27f"
     },
     {
       "name": "bed",
@@ -695,7 +695,7 @@
       "keywords": [
         "bedtime"
       ],
-      "sha256": "b4c99d0e28c81fa8ed9ba3b1811e58a1857b3877b79da8524ca1f04edd31c2b4"
+      "sha256": "0f5bf3cd24a53a0bb42cb118b14370e81567fdfca121c4ab13f2482d052bb064"
     },
     {
       "name": "bedtime-off",
@@ -703,14 +703,14 @@
         "bedtime",
         "off"
       ],
-      "sha256": "efbe8036f4714d47a88f454320dec7d91c011d8643028cfb6c4af443a9af7163"
+      "sha256": "1c8663d8ff00a11cec42394f456f943c5aefa24b0d803afe37d9218103c9b1e8"
     },
     {
       "name": "bh",
       "keywords": [
         "bh"
       ],
-      "sha256": "bc059cb5696681976953a4fb1b1518b056a6fb829bb383cf193919c85af7e720"
+      "sha256": "24249f6992f768638cdaa53d6cda7570bc42d31a8217985312b577f597d69b8e"
     },
     {
       "name": "billing",
@@ -741,14 +741,14 @@
         "visual",
         "when"
       ],
-      "sha256": "6de21bd350e26f710611a8116bac7cda0dd7eb65bb4b3974259aee30c5b57d58"
+      "sha256": "1025b4bfe09ccbc16908cbc940526b97b9872597639990bbe927e42c52b0b1cb"
     },
     {
       "name": "blind",
       "keywords": [
         "blind"
       ],
-      "sha256": "48d416e44c36af98613dd5d7c60b2507c6fb82c7887e0290cffd74738e14e659"
+      "sha256": "f2c1f2627068f898b86e35643659b587786bea2887fd748877885c47418cbe87"
     },
     {
       "name": "block",
@@ -758,7 +758,7 @@
       "sha256": "cf8952eb22e26ae702182aa6e1c03ab442da114c8dd3e0cf92e3c05f3c072582"
     },
     {
-      "name": "blood-a",
+      "name": "blood-a-negative",
       "keywords": [
         "accessible",
         "action",
@@ -771,30 +771,7 @@
         "confirm",
         "label",
         "meaningful",
-        "redistribution",
-        "rights",
-        "status",
-        "this",
-        "use",
-        "visual",
-        "when"
-      ],
-      "sha256": "7d425a09e3d5392e27e080e04f35749140f7cdbc864a7974ab7845ee826d9e82"
-    },
-    {
-      "name": "blood-a-n",
-      "keywords": [
-        "accessible",
-        "action",
-        "and",
-        "asset",
-        "attribution",
-        "before",
-        "blood",
-        "communicates",
-        "confirm",
-        "label",
-        "meaningful",
+        "negative",
         "redistribution",
         "rights",
         "status",
@@ -806,7 +783,32 @@
       "sha256": "b0817bc667e982b65549240c6b8fca05a91478e507347ffa1ed4aff8d68c266c"
     },
     {
-      "name": "blood-ab-n",
+      "name": "blood-a-positive",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "blood",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "positive",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "7d425a09e3d5392e27e080e04f35749140f7cdbc864a7974ab7845ee826d9e82"
+    },
+    {
+      "name": "blood-ab-negative",
       "keywords": [
         "ab",
         "accessible",
@@ -820,6 +822,7 @@
         "confirm",
         "label",
         "meaningful",
+        "negative",
         "redistribution",
         "rights",
         "status",
@@ -831,7 +834,7 @@
       "sha256": "86277ec4dcf3de6bbd89b08c57655959c44610e18f13e3a651f43a5de79576fa"
     },
     {
-      "name": "blood-ab-p",
+      "name": "blood-ab-positive",
       "keywords": [
         "ab",
         "accessible",
@@ -845,6 +848,7 @@
         "confirm",
         "label",
         "meaningful",
+        "positive",
         "redistribution",
         "rights",
         "status",
@@ -856,7 +860,7 @@
       "sha256": "b5a8b7f9d8553c1d10d579ce5a06d6e43e6ee450dbb75bafd6611a97a9ab2ff6"
     },
     {
-      "name": "blood-b-n",
+      "name": "blood-b-negative",
       "keywords": [
         "accessible",
         "action",
@@ -869,6 +873,7 @@
         "confirm",
         "label",
         "meaningful",
+        "negative",
         "redistribution",
         "rights",
         "status",
@@ -880,7 +885,7 @@
       "sha256": "d22997913b273d47568155a4a4b5b880bdf37c68f8889328956b6ea976f8cc27"
     },
     {
-      "name": "blood-b-p",
+      "name": "blood-b-positive",
       "keywords": [
         "accessible",
         "action",
@@ -893,6 +898,7 @@
         "confirm",
         "label",
         "meaningful",
+        "positive",
         "redistribution",
         "rights",
         "status",
@@ -954,7 +960,7 @@
       "sha256": "b10ec0d698a8a0b0ec46a664a91d013bbc450d7b30ed157ea41f0ead8e1cb976"
     },
     {
-      "name": "blood-o-n",
+      "name": "blood-o-negative",
       "keywords": [
         "accessible",
         "action",
@@ -967,6 +973,7 @@
         "confirm",
         "label",
         "meaningful",
+        "negative",
         "redistribution",
         "rights",
         "status",
@@ -978,7 +985,7 @@
       "sha256": "b2e232e0b544a7618770aff59226d9ef9a17b45990a5a9228b34d0a1df5fcf97"
     },
     {
-      "name": "blood-o-p",
+      "name": "blood-o-positive",
       "keywords": [
         "accessible",
         "action",
@@ -991,6 +998,7 @@
         "confirm",
         "label",
         "meaningful",
+        "positive",
         "redistribution",
         "rights",
         "status",
@@ -1010,7 +1018,7 @@
       "sha256": "6efe66a388102a121c11ed7ab79dab88ce9a6a97c4d5d62efeacf6bce03d1ff6"
     },
     {
-      "name": "blood-rh-n",
+      "name": "blood-rh-negative",
       "keywords": [
         "accessible",
         "action",
@@ -1023,6 +1031,7 @@
         "confirm",
         "label",
         "meaningful",
+        "negative",
         "redistribution",
         "rh",
         "rights",
@@ -1035,7 +1044,7 @@
       "sha256": "db30b6e792092be4187dd7b3e97cb554ada4899e258fc68036a3d875ad0a1aae"
     },
     {
-      "name": "blood-rh-p",
+      "name": "blood-rh-positive",
       "keywords": [
         "accessible",
         "action",
@@ -1048,6 +1057,7 @@
         "confirm",
         "label",
         "meaningful",
+        "positive",
         "redistribution",
         "rh",
         "rights",
@@ -1060,6 +1070,14 @@
       "sha256": "fe2896eea4b6608666a5aa6d61c4b20be2f7619b8917117199290a62e124e395"
     },
     {
+      "name": "blood-type",
+      "keywords": [
+        "blood",
+        "type"
+      ],
+      "sha256": "95b7a92960eb9b722f60cee1312948846e8a8dbb34efefd878c6268200f08250"
+    },
+    {
       "name": "blood-vessel",
       "keywords": [
         "blood",
@@ -1068,18 +1086,11 @@
       "sha256": "64f1751aa63699922f0e6ee9749c9ad77cf8074d29b06fa42cf04866e2381f03"
     },
     {
-      "name": "blookdtype",
-      "keywords": [
-        "blookdtype"
-      ],
-      "sha256": "95b7a92960eb9b722f60cee1312948846e8a8dbb34efefd878c6268200f08250"
-    },
-    {
       "name": "boy",
       "keywords": [
         "boy"
       ],
-      "sha256": "a2efcbc9cf8a5c09b384dd2ecdc21bf709f252910f7095e254dcd4fda16eeeff"
+      "sha256": "9dd90f5b4cabd7afbb205ad9b8035baa36c9a67709bb58ba864130294e29daff"
     },
     {
       "name": "brain",
@@ -1134,7 +1145,7 @@
         "visual",
         "when"
       ],
-      "sha256": "f68b822013c433cfe4d8f9d931de89c11e3895e5913b05ac48a41a171f0f09e1"
+      "sha256": "94909d51014f0fc79183519ef7b4c68c090abdf471a4af74bf3c9f913e1e84e2"
     },
     {
       "name": "cake",
@@ -1291,7 +1302,7 @@
         "call",
         "merge"
       ],
-      "sha256": "273bfbe334a1478798e6c01dd218563a74bcc80cc28267623dc4a79e6175c528"
+      "sha256": "8891704b03d047da0d453044ebda93b4a458b6c35a3388778b4c5c813324a2eb"
     },
     {
       "name": "call-received",
@@ -1344,7 +1355,7 @@
       "keywords": [
         "cardiology"
       ],
-      "sha256": "fe57f3ac481c1b7c93b01f590d5037e205c81e0f9d692c9bdbc98e611ce1a73e"
+      "sha256": "101848104c5d15dc5f490f2f430d229feaf1a31b4d3971748999a3d52c2564a1"
     },
     {
       "name": "caret-down",
@@ -1417,7 +1428,7 @@
         "cell",
         "wifi"
       ],
-      "sha256": "0969831755c99ef5b8374d7f201c63621c97d93120548bc7571643843652b3f5"
+      "sha256": "6717be5a925bd83293fa933768e8ed43422bad8027ac90a6ac0b27bb8b7a8a1f"
     },
     {
       "name": "chat",
@@ -1440,7 +1451,7 @@
       "keywords": [
         "check"
       ],
-      "sha256": "8503a41ad36228493ee7ae4c75cbc1a7daffca9b88eb7f49f334f52d0edd0598"
+      "sha256": "97123663d766924bf463f57cdca2cf5e67695219598bfefc2dba2ea6bbf4d04c"
     },
     {
       "name": "checkbook",
@@ -1469,7 +1480,7 @@
       "keywords": [
         "checklist"
       ],
-      "sha256": "587a4f5aac67faf1323b3e59605e5824fde74a92f44808fce8eb1ccef829b967"
+      "sha256": "0ee9f03b810b55eb7f1807bdbe0ddff8eca2da7d16a2e54abb5eff6e8375bdc7"
     },
     {
       "name": "chef-hat",
@@ -1477,7 +1488,7 @@
         "chef",
         "hat"
       ],
-      "sha256": "0fcc746e4d5c40d1392ae6a0ee38e88ce7e6039f924692c9bbf199e8c8c635d2"
+      "sha256": "ad16cb74ad0be05704b8cdb1670b62e65d24da9d54dd3fd9a7ba920b2df6f0da"
     },
     {
       "name": "chevron-down",
@@ -1512,10 +1523,10 @@
       "sha256": "40878cfb46fa6424c0e6f03808649770bdd4fc707a9f464c5adf1b4692904d72"
     },
     {
-      "name": "chief-compliant",
+      "name": "chief-complaint",
       "keywords": [
         "chief",
-        "compliant"
+        "complaint"
       ],
       "sha256": "0e6cae91e4be4ee327f8ea66290cae4ab6c5b419df287a1a417eb119334a960b"
     },
@@ -1572,7 +1583,7 @@
       "keywords": [
         "close"
       ],
-      "sha256": "dfc5ebe6bae54ca6701b9429963f6d550f82b3a12c2c1326f9b5412d3a3f265c"
+      "sha256": "241d71514deb1cc82e05b365666d4c0dd8e107aedba61f092d1bbc696725de72"
     },
     {
       "name": "closed-caption-disabled",
@@ -1630,7 +1641,7 @@
         "cloud",
         "download"
       ],
-      "sha256": "633ebb9ceb123ac08d95f2b83b8c8f10f004e6294d71aa31f207908fb628b763"
+      "sha256": "f2c8df2ecc67b9f662cdb7cba499636985d3cd1d9409c46bc22a22115f248944"
     },
     {
       "name": "cloud-lock",
@@ -1646,7 +1657,7 @@
         "cloud",
         "off"
       ],
-      "sha256": "19c062fc4941a2de483ce7f938079a200e3915812142ea75b0d27792fa981689"
+      "sha256": "d3b6a2c616c25336f70ac1eec851f4ce541df4824be56d464556696217c8964a"
     },
     {
       "name": "cloud-upload",
@@ -1686,7 +1697,7 @@
         "visual",
         "when"
       ],
-      "sha256": "705cbcc053c02ad8bb3a316a5f498d91c8add299ebf846cfd4291f12756a32f2"
+      "sha256": "60edd00842393dd2663f0562422423fc9cf3eca62b1a5950cc2bb30ea00df3ca"
     },
     {
       "name": "collapse-fill",
@@ -1694,7 +1705,7 @@
         "collapse",
         "fill"
       ],
-      "sha256": "f35f372f26ce8a04a356268c460751a63da20f358a79a200c40f4c2f7f5fae74"
+      "sha256": "f8475a720d09faf78fd03117fe743cda68a8f4fdcc164f568a15b43981e1ff32"
     },
     {
       "name": "colon",
@@ -1758,7 +1769,7 @@
         "visual",
         "when"
       ],
-      "sha256": "9b545978b0c324b897a110b5a6f8fc9d3aa7918b7978bd6102bc6edbf40d143b"
+      "sha256": "efd35b7609a1e6e5de02a6ea02b79be6a4f75a375f9847c396d92460def06042"
     },
     {
       "name": "compare",
@@ -1843,7 +1854,7 @@
         "off",
         "paste"
       ],
-      "sha256": "edb41778abeac5727a34778f9a6556641e82093da906eb0a3be8b59eb5a578db"
+      "sha256": "2a39cb80bd467de9fc2c3d3ec5d1238157c3a2c6a790485b31e88ecfd4929e85"
     },
     {
       "name": "cookie",
@@ -1906,7 +1917,7 @@
       "keywords": [
         "coupon"
       ],
-      "sha256": "43d704fade49a42b6472407611df550ad574e347594854287c29e37ac99dbb57"
+      "sha256": "db330034955c522244f99ebbc2eee95f07f1543dbda721a34c3dcf15a4befcfa"
     },
     {
       "name": "create-new-folder",
@@ -2021,7 +2032,7 @@
         "currency",
         "yuan"
       ],
-      "sha256": "d1a4fc6d04785087654949ac9d3d4e25044d5af036e778c30c05361c5d89efb1"
+      "sha256": "aa8695948b74002253eef64670279a0adb2f8fad9bc07d0d73edea1e53567c8d"
     },
     {
       "name": "current-medication",
@@ -2036,7 +2047,7 @@
       "keywords": [
         "cyclone"
       ],
-      "sha256": "68d5d7acebef528b5c7bd262d4dfe3746781e7f03f15ce87c1970e7db4da6eec"
+      "sha256": "67ac355b4ee26aece3f90ea4b3b8cf61deca09fdf4ded275721a9ffdeef8f1b6"
     },
     {
       "name": "dashboard",
@@ -2075,7 +2086,7 @@
         "visual",
         "when"
       ],
-      "sha256": "e1e0aec53afe6bdf2d5ac61f688d8f4fd7e02077d275f8b16a5fc9fd2a331206"
+      "sha256": "6c7ace090e56be5d552445811ee27e3f3599729ccc27b41334bfaf15c5755862"
     },
     {
       "name": "delete",
@@ -2098,7 +2109,7 @@
         "delete",
         "history"
       ],
-      "sha256": "29e8a54a636e46b8d93197e76781751a48d6d1828b8002337a9dbca537d9e846"
+      "sha256": "83734407fdd95d4143f6a6a85d2b27e629a11b3ad96c41a81cedadc1adcf402c"
     },
     {
       "name": "delivery-truck-speed",
@@ -2366,13 +2377,6 @@
       "sha256": "f54b09e84d9cf677d867133d02549811671c591abf587ccdfec96dfea9d9c7ae"
     },
     {
-      "name": "dummy",
-      "keywords": [
-        "dummy"
-      ],
-      "sha256": "66ac40f42e1285cef6646c21896c24c63492f7733e438263b249fb2fc2b8642b"
-    },
-    {
       "name": "e-mar",
       "keywords": [
         "mar"
@@ -2492,7 +2496,7 @@
       "keywords": [
         "elderly"
       ],
-      "sha256": "1e42c0af43708a5833bfb6e10ab4d98ffd3d1ee43febc8992044dca0ae5dfd35"
+      "sha256": "65c5e96c7c003dcfcf8063e86540f18ffdf57849321f2558d6b5c0eb41741f21"
     },
     {
       "name": "elderly-women",
@@ -2500,7 +2504,7 @@
         "elderly",
         "women"
       ],
-      "sha256": "338e556de9104b59d2e664ac47d239bda7757796f5311cc7b8cdf858c0e6ee39"
+      "sha256": "f4a488364a7e8adb4ad72b3bb1011a3500d395c7c795c5d2faa5c0321f573dc6"
     },
     {
       "name": "encrypted",
@@ -2514,7 +2518,7 @@
       "keywords": [
         "endocrinology"
       ],
-      "sha256": "12e418dc75b4826c18b9cb527efde5106e10d380f76be59922d793f2f415e4ee"
+      "sha256": "3f53edb1e36764fcd1efd7ad32e8aba79b8e15751f9532235421508c5e73d1c0"
     },
     {
       "name": "error",
@@ -2768,7 +2772,7 @@
       "keywords": [
         "fingerprint"
       ],
-      "sha256": "248f531432aedf68333831e8af2423e54ff1819701560487241f3d1319f7156c"
+      "sha256": "8eccf15a579001d0d3bb2a95141198e36095b771d89a0268124f4225eb5382d5"
     },
     {
       "name": "fingerprint-off",
@@ -2793,6 +2797,3697 @@
         "screen"
       ],
       "sha256": "f00ee75d28482f55bdc3b8bcd56dde85368b7339b6eab6698cd5cbdba5caaece"
+    },
+    {
+      "name": "flag-afghanistan",
+      "keywords": [
+        "afghanistan",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "629137b8bb2aa0d6d51e48aa7b1ce6dbe2892dcdfcb24292f99d0133e3e3ad3f"
+    },
+    {
+      "name": "flag-aland-islands",
+      "keywords": [
+        "aland",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "islands",
+        "land",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "7e0efa09efa5fdbbf184012e78a100db61278b00add57991cc3d3f3e1bb5e5cb"
+    },
+    {
+      "name": "flag-albania",
+      "keywords": [
+        "albania",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "f70f8fd17e96027286b29bba071b07cf08aef4251302d4b3488cf1af6c1ff9b9"
+    },
+    {
+      "name": "flag-algeria",
+      "keywords": [
+        "algeria",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "c2785f2554df69bab13026de20dbe421e95a90c41f8520a9e97f8ffde5a7593f"
+    },
+    {
+      "name": "flag-andorra",
+      "keywords": [
+        "andorra",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "c18478b97a123746f3d061c539c4249f935b35a8360ac4332df215ada7f0e07d"
+    },
+    {
+      "name": "flag-angola",
+      "keywords": [
+        "angola",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "6589b3df13708a26bf2092905edc97fd93342153f8fdfacf9ab60a7b350c14b2"
+    },
+    {
+      "name": "flag-anguilla",
+      "keywords": [
+        "anguilla",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "9a211ddd78d9809a719c828785ad5b228658a2470f638cc4b4a4490217912f0f"
+    },
+    {
+      "name": "flag-antarctica",
+      "keywords": [
+        "antarctica",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "fa848b116df538f6195f074c98772f308275a872fd999fc414458ed7de4bcbbd"
+    },
+    {
+      "name": "flag-antigua-and-barbuda",
+      "keywords": [
+        "and",
+        "antigua",
+        "barbuda",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "82ec05c2a9dd7102b70bfea2ea0ec9113c93d91e8872c55f5a0f81ec7c56d0e7"
+    },
+    {
+      "name": "flag-argentina",
+      "keywords": [
+        "argentina",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "7846f4bc0b8b5f15b58a45d38aeba0082d7a14524247c6b3249c5e8384d10812"
+    },
+    {
+      "name": "flag-armenia",
+      "keywords": [
+        "armenia",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "1398ca07dd2884e8bb4242144d089573f46d4fce7c215fb4e347a2a7fbbd0b18"
+    },
+    {
+      "name": "flag-aruba",
+      "keywords": [
+        "aruba",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "8e9f84bb7e6e0d6ccd65acb5f432fade36460b8d036fbd3509357d0bd9cb868e"
+    },
+    {
+      "name": "flag-australia",
+      "keywords": [
+        "australia",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "61123bcdf167d1cfcb6a064f4d0784b409c3dcdec67e6fe7025ce867ea21677a"
+    },
+    {
+      "name": "flag-austria",
+      "keywords": [
+        "austria",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "cad33dfa8facb07eaba1f1de8ae70b7de48bd0b1ef3b3af2f35a569aa53c5429"
+    },
+    {
+      "name": "flag-azerbaijan",
+      "keywords": [
+        "azerbaijan",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "ce3bd419df605226ca7fd3c0bd04c5ed77d89ecab9c9be28802cd9bbf57904b1"
+    },
+    {
+      "name": "flag-bahamas",
+      "keywords": [
+        "bahamas",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "ad795511edef3142948f548126ea72ee58eb5b53eae2f210411e1bf6e6fc8f47"
+    },
+    {
+      "name": "flag-bahrain",
+      "keywords": [
+        "bahrain",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "b7193c90b738f816daa503c7119597472a2ad18a409023172aab21f0c6bed23a"
+    },
+    {
+      "name": "flag-bangladesh",
+      "keywords": [
+        "bangladesh",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "26dba1a3809d0578bb774cb02b246e8ffecf76f6bbb8bd18702db455ba49aa89"
+    },
+    {
+      "name": "flag-barbados",
+      "keywords": [
+        "barbados",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "ac278c0d101f611f12a0278b9af9d249181c2dd4fc53a380c7277899a6334166"
+    },
+    {
+      "name": "flag-basque-country",
+      "keywords": [
+        "basque",
+        "context",
+        "country",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "b2e7ae6f8e05681012c191560bb55bee12738a0ef118da0e538d51c9f3d0de15"
+    },
+    {
+      "name": "flag-belarus",
+      "keywords": [
+        "belarus",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "0a8c3daf305c9f8cb17c08a38c671f76a2d250a2dcbf1cc9bf9b20e6d12bce57"
+    },
+    {
+      "name": "flag-belgium",
+      "keywords": [
+        "belgium",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "4f5503c60cee91f84631794813ba543bf599c772e88ed0176aa78a9d7b0c0293"
+    },
+    {
+      "name": "flag-belize",
+      "keywords": [
+        "belize",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "b5c7b3d56cbf6fa96e761378779a7c559330eef08f407202487d928527dfc50e"
+    },
+    {
+      "name": "flag-benin",
+      "keywords": [
+        "benin",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "f2e71ee1c10d5d42c55cfd477d7c5f8dcdbec09535167f5f74d5e86fb85490ba"
+    },
+    {
+      "name": "flag-bermuda",
+      "keywords": [
+        "bermuda",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "b932edab73d9a0cd71b7981bb792e85eb4c71dc9a72abf82c208afd7558d194d"
+    },
+    {
+      "name": "flag-bhutan",
+      "keywords": [
+        "bhutan",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "d3594fd9e8721bcfe8eb26df95f02e708b641a9078d9173cd02b9cc348ffbd67"
+    },
+    {
+      "name": "flag-bolivia",
+      "keywords": [
+        "bolivia",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "e1733db9f36c01d0cfce752e1f8324174f6a4cfc91b5f0c526feeb425cd9e89b"
+    },
+    {
+      "name": "flag-bosnia-and-herzegovina",
+      "keywords": [
+        "and",
+        "bosnia",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "herzegovina",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "c2dc7fb6294ecf948686a2f875ffe84f34ffd97d3c0f0f0270edf01f318450df"
+    },
+    {
+      "name": "flag-botswana",
+      "keywords": [
+        "botswana",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "4fa9b7c386440ff50ca9777b83f7f3af2943e383bf6b4cec08b49ae026e86723"
+    },
+    {
+      "name": "flag-brazil",
+      "keywords": [
+        "brazil",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "a59fc706be6c1eb5084d8d6403f36439e8ac0c18491019fcd705018c1e76d385"
+    },
+    {
+      "name": "flag-british-virgin-islands",
+      "keywords": [
+        "british",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "islands",
+        "language",
+        "not",
+        "selector",
+        "use",
+        "virgin"
+      ],
+      "sha256": "085c7470cd222607760307a59bb77f2547fecbeaf925a33db1c93c20d5e7f735"
+    },
+    {
+      "name": "flag-brunei",
+      "keywords": [
+        "brunei",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "2bf0d7255ddec84c3ecf75fea9dd2cab33a3ec1b00f6e0edf1435fdace3b57d1"
+    },
+    {
+      "name": "flag-bulgaria",
+      "keywords": [
+        "bulgaria",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "2131de52e2865e7bb6f9492b0d37db1ced7af3bf7c4ffb689391cc4eb15cc440"
+    },
+    {
+      "name": "flag-burkina-faso",
+      "keywords": [
+        "burkina",
+        "context",
+        "faso",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "39b771ac8dea86e748f48b734a0e3ee1ae78b272418a3845c1f25c0710423d3e"
+    },
+    {
+      "name": "flag-burundi",
+      "keywords": [
+        "burundi",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "2fe43ba8a3395c5b998081530e0c090e10230a547543cdc0a61d43fefe2a014e"
+    },
+    {
+      "name": "flag-cambodia",
+      "keywords": [
+        "cambodia",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "c83ba25b288d17b45eb78edff11a1f8881c02eb6a9dd3976d2a04d219e7659be"
+    },
+    {
+      "name": "flag-cameroon",
+      "keywords": [
+        "cameroon",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "579d529775466b50dfcff9a834f67953eb77a3f7477372c41fb625929ff87469"
+    },
+    {
+      "name": "flag-canada",
+      "keywords": [
+        "canada",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "ec6bd867c7624435f50dde79e57059641db444ba37658a575155489e84c3ab48"
+    },
+    {
+      "name": "flag-canary-islands",
+      "keywords": [
+        "canary",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "islands",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "8f4553f2a5bc19d3438f05234b965493703acc310d5b211db9cb166b548786d7"
+    },
+    {
+      "name": "flag-cape-verde",
+      "keywords": [
+        "cape",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use",
+        "verde"
+      ],
+      "sha256": "06acc4aa54b5c2bf5d1b3b808540450234c4d945a50fe6d951addfcaa499c042"
+    },
+    {
+      "name": "flag-cayman-islands",
+      "keywords": [
+        "cayman",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "islands",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "5583cce092d78836f190819802640246238417b6759415e638df621fda86b652"
+    },
+    {
+      "name": "flag-central-african-republic",
+      "keywords": [
+        "african",
+        "central",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "republic",
+        "selector",
+        "use"
+      ],
+      "sha256": "5db9188fa642644c1b7859ff399e3b1e8c8bd5f8d060ec7f9f2192461a67c8ed"
+    },
+    {
+      "name": "flag-chad",
+      "keywords": [
+        "chad",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "72ca3eaf5262a86e7857fd80d7d4b6d50d33eb6b1464fb8119932434b07b4c8b"
+    },
+    {
+      "name": "flag-chile",
+      "keywords": [
+        "chile",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "7fe1ca1ea18010838efd9543f818829600365a7911fda1045bea54ac7bbdb7fb"
+    },
+    {
+      "name": "flag-china",
+      "keywords": [
+        "china",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "ac0e223e0dfc71d0582f96fafe3963039d3ab94056933a087ba743648b4092cb"
+    },
+    {
+      "name": "flag-colombia",
+      "keywords": [
+        "colombia",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "afd02fdc7122c623733bdc99c79b7b675478c98a806d27686f693a9c4d3328af"
+    },
+    {
+      "name": "flag-comoros",
+      "keywords": [
+        "comoros",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "57119371297cdf4cc4107267d02237fb4ae8c4c377dc5b0d2bdb1d313e92d9c0"
+    },
+    {
+      "name": "flag-cook-islands",
+      "keywords": [
+        "context",
+        "cook",
+        "flag",
+        "for",
+        "geographic",
+        "islands",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "2009774f8a7326f52d324325a1d9f72d73dd7b3f7c17f723ee747913d63fb057"
+    },
+    {
+      "name": "flag-costa-rica",
+      "keywords": [
+        "context",
+        "costa",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "rica",
+        "selector",
+        "use"
+      ],
+      "sha256": "07c80e258b494a4520f9faafc43248640fdde903c87a6c28bff0c4ef5682bcef"
+    },
+    {
+      "name": "flag-cote-d-ivoire-ivory-coast",
+      "keywords": [
+        "coast",
+        "context",
+        "cote",
+        "flag",
+        "for",
+        "geographic",
+        "ivoire",
+        "ivory",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "50fd68432c422372681e346afa67e734239621264f01264fa836bdfd89ff80b7"
+    },
+    {
+      "name": "flag-croatia",
+      "keywords": [
+        "context",
+        "croatia",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "f7edf94e0317a1bb14f2cd04319d4c19064e10cbf442e6c6a1d82fdae371ca0b"
+    },
+    {
+      "name": "flag-cuba",
+      "keywords": [
+        "context",
+        "cuba",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "6f1ff46e2ea2ec685a5a2b6d797313db43b067ee16ae5ef09b371b42150b9c0d"
+    },
+    {
+      "name": "flag-curacao",
+      "keywords": [
+        "context",
+        "cura",
+        "curacao",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "a2734950e3f2f99184e0a85803ea1fbaf3551b755e2e6bc3a89e117359c377be"
+    },
+    {
+      "name": "flag-cyprus",
+      "keywords": [
+        "context",
+        "cyprus",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "7fbe8ef5275ea35643fe5ab9726d8df6d079be7d6833d2f0874dac1e71ef8e83"
+    },
+    {
+      "name": "flag-czechia",
+      "keywords": [
+        "context",
+        "czechia",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "cde4a40ead21cc48c028ba65af152d8d4eab9b2f01b9eec30f1af97a11579fcd"
+    },
+    {
+      "name": "flag-democratic-republic-of-the-congo",
+      "keywords": [
+        "congo",
+        "context",
+        "democratic",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "of",
+        "republic",
+        "selector",
+        "the",
+        "use"
+      ],
+      "sha256": "d03b2de61cbd70216ea34e3af799f706e0dc193ab2a92068db365d8938eca67c"
+    },
+    {
+      "name": "flag-denmark",
+      "keywords": [
+        "context",
+        "denmark",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "af442a46332b09bde77c95c299b15a258427f05707cf6cd9aca3f592a75f1edc"
+    },
+    {
+      "name": "flag-djibouti",
+      "keywords": [
+        "context",
+        "djibouti",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "1062e86c30678013fee5cc0514e38530ac12719f214bb8414fd40f2138886243"
+    },
+    {
+      "name": "flag-dominica",
+      "keywords": [
+        "context",
+        "dominica",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "ed23868588457aac976e7bd861f7d4532b00029a1d40033a1459c1d583e829d7"
+    },
+    {
+      "name": "flag-dominican-republic",
+      "keywords": [
+        "context",
+        "dominican",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "republic",
+        "selector",
+        "use"
+      ],
+      "sha256": "7f18e93a66220ccc0e08407f6ff387265bc16a70d8efd7daee893d18491a0c9a"
+    },
+    {
+      "name": "flag-east-timor",
+      "keywords": [
+        "context",
+        "east",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "timor",
+        "use"
+      ],
+      "sha256": "11615356cb5ebd8beabef44908a1408c1ce19caefd74eeb67d4af37d9ef7a41d"
+    },
+    {
+      "name": "flag-ecuador",
+      "keywords": [
+        "context",
+        "ecuador",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "7775b5ee38c8bf9770e068fe38ae771c905303e70d4437872f84ea1ca6759198"
+    },
+    {
+      "name": "flag-egypt",
+      "keywords": [
+        "context",
+        "egypt",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "3882c4d45b6a26ed96ed06e7892820122a3c5e9f8fe3d65a8d34ef48d3c230cc"
+    },
+    {
+      "name": "flag-el-salvador",
+      "keywords": [
+        "context",
+        "el",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "salvador",
+        "selector",
+        "use"
+      ],
+      "sha256": "8ae8f9ad6269c6081434c5ead6718c55d1351f14c240cc6f43230f23320cf9a3"
+    },
+    {
+      "name": "flag-england",
+      "keywords": [
+        "context",
+        "england",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "1cde1e7c6bda9247bc57f72b6a48d0eb01b65c20b71ab683a53fd9a0d949827b"
+    },
+    {
+      "name": "flag-equatorial-guinea",
+      "keywords": [
+        "context",
+        "equatorial",
+        "flag",
+        "for",
+        "geographic",
+        "guinea",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "8e71005533bcbcbb7a74cda73959d935f79f3ff75fe6e2c6d13f3924eb00c612"
+    },
+    {
+      "name": "flag-eritrea",
+      "keywords": [
+        "context",
+        "eritrea",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "eb44a24c7825b9fc4d482dde9214064f2871d9eae9c70805593747c9b94acca4"
+    },
+    {
+      "name": "flag-estonia",
+      "keywords": [
+        "context",
+        "estonia",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "5a76001c4ad17ed94139aece844e2ee3d41102319a271c83391c92a05b723551"
+    },
+    {
+      "name": "flag-eswatini",
+      "keywords": [
+        "context",
+        "eswatini",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "a93cc57f92dbbd4bb61c7989b6c04658ffb0c3c03c3b021e5800b2c1e7dd910e"
+    },
+    {
+      "name": "flag-ethiopia",
+      "keywords": [
+        "context",
+        "ethiopia",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "aeae60a88d9a8871cbc433e4c4039b2009c86ed4e664160f255c46844b4f7d51"
+    },
+    {
+      "name": "flag-european-union",
+      "keywords": [
+        "context",
+        "european",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "union",
+        "use"
+      ],
+      "sha256": "6ca603e07d80f439ada7155f33083b873732a223ce6bdb39f9a19837383febc8"
+    },
+    {
+      "name": "flag-falkland-islands",
+      "keywords": [
+        "context",
+        "falkland",
+        "flag",
+        "for",
+        "geographic",
+        "islands",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "d5b845eb23eeb0b13db4170d9616d8aeec416e8de4aca74fcabf0b5e5d2f35e8"
+    },
+    {
+      "name": "flag-faroe-islands",
+      "keywords": [
+        "context",
+        "faroe",
+        "flag",
+        "for",
+        "geographic",
+        "islands",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "13860f03ba23b2a07818d6db97f9f6c744d0fe65e26f5556d9ee37c87fab76d4"
+    },
+    {
+      "name": "flag-fiji",
+      "keywords": [
+        "context",
+        "fiji",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "88bbd49fb747c974b84e4b4c8fafc9a3d45dd4964109229343877d2fbd9292a4"
+    },
+    {
+      "name": "flag-finland",
+      "keywords": [
+        "context",
+        "finland",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "b0f7a138c4aee9211582a654855c9ae6f8a9c2aef5019139a043624b39631eef"
+    },
+    {
+      "name": "flag-france",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "france",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "20c03c09076b3d7d14023855003d504c81ea0dc67d3713aa9902d8163cb9bebe"
+    },
+    {
+      "name": "flag-french-guiana",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "french",
+        "geographic",
+        "guiana",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "753990ff8a0ef52c52475267dc8fba549cddec0ebb081cb75666390702fc6ffc"
+    },
+    {
+      "name": "flag-french-polynesia",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "french",
+        "geographic",
+        "language",
+        "not",
+        "polynesia",
+        "selector",
+        "use"
+      ],
+      "sha256": "a6dba301145326f89606eff51b30de656121abaddad6dad5a116f9780928dce5"
+    },
+    {
+      "name": "flag-gabon",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "gabon",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "0f838e0ed5d9357a7ba39ca59c7f579f10bad588f34d34bcce706917fd0e7b05"
+    },
+    {
+      "name": "flag-gambia",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "gambia",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "0d6c9238e3d90363739f6b23c755b28b367f9d576e81685862f383a83da78115"
+    },
+    {
+      "name": "flag-georgia",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "georgia",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "364b5d73c976a9419ebff6345f00e14d4aa05ecce8479938874b41fdc5ce05fe"
+    },
+    {
+      "name": "flag-germany",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "germany",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "fa064db9df33b258483d6afa34dd6a30158655ed60163382186630f7db4633c5"
+    },
+    {
+      "name": "flag-ghana",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "ghana",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "010cc1167ad1ab730348b9c4a7ce5bc6dd2baf322cce456212842abfc15b95a8"
+    },
+    {
+      "name": "flag-gibraltar",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "gibraltar",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "d6ec13a1f879f291cf19d953b9946c7686c19d376234469bc93a610c8a613f4e"
+    },
+    {
+      "name": "flag-greece",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "greece",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "87f76ba64919602333580b410e7e220c2256ce1e18a96916f920377734ed1a43"
+    },
+    {
+      "name": "flag-greenland",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "greenland",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "447f2a33db65754bac275e0a38624b1ecf6ce7a06dcd428181fb343a2dd600d9"
+    },
+    {
+      "name": "flag-grenada",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "grenada",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "eb83f163065b8c33a12ca32d4d379817e9d9b64e67439d945681482f73273c37"
+    },
+    {
+      "name": "flag-guadeloupe",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "guadeloupe",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "1b516159f21dd504baf24f6fc9e6bedab046ad5cd8b00e23c5b055ecac7f548b"
+    },
+    {
+      "name": "flag-guatemala",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "guatemala",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "da6bf3e887c519c5ce01e44c3738c0ae39981052610ead571a231498982e3ee2"
+    },
+    {
+      "name": "flag-guernsey",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "guernsey",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "8d1568b95d8b82848738f5a53185a4a42fffb5e8749e0f2559510c3c386ba6a4"
+    },
+    {
+      "name": "flag-guinea",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "guinea",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "08f4cef9ae811c4ee4c1522a1ee337f651f02877b22ba483332f4d6849fd5f8a"
+    },
+    {
+      "name": "flag-guinea-bissau",
+      "keywords": [
+        "bissau",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "guinea",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "b2666532552a1220054775645eeb3e1150920e62d0eea13de6468024285c7aef"
+    },
+    {
+      "name": "flag-guinea-bissau-alternate",
+      "keywords": [
+        "alternate",
+        "artwork",
+        "bissau",
+        "context",
+        "flag",
+        "flags",
+        "for",
+        "geographic",
+        "guinea",
+        "language",
+        "new",
+        "not",
+        "prefer",
+        "selector",
+        "use",
+        "work"
+      ],
+      "sha256": "a7addb59becb9ec48944c7f330e087036e57712522da6b51f848a14c1dd5a4b9"
+    },
+    {
+      "name": "flag-guyana",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "guyana",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "b4972dc61e89f8d73a4a151e4a2569cb70639c5ba6cb4f0f6e1e5992a425029d"
+    },
+    {
+      "name": "flag-haiti",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "haiti",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "4dc61d4f6137892baf379c7557336289649b51e60151cb2267634ff8e0af3fd4"
+    },
+    {
+      "name": "flag-hawaii",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "hawaii",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "46df53eb117db421b168cf4a7ee96115ffcc7cca1253c9ede6b52f6504c7afa0"
+    },
+    {
+      "name": "flag-honduras",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "honduras",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "438e93b285069ddcae4c5dae1ebaaad1e915eedb19cba449817a558c190a749e"
+    },
+    {
+      "name": "flag-hong-kong",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "hong",
+        "kong",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "9da651e8af147f5e1e094b8512310867c02424a3b9a4aa004eacf90b9fc67cc0"
+    },
+    {
+      "name": "flag-hungary",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "hungary",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "d728ee187f98fa7c78b0f6bfeaa4366c4950c877bd2a3e6f2ac9d0061f3a0aed"
+    },
+    {
+      "name": "flag-iceland",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "iceland",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "874b968f8bb69c3401dc8cb8e821e6906fcefc4d1996994a6807fb40332c9acc"
+    },
+    {
+      "name": "flag-india",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "india",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "9fac29af91a95fbc3a1906ba27a832348e60248c70c0ff848f6f949be743ffd4"
+    },
+    {
+      "name": "flag-indonesia",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "indonesia",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "ee89bd09e5961aece1b4961990f2d4a6cf76d560f41aed302c881d76b6be5376"
+    },
+    {
+      "name": "flag-iran",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "iran",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "43bb5a02035e35bca86befb77cf4844e395cb4da2f79ae8b1e19ef26360b083f"
+    },
+    {
+      "name": "flag-iraq",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "iraq",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "8d0ade5a24c212b7d4f24b998f604babe9c6bf1953ee1f8d1c1e4fcb8e924f20"
+    },
+    {
+      "name": "flag-ireland",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "ireland",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "70c2f223f5cb55341dd4b26ace3bfb9ca1ddb523b6bb0c449a96a048a46cc5dc"
+    },
+    {
+      "name": "flag-isle-of-man",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "isle",
+        "language",
+        "man",
+        "not",
+        "of",
+        "selector",
+        "use"
+      ],
+      "sha256": "dc1fd37d25ed1187f2aa9d26a9aacee9597dd6db59a2716833dc69ef54d876ce"
+    },
+    {
+      "name": "flag-israel",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "israel",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "a840a0fab0709102445ad1712740b2eafc82636e0e80f8f2103f91c3b8e39c46"
+    },
+    {
+      "name": "flag-italy",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "italy",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "78e39f748b4be024f37c6b113e2e38beeb3ed840e756445d5b3da6eb7c55f290"
+    },
+    {
+      "name": "flag-jamaica",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "jamaica",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "29e982ca118895da452320cc60997ea96311da90cda17affbe3694fb2ec13417"
+    },
+    {
+      "name": "flag-japan",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "japan",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "42534031bdbbad06452362d141d9c3453af3f22c4280f7d979e89d9be400ea81"
+    },
+    {
+      "name": "flag-jersey",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "jersey",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "e4022f2fdcc5087b02b3a3d4a5f19f2a0b88acfd4e33ae0a4d5445bf4d79cff1"
+    },
+    {
+      "name": "flag-jordan",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "jordan",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "091f7dc13ab6016f4ddf9f27f04c6d9e4fd0dd822c922769212cd9f12e2d98ff"
+    },
+    {
+      "name": "flag-kazakhstan",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "kazakhstan",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "ad9450e98d368048ad0adffe2ee36a7f15fb597889f5618746562fe41599b543"
+    },
+    {
+      "name": "flag-kenya",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "kenya",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "f9623c5073c6773b1800e07b7fdf865a59191de0302816d7fd3e121ea8a9790c"
+    },
+    {
+      "name": "flag-kiribati",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "kiribati",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "d0953a5f43719c090b509ab322fa8cafea5ded706c7b476f45fb3fd007405df8"
+    },
+    {
+      "name": "flag-kosovo",
+      "keywords": [
+        "3166",
+        "assigned",
+        "assignment",
+        "code",
+        "commonly",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "iso",
+        "kosovo",
+        "language",
+        "not",
+        "official",
+        "selector",
+        "use",
+        "used",
+        "user"
+      ],
+      "sha256": "3b10878ddf57bcac8c10a366b5a31a2c9e18a00cc085712b189b5d472a4d9ebb"
+    },
+    {
+      "name": "flag-kurdistan",
+      "keywords": [
+        "code",
+        "context",
+        "country",
+        "flag",
+        "for",
+        "geographic",
+        "identified",
+        "kurdistan",
+        "language",
+        "name",
+        "not",
+        "rather",
+        "selector",
+        "than",
+        "use"
+      ],
+      "sha256": "a06235a227db1fa9583d4256246ee2ba2da599285a03af5fe2322683e6f3b9e9"
+    },
+    {
+      "name": "flag-kuwait",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "kuwait",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "e28c1f9ad0bf1fc1b077457687861a27fbc1dce95f627232c05a65ef943c22dc"
+    },
+    {
+      "name": "flag-kyrgyzstan",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "kyrgyzstan",
+        "language",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "4368765d63243e469278b98a295505c4ce1aa5fe02e03459fa413324296f03d2"
+    },
+    {
+      "name": "flag-laos",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "laos",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "0f919048a35225a47ddf965f62c53db9b16460a6a414d44a2bfd9c8605eb2b7a"
+    },
+    {
+      "name": "flag-latvia",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "latvia",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "649802f5e14d8756bde2a20254c2c1090a1a97a46b559b261f7990872da744ed"
+    },
+    {
+      "name": "flag-lebanon",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "lebanon",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "67c665f6d7a2957550eec23c80d6ea4e674db67ae21a04b2ad5bc57e576261fa"
+    },
+    {
+      "name": "flag-lesotho",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "lesotho",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "0d552f1c634377dfd402e231f20a629225a1be46b84678b7cce207fe66e40762"
+    },
+    {
+      "name": "flag-liberia",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "liberia",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "54c1d9e719b1d9e0165af5b00ca9a69cc32f822e6c30767fac0d957e863b64d0"
+    },
+    {
+      "name": "flag-libya",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "libya",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "4f812c3e63a9574ef111207d64da18d432a6636684806ff8795f4c6a62961cdc"
+    },
+    {
+      "name": "flag-liechtenstein",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "liechtenstein",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "f6a3caa76bbe1f69235375418652267dc119c74a17eaa219eb7eb6dd9f5cdf9e"
+    },
+    {
+      "name": "flag-lithuania",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "lithuania",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "3cf2aff19d05c6642ce98d6d8aa1c92733c68b5ff41b62434458f75440611ec0"
+    },
+    {
+      "name": "flag-luxembourg",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "luxembourg",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "3f767d3ccd02e6baed000dda45e4499c285c004625e723472cb02757f003a3b6"
+    },
+    {
+      "name": "flag-macau",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "macau",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "e6bd42ea308504dc8763a5d6ad20b2e6c4b6ed7cee1247df1dc9a9ffd3839a57"
+    },
+    {
+      "name": "flag-madagascar",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "madagascar",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "9c1e7a88c28005c546b3cd17ae5e5c92c0c01ed911b1b280247bd42272191493"
+    },
+    {
+      "name": "flag-malawi",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "malawi",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "de0f977618dd08ff2408ad25cde617fbdce84f0cb099c54f286f5c9458ecbdc6"
+    },
+    {
+      "name": "flag-malaysia",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "malaysia",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "434c63609c5736e153fc5846adcdf6440cc3bf85f310e9dfa24ac0a4b078621c"
+    },
+    {
+      "name": "flag-maldives",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "maldives",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "1b10c5c1668fcada4b794d41ee70166c859916efe9bdad039767919cb80bd478"
+    },
+    {
+      "name": "flag-mali",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "mali",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "ec0710a2db7175a776cc296936f5686fc68abbec7b5a64cbf813075b728668a4"
+    },
+    {
+      "name": "flag-malta",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "malta",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "9a631265d37e4cd9925ae093798f8da1e0e35c738f83fbd76aff352b49aebe7c"
+    },
+    {
+      "name": "flag-marshall-islands",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "islands",
+        "language",
+        "marshall",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "825d1aefc7fbf92329ecf6bdba166945532853766e0946f0a9e511e8c0c11a6e"
+    },
+    {
+      "name": "flag-martinique",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "martinique",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "c492d09e70459449971c36d110dfc51d7ad63843c4bd9bf23e934410fcad0dfe"
+    },
+    {
+      "name": "flag-mauritania",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "mauritania",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "92887cbc5896b10ecb2b59c4b3fb17b767aea1e359a17050c385fa60ca417191"
+    },
+    {
+      "name": "flag-mauritius",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "mauritius",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "1f526a766236711b91a7aba9fa2ebc809c52a782aba54d51a7d801075783d480"
+    },
+    {
+      "name": "flag-mexico",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "mexico",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "df39235b94caf601135dcbfac279522788bb8cc56aec9e31dadb69c9d7638cc2"
+    },
+    {
+      "name": "flag-micronesia",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "micronesia",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "5d55ef6dcedc5f85d9f791e1ca588e005bc9222b9a7e719648172b4328e55e0e"
+    },
+    {
+      "name": "flag-moldova",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "moldova",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "dfde4672623cf6b4a6b5404123fd137b0c9976b1dde385a6635bc544a1d97366"
+    },
+    {
+      "name": "flag-monaco",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "monaco",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "8837c3d5c143385c27ba60992893195fd19f00165e19fa414a3085658d1a086b"
+    },
+    {
+      "name": "flag-mongolia",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "mongolia",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "43bdbd5e80b5f28a9042b40aa8a86b171a556d790065d1c785af308cd050f629"
+    },
+    {
+      "name": "flag-montenegro",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "montenegro",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "8798713f022c9e9654d6706159931e5ac8cb718d0f766fb2e52bbdcb98577c4b"
+    },
+    {
+      "name": "flag-morocco",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "morocco",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "0200aa818669369830a4f7cc205b775c18cc08d485dd76c2ad9902cc8a77fd6e"
+    },
+    {
+      "name": "flag-mozambique",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "mozambique",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "29c8e96895890ca32a67d07fb97070a850f2197100b0e65cd2b63c5e9d6daca5"
+    },
+    {
+      "name": "flag-myanmar",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "myanmar",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "127f70592abe5a1cfc81cfe9620552a1fc613e2a5c63515ec8bf461d79987ae0"
+    },
+    {
+      "name": "flag-namibia",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "namibia",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "c7c397eb5b627a8c5d10930b6148fd3a3bfd1a3adc69d2f93c1013b992f04769"
+    },
+    {
+      "name": "flag-nauru",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "nauru",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "eceffab8d9d1745a520b4f85f373b2a380d06692a6318db21f1b7213bd45f7a3"
+    },
+    {
+      "name": "flag-nepal",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "nepal",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "8a3d3d861ac3c27dee39edf84ab2b90332b1c46108eeaa81e3e66a8750b24ea7"
+    },
+    {
+      "name": "flag-netherlands",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "netherlands",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "3503378bc389e6bfb2952e4cba9955ffb09761bbf325f2f2bb5849d53c9629b9"
+    },
+    {
+      "name": "flag-netherlands-antilles",
+      "keywords": [
+        "antilles",
+        "code",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "historical",
+        "language",
+        "netherlands",
+        "not",
+        "retired",
+        "selector",
+        "use"
+      ],
+      "sha256": "7fe1b46d826af1c49e3f0b532d1de86de3242d8a07385974531e070d57dbc2f8"
+    },
+    {
+      "name": "flag-new-caledonia",
+      "keywords": [
+        "caledonia",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "new",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "dd00f6db3ae8c16bffc5f1593907c88ab269498ac8e0993cc897c3483cbba156"
+    },
+    {
+      "name": "flag-new-zealand",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "new",
+        "not",
+        "selector",
+        "use",
+        "zealand"
+      ],
+      "sha256": "0b9c6939ae9a21df6697718b6a8a7d261a4ee12ccf1179e07118a4656b00311b"
+    },
+    {
+      "name": "flag-nicaragua",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "nicaragua",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "ee39a74e1cbd29453b8b32f1cea211ee482ea26a40a0b93b8a1b6768000dde89"
+    },
+    {
+      "name": "flag-niger",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "niger",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "310899621474bf84cea33d0cee5fb8db37491bfc011009c381871ad403b8f10e"
+    },
+    {
+      "name": "flag-nigeria",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "nigeria",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "ffb417c424d8ccdecde9bdd6fa0581b43358bcf124ccff14ae32e246da622922"
+    },
+    {
+      "name": "flag-niue",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "niue",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "273fe076e10251a40dd78b28d54507cab693304f25fc3960c6d55803e1e10670"
+    },
+    {
+      "name": "flag-north-korea",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "korea",
+        "language",
+        "north",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "54ed946f3d6023c9b47ef177ca2cf5d1fdc8f9bd09e4a0407688719023c15bd5"
+    },
+    {
+      "name": "flag-north-macedonia",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "macedonia",
+        "north",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "9d3652a3f900f94db6c3b2be2f9c7c1696ff3a9cfb3ba0e2d6146f170fa32261"
+    },
+    {
+      "name": "flag-northern-ireland",
+      "keywords": [
+        "before",
+        "check",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "intended",
+        "ireland",
+        "language",
+        "northern",
+        "not",
+        "selector",
+        "the",
+        "use"
+      ],
+      "sha256": "98937c5567234881bd1fad9be3b858a392efb61171d42ed5f68a298f7e88ce54"
+    },
+    {
+      "name": "flag-norway",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "norway",
+        "not",
+        "selector",
+        "use"
+      ],
+      "sha256": "ddef5719c193512e9734577400c7e055bd899259054f1055b0e43714503c48cd"
+    },
+    {
+      "name": "flag-oman",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "oman",
+        "selector",
+        "use"
+      ],
+      "sha256": "76b72b6b085c1364d873f46bf7b91c52031c03e569c369f505238edb7c2c95da"
+    },
+    {
+      "name": "flag-pakistan",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "pakistan",
+        "selector",
+        "use"
+      ],
+      "sha256": "650ee5931addf9d9d0cda4e845217092812fd6c0d58f5f1b289d47f0e5d9334f"
+    },
+    {
+      "name": "flag-palau",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "palau",
+        "selector",
+        "use"
+      ],
+      "sha256": "a7eafe011b652b56f13c61a0b929027bace7452b99ba91e5993eb476cf97c7cc"
+    },
+    {
+      "name": "flag-palestine",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "palestine",
+        "selector",
+        "use"
+      ],
+      "sha256": "f1b48ca30b5e95e0ce65019715f2c2188bacf4e7e3f73dcb9c17095e0782c058"
+    },
+    {
+      "name": "flag-panama",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "panama",
+        "selector",
+        "use"
+      ],
+      "sha256": "8a7572732696542edfbeed4e75fcfb66c70d34667863267f03c040ddb97465af"
+    },
+    {
+      "name": "flag-papua-new-guinea",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "guinea",
+        "language",
+        "new",
+        "not",
+        "papua",
+        "selector",
+        "use"
+      ],
+      "sha256": "a88e3e8ede78d010b4e4484b261df133a298b98f241cbe1bbd0d3de2ef9b0922"
+    },
+    {
+      "name": "flag-paraguay",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "paraguay",
+        "selector",
+        "use"
+      ],
+      "sha256": "89fcc083c8c1006f9490a5293061565bcbf0a796dc7a1aa42815926f05ea8e3f"
+    },
+    {
+      "name": "flag-peru",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "peru",
+        "selector",
+        "use"
+      ],
+      "sha256": "e6599efcc1ad71657661fbd16cbe462eb1124d20f35cb81fc45d470d727ff687"
+    },
+    {
+      "name": "flag-philippines",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "philippines",
+        "selector",
+        "use"
+      ],
+      "sha256": "02083303484113dee460a51577f84236d1d1e95059150ba82d0a4d5ee0de1f54"
+    },
+    {
+      "name": "flag-poland",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "poland",
+        "selector",
+        "use"
+      ],
+      "sha256": "53f853847d4ec39e8a2bacf26dab4c44139aab7953e2ec08c8298aa84afc4e51"
+    },
+    {
+      "name": "flag-portugal",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "portugal",
+        "selector",
+        "use"
+      ],
+      "sha256": "ab022295099b4ab2c8bb2ecf8307c49de7dc8404bb03d23d9a56e1a77c8e7afd"
+    },
+    {
+      "name": "flag-puerto-rico",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "puerto",
+        "rico",
+        "selector",
+        "use"
+      ],
+      "sha256": "69b663136635b379f27ca8319532ccc174c220d8f2a33f19f71900cd4f1c8fdc"
+    },
+    {
+      "name": "flag-qatar",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "qatar",
+        "selector",
+        "use"
+      ],
+      "sha256": "24d0e12f57131f153173c4fe9010e2bfae58ed5bc89ca3c8ce07c5245e64fd40"
+    },
+    {
+      "name": "flag-republic-of-the-congo",
+      "keywords": [
+        "congo",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "of",
+        "republic",
+        "selector",
+        "the",
+        "use"
+      ],
+      "sha256": "56f554ce9a8556d8acd84a0cff149a2f4efd68f79b3b9e642b35cc8df369ce2a"
+    },
+    {
+      "name": "flag-romania",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "romania",
+        "selector",
+        "use"
+      ],
+      "sha256": "a5a7eccbffe675c7bede095870c4b4fec3a230dcf94838b48c7f79e9e9a3c96b"
+    },
+    {
+      "name": "flag-russia",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "russia",
+        "selector",
+        "use"
+      ],
+      "sha256": "9ad3344b99a2fd421a1a8e7421599af42c6f92bd8d1757ca0242bdc15ec6906d"
+    },
+    {
+      "name": "flag-rwanda",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "rwanda",
+        "selector",
+        "use"
+      ],
+      "sha256": "1cd64a62037e9bfe6d449997370aba7dfd08e99ec7179903e9cc3871a8c86cb7"
+    },
+    {
+      "name": "flag-saint-kitts-and-nevis",
+      "keywords": [
+        "and",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "kitts",
+        "language",
+        "nevis",
+        "not",
+        "saint",
+        "selector",
+        "use"
+      ],
+      "sha256": "78992cb81a5c733fe2c756f4968d7527aa92fea635f4903a4b71a10f3d616857"
+    },
+    {
+      "name": "flag-saint-lucia",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "lucia",
+        "not",
+        "saint",
+        "selector",
+        "use"
+      ],
+      "sha256": "e4db85ea4e6efacb48fb351630f2a3e5d76f3d6a7b40a65a84aa692d07d4a327"
+    },
+    {
+      "name": "flag-saint-vincent-and-the-grenadines",
+      "keywords": [
+        "and",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "grenadines",
+        "language",
+        "not",
+        "saint",
+        "selector",
+        "the",
+        "use",
+        "vincent"
+      ],
+      "sha256": "cecddfd4bb42d41d7146558af1d4b38eafcc814377fde3973bedc4bf202574b2"
+    },
+    {
+      "name": "flag-samoa",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "samoa",
+        "selector",
+        "use"
+      ],
+      "sha256": "3a47249036879e92f06506be32b191ef5cd03d474fa9b38c6c8a869eccd51ecf"
+    },
+    {
+      "name": "flag-san-marino",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "marino",
+        "not",
+        "san",
+        "selector",
+        "use"
+      ],
+      "sha256": "416ce418787847d2f5fc585d5ad55b5d569debbe306e9d60c635ee27393d5321"
+    },
+    {
+      "name": "flag-sao-tome-and-principe",
+      "keywords": [
+        "and",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "ncipe",
+        "not",
+        "principe",
+        "sao",
+        "selector",
+        "tom",
+        "tome",
+        "use"
+      ],
+      "sha256": "b19a7a09b238cc9df6bc1433a3da7347e36820121a71cf2854b497bedb30c22c"
+    },
+    {
+      "name": "flag-saudi-arabia",
+      "keywords": [
+        "arabia",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "saudi",
+        "selector",
+        "use"
+      ],
+      "sha256": "1029fba8fc60e4a72f488c73ef40e8a87d6e868dac395ae9414b54bde6f9a2f0"
+    },
+    {
+      "name": "flag-scotland",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "scotland",
+        "selector",
+        "use"
+      ],
+      "sha256": "3ccd1301240ea09e91db5227668da99b73cb4fcf9c14023fd9fc7b8d72a02602"
+    },
+    {
+      "name": "flag-senegal",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "senegal",
+        "use"
+      ],
+      "sha256": "685dfe390eb539b81eabb8a05a19b6958ae76d55d119d744af2638e5ca000129"
+    },
+    {
+      "name": "flag-serbia",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "serbia",
+        "use"
+      ],
+      "sha256": "a081aae0dcbe1711e5c299bf8c9426edafb3d0102e39fe3b39a7e86dbf1eaf13"
+    },
+    {
+      "name": "flag-seychelles",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "seychelles",
+        "use"
+      ],
+      "sha256": "50e8109174910702a5a5f5206ff53e115399d280d75eb3889cfe785b5058b9d5"
+    },
+    {
+      "name": "flag-sierra-leone",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "leone",
+        "not",
+        "selector",
+        "sierra",
+        "use"
+      ],
+      "sha256": "49413581ca220ae307848c563dccb84933da79b6b1b125c1ad902f354fa876fc"
+    },
+    {
+      "name": "flag-singapore",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "singapore",
+        "use"
+      ],
+      "sha256": "f97f4001919da783b3382199cc6b56156a269d6be30fe39f15ea8a688a1dca64"
+    },
+    {
+      "name": "flag-sint-maarten",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "maarten",
+        "not",
+        "selector",
+        "sint",
+        "use"
+      ],
+      "sha256": "0fe8ab6e24c8150d41a421bb0318a88fac279e875be796ec9607380d2ad324df"
+    },
+    {
+      "name": "flag-slovakia",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "slovakia",
+        "use"
+      ],
+      "sha256": "426001197f1503926f64296ec89e490cf909bface9005db9765567ada6798bd1"
+    },
+    {
+      "name": "flag-slovenia",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "slovenia",
+        "use"
+      ],
+      "sha256": "51c91288e2829f3c813f1ba0077e5658a0562d4b0bb8c3980e9401785a9c23f2"
+    },
+    {
+      "name": "flag-solomon-islands",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "islands",
+        "language",
+        "not",
+        "selector",
+        "solomon",
+        "use"
+      ],
+      "sha256": "aee15f68e4b4de84ef93cbf06a585c9f1eff3b16ee41228f55d4fafce9d282fe"
+    },
+    {
+      "name": "flag-somalia",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "somalia",
+        "use"
+      ],
+      "sha256": "c64abe5a7a185741da0b15a6cb2f88532fe77e7dbeb465ee3d8cab73cc0594e5"
+    },
+    {
+      "name": "flag-south-africa",
+      "keywords": [
+        "africa",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "south",
+        "use"
+      ],
+      "sha256": "32e3f324e18252487701465429b786cf722e39eb814a34b3edea963ff93bef9f"
+    },
+    {
+      "name": "flag-south-georgia-and-the-south-sandwich-islands",
+      "keywords": [
+        "and",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "georgia",
+        "islands",
+        "language",
+        "not",
+        "sandwich",
+        "selector",
+        "south",
+        "the",
+        "use"
+      ],
+      "sha256": "2a469e18c0fdd298a88921bcbf7cd5acc70d7b3c31ea187f0a1092cfad19f62d"
+    },
+    {
+      "name": "flag-south-korea",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "korea",
+        "language",
+        "not",
+        "selector",
+        "south",
+        "use"
+      ],
+      "sha256": "94ca369efe4bacf976a169a16511edf4086064ae2e425dab53b59d11b23e60a7"
+    },
+    {
+      "name": "flag-south-sudan",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "south",
+        "sudan",
+        "use"
+      ],
+      "sha256": "4ae5ef66708b1eacd1ad232a1e8f5b87454928e3f0e222c303c86a848a3e8126"
+    },
+    {
+      "name": "flag-spain",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "spain",
+        "use"
+      ],
+      "sha256": "0e4299ad009414c656269985cb4acfef3da4f81c56e45b36a6dac24d78d66bbb"
+    },
+    {
+      "name": "flag-sri-lanka",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "lanka",
+        "not",
+        "selector",
+        "sri",
+        "use"
+      ],
+      "sha256": "5ea7850cf77eaf69dc9110aa30b7e717e81002246d5fcd80050bb238e2b3cfdd"
+    },
+    {
+      "name": "flag-sudan",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "sudan",
+        "use"
+      ],
+      "sha256": "12572a887e5bb266e54961ed2d1d79ac3f13a19ff8f56eab47bd6d10bd6c3bdc"
+    },
+    {
+      "name": "flag-suriname",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "suriname",
+        "use"
+      ],
+      "sha256": "713fe2df076a4ef80026f234f3eea71e72df8bf323c6ef0eea484539efde03eb"
+    },
+    {
+      "name": "flag-sweden",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "sweden",
+        "use"
+      ],
+      "sha256": "1941b2e4c3fee54f016949e7c7a64b63849914c55ddd3e7bb189b62ed1db9abf"
+    },
+    {
+      "name": "flag-switzerland",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "switzerland",
+        "use"
+      ],
+      "sha256": "cdc53965c163c5a7ee9672698652c93fdcefc1e98300fbaf7f6fcf1feae78284"
+    },
+    {
+      "name": "flag-syria",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "syria",
+        "use"
+      ],
+      "sha256": "09e2486a048bc4baa3bc92a6952ff3b2630748da45812b1959d99c5e792f1a48"
+    },
+    {
+      "name": "flag-taiwan",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "taiwan",
+        "use"
+      ],
+      "sha256": "47c1f9deaadebeb99699cfc0716ae14dc624d5fe0ef992ca8b56b5da2281227a"
+    },
+    {
+      "name": "flag-tajikistan",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "tajikistan",
+        "use"
+      ],
+      "sha256": "c5af5537114a9d52177e66010af68900437991df2eb3411f539309abd011c4f0"
+    },
+    {
+      "name": "flag-tanzania",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "tanzania",
+        "use"
+      ],
+      "sha256": "05782c33fa8dff1a97979c10c7322a4deb29ceb3e9746c15433f41e0ada1d2bf"
+    },
+    {
+      "name": "flag-thailand",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "thailand",
+        "use"
+      ],
+      "sha256": "d0d3fbeb95849a769362787b87cedcd86edde85de41e10b28ae646e5dee01088"
+    },
+    {
+      "name": "flag-togo",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "togo",
+        "use"
+      ],
+      "sha256": "83d6fbadd49cef2d8fffca29f026255f71fbc3ffc6663dc3dfe7457832aeb360"
+    },
+    {
+      "name": "flag-tonga",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "tonga",
+        "use"
+      ],
+      "sha256": "2c986851a1213d61d420933f494e7b1ef8041c12d9e1fc9c7f27804856df34b0"
+    },
+    {
+      "name": "flag-trinidad-and-tobago",
+      "keywords": [
+        "and",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "tobago",
+        "trinidad",
+        "use"
+      ],
+      "sha256": "fcbe6ebffc7924141e927de08956a5a77d2be9e244ff619ef1cdb4a9a5cddc60"
+    },
+    {
+      "name": "flag-tunisia",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "tunisia",
+        "use"
+      ],
+      "sha256": "8b878f3a2da2b33b42c8d3806f8746e612884d3712aa7ebe567ffcdd7ae45e87"
+    },
+    {
+      "name": "flag-turkey",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "turkey",
+        "use"
+      ],
+      "sha256": "0cc7cf362b545cf719c8d7f222779090dd3d30c5f2cc39876bd0e63408c9d983"
+    },
+    {
+      "name": "flag-turkmenistan",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "turkmenistan",
+        "use"
+      ],
+      "sha256": "86e99cf4c2b1dfb7fcca9f2c6185516498cdf7295217bac4675f27592dfd9ffc"
+    },
+    {
+      "name": "flag-turks-and-caicos-islands",
+      "keywords": [
+        "and",
+        "caicos",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "islands",
+        "language",
+        "not",
+        "selector",
+        "turks",
+        "use"
+      ],
+      "sha256": "d30c721a2f3d79a6e5198997a311e4333e30a36b5eb9158448cd5f995d4daf43"
+    },
+    {
+      "name": "flag-tuvalu",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "tuvalu",
+        "use"
+      ],
+      "sha256": "e912bcafd78d8b169e431fba778c2ab41a0127ed672497b1b37567e93b3b4a2b"
+    },
+    {
+      "name": "flag-uganda",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "uganda",
+        "use"
+      ],
+      "sha256": "dd1adbc1f69e9cc80eb34813c7f9f62f03386fe90173e4aa96d374858fdda360"
+    },
+    {
+      "name": "flag-ukraine",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "ukraine",
+        "use"
+      ],
+      "sha256": "c888a82df692963c7d1744108c950ff7e21885d9badbd09dabbbc346cfe2e171"
+    },
+    {
+      "name": "flag-united-arab-emirates",
+      "keywords": [
+        "arab",
+        "context",
+        "emirates",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "united",
+        "use"
+      ],
+      "sha256": "931fb8bc95d4f7786b1ea5ca407536a23d0067709b232c2e3e02f545c2b5bb76"
+    },
+    {
+      "name": "flag-united-kingdom",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "kingdom",
+        "language",
+        "not",
+        "selector",
+        "united",
+        "use"
+      ],
+      "sha256": "37b5743d61ffd60fe610bd4525997c5be6df30135a8fc7c09909b410214ae328"
+    },
+    {
+      "name": "flag-united-states",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "states",
+        "united",
+        "use"
+      ],
+      "sha256": "f32d62883a832d5c93f18d2855b5ade8a1639bc84b78497b940472e1762b0810"
+    },
+    {
+      "name": "flag-united-states-virgin-islands",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "islands",
+        "language",
+        "not",
+        "selector",
+        "states",
+        "united",
+        "use",
+        "virgin"
+      ],
+      "sha256": "cde4d1d3db80668786872a82f723aee8b058bef34037968ebd44c720b8a29523"
+    },
+    {
+      "name": "flag-uruguay",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "uruguay",
+        "use"
+      ],
+      "sha256": "45f1dab4d3963a5aa254e274fe6dee36f780ab163b53f64c937ca73bb02c77eb"
+    },
+    {
+      "name": "flag-uzbekistan",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use",
+        "uzbekistan"
+      ],
+      "sha256": "a020909aa51ae6c72b4ee4e147752362c024bd65626d6b338a8f4d3f2dab75bc"
+    },
+    {
+      "name": "flag-vanuatu",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use",
+        "vanuatu"
+      ],
+      "sha256": "4a4a3d0e7e48b0f574ef19b781d9d33cfef09fb94c4c32208e42212bcece0355"
+    },
+    {
+      "name": "flag-vatican-city",
+      "keywords": [
+        "city",
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use",
+        "vatican"
+      ],
+      "sha256": "e891aa9d8606d18b17cea3d92ed74e0c8b8878c9740e2e3679c7d487f8c94c00"
+    },
+    {
+      "name": "flag-venezuela",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use",
+        "venezuela"
+      ],
+      "sha256": "e5877df4e93ffe8eedf65826e6d48af6a74603511e0af02094c121f81d3593f9"
+    },
+    {
+      "name": "flag-vietnam",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use",
+        "vietnam"
+      ],
+      "sha256": "af3bf69a70ebe82a6f33edee32420a8068f9f912b00028813995671c6d4952ad"
+    },
+    {
+      "name": "flag-wales",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use",
+        "wales"
+      ],
+      "sha256": "5f53826f9c365e2deaa0d26bcd1c952e36bfff4ee193c35fbccc7d6ef5bcfdc2"
+    },
+    {
+      "name": "flag-western-sahara",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "sahara",
+        "selector",
+        "use",
+        "western"
+      ],
+      "sha256": "210b6a89c9c2d7c4f3313b4f87838cb73e177ddc367f31e1f52760316d772a37"
+    },
+    {
+      "name": "flag-yemen",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use",
+        "yemen"
+      ],
+      "sha256": "e30aff6de812173625eb41aaf04adba6f7734957e932b3679c0d5b5004b8f3de"
+    },
+    {
+      "name": "flag-zambia",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use",
+        "zambia"
+      ],
+      "sha256": "89ee476c8d2f08e18a69eb4a6310587e3f97bd2b58d8645cb5618a08223fbec2"
+    },
+    {
+      "name": "flag-zimbabwe",
+      "keywords": [
+        "context",
+        "flag",
+        "for",
+        "geographic",
+        "language",
+        "not",
+        "selector",
+        "use",
+        "zimbabwe"
+      ],
+      "sha256": "2f4c42503cd5271088b054e79faada7714dfe3ea0b5355e1b6290ecf8724cfc0"
     },
     {
       "name": "flood",
@@ -2892,7 +6587,7 @@
         "visual",
         "when"
       ],
-      "sha256": "69ecc63bc05693c996f00b4432bb246c186f1330d49ea545449a1ef1baeb6961"
+      "sha256": "3332d11cf31a791dec6e0e4d91133fbd5142b925e22d3f1ac970e44d18cef419"
     },
     {
       "name": "foot-bones",
@@ -2951,7 +6646,7 @@
         "bold",
         "format"
       ],
-      "sha256": "d7f9bc510356ddff6decc115eb46f5cffa922935595178ff011d85a8066183f4"
+      "sha256": "eeb6cbe1fea3ea3dfb3c979ad5ff9390448038a49e85abb7a6545d96bbf346fc"
     },
     {
       "name": "format-clear",
@@ -3210,7 +6905,7 @@
         "visual",
         "when"
       ],
-      "sha256": "4f456a3a1a9d88d8154f534ebc84a9b6c99d8ae4a1d0040c8700e3106f485dff"
+      "sha256": "38081c779d40103cf60ed35b84909f93b832d5f82fe2e4b6a611e12a1ff4dd43"
     },
     {
       "name": "grid-view",
@@ -3398,7 +7093,7 @@
       "keywords": [
         "history"
       ],
-      "sha256": "a1e563d08a530b00562b9545d7b148e473f4d4e38dc5fd4f8ddb3dbd2f21659b"
+      "sha256": "a5123558f5300f568172233d96248aea8f71d2e4a74fc13ebca862c38aca013b"
     },
     {
       "name": "history-off",
@@ -3541,7 +7236,7 @@
         "visual",
         "when"
       ],
-      "sha256": "3fbf0776e96d26346ed6dad38eca87d9d3da60c63163fe614f5a2ef979d83194"
+      "sha256": "0795e1c16b737c9d2235afe3362cdec129963466b1d63abb515b4024bb0ecdc2"
     },
     {
       "name": "image",
@@ -3651,6 +7346,31 @@
       "sha256": "a38ba1f68aa60244bcbe7d10fb342ffd44a8ca318c811d50160d970357abcf83"
     },
     {
+      "name": "issue-refund",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "issue",
+        "label",
+        "meaningful",
+        "redistribution",
+        "refund",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "1fcf3590fce2985107d2f7bf2e9652c589a51ce91bb058b77d74f5a2bac537dc"
+    },
+    {
       "name": "lab",
       "keywords": [
         "lab"
@@ -3687,7 +7407,7 @@
         "lab",
         "research"
       ],
-      "sha256": "23b1c0972fd81711c07409ec51456d78af91375eccd10aa990f0e6d5444578ee"
+      "sha256": "966242ecd64350a82a622397d432c0060cfb563f8491325907cf696c80c5fa20"
     },
     {
       "name": "language",
@@ -3932,7 +7652,7 @@
         "history",
         "manage"
       ],
-      "sha256": "91b8d1dd355b01eaf42eb6399ad1fe59d5fb135523f54c9c950aee60a935220a"
+      "sha256": "a8a58b0d98e9d725db29b3f8027dce744c7daf1007bc82d1b170306e80f31486"
     },
     {
       "name": "map",
@@ -3992,7 +7712,7 @@
         "mark",
         "unread"
       ],
-      "sha256": "50bdcb1c852ee6a1d0b5f002c7da7b51496f2fd99828014a64453bf520ddb0c5"
+      "sha256": "66d97115be2d91626723c9b467db1e4ea73411f472244124ec6c62b175d2b8c2"
     },
     {
       "name": "mask",
@@ -4016,7 +7736,7 @@
         "match",
         "off"
       ],
-      "sha256": "e34adf69df7e3c29848bde0339a4cfb9e4cbcdb4cf5b02b5c710ab4f24c1278d"
+      "sha256": "5af5fccdb2c407241925192a8ebcca5acc706dbe06082796e4c55a9ca95bd86a"
     },
     {
       "name": "maximize",
@@ -4191,6 +7911,14 @@
       "sha256": "bfbb689f2857a759b3ae86fc8c0aa584d79f2f88c2037f989515ed00894c90c8"
     },
     {
+      "name": "microsoft-teams",
+      "keywords": [
+        "microsoft",
+        "teams"
+      ],
+      "sha256": "0fc2003f90d198d10ccce798d9185b971912f01294a70717e2d4ea0284093135"
+    },
+    {
       "name": "minimize",
       "keywords": [
         "minimize"
@@ -4210,7 +7938,7 @@
         "money",
         "off"
       ],
-      "sha256": "d22cbea654f2a9c18af69d92aaf470ccf5bec003425375d11a7db80db05f2417"
+      "sha256": "e46010f3ff63071960b0aeca732e6300701739d63ec25f93d2846afb3cf12a6e"
     },
     {
       "name": "monitor-heart",
@@ -4221,9 +7949,9 @@
       "sha256": "776fc78f773daced41793aabc9aa5db4f72ad69be1c359336b313b660d3a9673"
     },
     {
-      "name": "monitoting",
+      "name": "monitoring",
       "keywords": [
-        "monitoting"
+        "monitoring"
       ],
       "sha256": "d239fe7b08ee8c5a0ea5cbe6c1c4a00729674b7b982f0346e35f04cba5136339"
     },
@@ -4326,7 +8054,7 @@
         "accessible",
         "not"
       ],
-      "sha256": "f0f14c5d8fc2b5375dd9880674ed349447561c009412c54a19e5c6c49fbae1ca"
+      "sha256": "1c2964db808ef8e1d47df069ab33e45691b15423c06c3f0e76f0199232d05c01"
     },
     {
       "name": "not-confidential-user",
@@ -4390,7 +8118,7 @@
         "notifications",
         "off"
       ],
-      "sha256": "459346c7c351fc0b942f770abd7c8e27370c9fd54049cac090a20e4c440f2637"
+      "sha256": "9162413ed3448081b24b471bf266029f4c8a58feccc39c43e516fcd698cda25b"
     },
     {
       "name": "notifications-paused",
@@ -4474,9 +8202,9 @@
       "sha256": "fba14f9053c9e7a360d137e75e4f106c947dd1f8c7b5b5149d996f038005ef87"
     },
     {
-      "name": "opthalmology",
+      "name": "ophthalmology",
       "keywords": [
-        "opthalmology"
+        "ophthalmology"
       ],
       "sha256": "a50b74f45087e835e6f1881e48c55e02eac60b83e67a9b8f0d94ed8ad034e059"
     },
@@ -4570,7 +8298,7 @@
         "day",
         "partly"
       ],
-      "sha256": "d7786cbd8eda50d36e521d03aab43feb93b220e4aabf56f11ae9f5e2bcdd656e"
+      "sha256": "9818ac13ba81f45dd6bd50b96b2b1778b6286772d7c24c7d672e901d7450560a"
     },
     {
       "name": "partly-cloudy-night",
@@ -4579,7 +8307,7 @@
         "night",
         "partly"
       ],
-      "sha256": "53cc3404acc02b5cf5c6c1dac0990d4332f8c2e813b7e6a5ec824f632e6f2821"
+      "sha256": "f1d001011978ab673642736dd3699b2a58257c4a27bacc2ec2c8fec5367a7e4d"
     },
     {
       "name": "patient-education",
@@ -4612,7 +8340,57 @@
         "list",
         "patient"
       ],
-      "sha256": "8f5b1d389bf15f90957aa8d4747011fbfadef47949c95848ed5581a350398b47"
+      "sha256": "7702fe5c424a86e0c186760674a5ddc642a2767b2c7a59a5fc9f313f897c8f2b"
+    },
+    {
+      "name": "patient-payment",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "patient",
+        "payment",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "37d5dbb3848d3969a7bd6336fc518bc88fc535fcaab2047f837f48dca34d0e6a"
+    },
+    {
+      "name": "patient-statement",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "patient",
+        "redistribution",
+        "rights",
+        "statement",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "6d023af8bc564c827f382b681e277cb7da7914f0ebb42b3aa90364b42e67d493"
     },
     {
       "name": "pause",
@@ -4807,7 +8585,7 @@
       "keywords": [
         "pin"
       ],
-      "sha256": "843cebee43e3cbfd41fefcfecbcecb58ba7fecd714fb568b7a3f6c3b92c6b4db"
+      "sha256": "d7f081a64339becd2f6d01918329a28f8d49a21d0c0bef794bf6b78dfec19ad0"
     },
     {
       "name": "play-arrow",
@@ -4873,7 +8651,7 @@
         "partum",
         "post"
       ],
-      "sha256": "439aabfdbd09234ceacfce41f4879466196761cceb20be93d364d4c2dab60a29"
+      "sha256": "6b1f0dc368c8b10904e46bfb6cfcb13e9e60c69aa9919514ef48521d50303a27"
     },
     {
       "name": "pregnant-woman",
@@ -5192,6 +8970,32 @@
       "sha256": "477ea85abced4a6b343fec53a20e80ffafc5626e244f7f12669b52d5efcf461e"
     },
     {
+      "name": "remove-statement-hold",
+      "keywords": [
+        "accessible",
+        "action",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "hold",
+        "label",
+        "meaningful",
+        "redistribution",
+        "remove",
+        "rights",
+        "statement",
+        "status",
+        "this",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "44754e29aa687567af3824b29bf99969f298b7e585fdeeb83393396702713aec"
+    },
+    {
       "name": "reorder",
       "keywords": [
         "reorder"
@@ -5358,14 +9162,14 @@
       "keywords": [
         "routine"
       ],
-      "sha256": "c408cd5736449fc60e659d796aa7406bcae0bad2f34d56c35295bc4612f6b292"
+      "sha256": "1f77285abdd22485dd4736f156cb7ba938b0dfc10793552fadce3bcfc7105bf2"
     },
     {
       "name": "rx",
       "keywords": [
         "rx"
       ],
-      "sha256": "e84ed2a1b52877bebc9b6cba01dda2cb6a520f2c770c5b1ec527084ed3bb0965"
+      "sha256": "dfeeea974f7130020358de9f2ad2d5441047a00c0f35b9e5866edf8dae738b33"
     },
     {
       "name": "rx-card",
@@ -5397,7 +9201,7 @@
       "keywords": [
         "sanitizer"
       ],
-      "sha256": "cd944a9d897c59903174b4e3d8f8b2679bbb476cc59e680f0a501a7d8e566958"
+      "sha256": "4cb8d17e7d71e9462b9a72d0e9c693822d504ecf1095b57c2467ae2dbdf642b3"
     },
     {
       "name": "save",
@@ -5441,7 +9245,7 @@
       "keywords": [
         "school"
       ],
-      "sha256": "8b75cdd9a22ff3993946f9e0e74b4e2300e3a2afc24e15cc5a6a278fd5b01b80"
+      "sha256": "876cf6a8d4df784084b2d769be28ab2a5774507a560ef312707b0aa9eecdf694"
     },
     {
       "name": "screening",
@@ -5486,15 +9290,6 @@
         "send"
       ],
       "sha256": "a803c640ac4a677556fd2ac5732f525ccc906171acf0dd5787a8bab5548bad42"
-    },
-    {
-      "name": "sentimenet-very-satisfied",
-      "keywords": [
-        "satisfied",
-        "sentimenet",
-        "very"
-      ],
-      "sha256": "fd448c9d899d75de3a58f5074fe99aaf394ae5b7fb2ce2b8f50d8d1b384918d9"
     },
     {
       "name": "sentiment-calm",
@@ -5587,6 +9382,15 @@
       "sha256": "ee4a09df907db18ed8c51414aa3b5b49690f6faaf24a7f02c4be1215f4b932e6"
     },
     {
+      "name": "sentiment-very-satisfied",
+      "keywords": [
+        "satisfied",
+        "sentiment",
+        "very"
+      ],
+      "sha256": "fd448c9d899d75de3a58f5074fe99aaf394ae5b7fb2ce2b8f50d8d1b384918d9"
+    },
+    {
       "name": "sentiment-worried",
       "keywords": [
         "sentiment",
@@ -5599,7 +9403,7 @@
       "keywords": [
         "settings"
       ],
-      "sha256": "bad0bde9a3586023e110af07b94a6acd1210f8d5ffdf45f500a0f1dddb1c1f8d"
+      "sha256": "6caf044f0b468e9f5b43bdd62a50b435891fc29d5612a6a03995284ad9a3bb6a"
     },
     {
       "name": "settings-accessibility",
@@ -5607,7 +9411,7 @@
         "accessibility",
         "settings"
       ],
-      "sha256": "bb5faf99e2633fe57f5f18bff97f78a8f24096c498fde889ab8847dc1e4e14ab"
+      "sha256": "7ff3c16acdb75d1ad78c29e0f460ce1418edbbee92410b5e3c8bdb1b0f00c4bb"
     },
     {
       "name": "settings-account-box",
@@ -5655,7 +9459,7 @@
         "short",
         "stay"
       ],
-      "sha256": "2521817ade59da0b7aeadbf280c7cd7e94f8bb8bba5e0d19db29839dc18853cd"
+      "sha256": "69a557e5677ee454937600104696c0af231ca13d5974a2c12fa13d938aca181d"
     },
     {
       "name": "short-text",
@@ -5835,7 +9639,7 @@
         "filled",
         "star"
       ],
-      "sha256": "86a9287907eba82408a02db41c224b3bd99e1e1f0d767b1e4abdcfa92a03a7a5"
+      "sha256": "700ad851c17127d1b64198ea51b7469fcac6e338429a9308d3ce5aa6b84ba596"
     },
     {
       "name": "star-unfilled",
@@ -5843,14 +9647,14 @@
         "star",
         "unfilled"
       ],
-      "sha256": "cc22d76db0d3fe68011896418ef4ed1fbf9a5a06f9f66261bd53ad433061d071"
+      "sha256": "93e7ac223dcb123661535718e9553148c067f598f183e6f0152108d8a8cda4ff"
     },
     {
       "name": "stethoscope",
       "keywords": [
         "stethoscope"
       ],
-      "sha256": "b8c067a675e6a91a429f5bc2cb83739f467e7be1f13a7c103fb3a8d865061d10"
+      "sha256": "20b58cfb7a22f247bf116c36ad239bfa5fd00b8e971a4ed1334386287f2cba89"
     },
     {
       "name": "stop",
@@ -5909,7 +9713,7 @@
         "account",
         "supervisor"
       ],
-      "sha256": "8e1138726fbcd98ec2f3e4d8bf5c4978a779a55214c06d9c858bf8223682ac73"
+      "sha256": "b37b4132b5fc632432af37b8fd29595287b76b8a8ff87dd77c1619fb1e31716b"
     },
     {
       "name": "support-agent",
@@ -5981,11 +9785,11 @@
       "sha256": "96aff3d4dba2400c9e515231217067f3571e2ed82d13e745a0013320e307de50"
     },
     {
-      "name": "syrings",
+      "name": "syringe",
       "keywords": [
-        "syrings"
+        "syringe"
       ],
-      "sha256": "8eabc4d8995d86190371cb9a55d8a2193d87ca149834f43655c37724c55213d9"
+      "sha256": "b8a932cc6fededad9319dc994bf2c537de6154a6753bc94eecdb014f5abc88a0"
     },
     {
       "name": "table",
@@ -6015,7 +9819,7 @@
         "decrease",
         "text"
       ],
-      "sha256": "67c9baf911afcb9d51fa03bdaddc8cb09235c687bb20e98a473fb530a357b8ed"
+      "sha256": "be433dafb29719a065ad9ee8b8dd8494c27a408a06cc1b2a1ada5678746e399b"
     },
     {
       "name": "text-increase",
@@ -6023,7 +9827,7 @@
         "increase",
         "text"
       ],
-      "sha256": "43b195bec1ba027600c1bae2c57438b0e4c3125130af03936000155186d3c545"
+      "sha256": "92cdab1151b1b858e0aa908efae8995310a3711951cf10fa940127c5657d7c29"
     },
     {
       "name": "thumbs-down-selected",
@@ -6073,7 +9877,7 @@
       "keywords": [
         "tibia"
       ],
-      "sha256": "ee6d1d9dcb19f66b264e3c53b8227d52fe7e7f251b409f1894b0aed689cf741f"
+      "sha256": "735a4151509b26fddfa379048085e4ed3fbfbe15699db5d17448b187c8a56522"
     },
     {
       "name": "time-auto",
@@ -6104,6 +9908,32 @@
         "today"
       ],
       "sha256": "3d53842310a9933cb2939fb71c8f40bb05d07fc6ea3fc37c6f9cdc9f5b5f5271"
+    },
+    {
+      "name": "transfer-to-agent",
+      "keywords": [
+        "accessible",
+        "action",
+        "agent",
+        "and",
+        "asset",
+        "attribution",
+        "before",
+        "communicates",
+        "confirm",
+        "label",
+        "meaningful",
+        "redistribution",
+        "rights",
+        "status",
+        "this",
+        "to",
+        "transfer",
+        "use",
+        "visual",
+        "when"
+      ],
+      "sha256": "43db66b6ed5886d0d73bed0ff3e9784ba6d0a2532dc4cb09f3e4c010b538d369"
     },
     {
       "name": "transgender",
@@ -6204,7 +10034,7 @@
       "keywords": [
         "update"
       ],
-      "sha256": "b0beb296e68e1b67bd514a7eb4ccbb879e690f14a672cdc0d4184d68b1ce3d8f"
+      "sha256": "952b9eb3c8448a01661ad5c6622ff4f6b26e3bcb9ec635ad47009462b7e89f1f"
     },
     {
       "name": "update-disabled",
@@ -6234,14 +10064,14 @@
       "keywords": [
         "uppercase"
       ],
-      "sha256": "cb1b217fcb942e01290cd3b4bb1394500aadd30e41e1bd195c4cf5bbb660dad5"
+      "sha256": "2c6b4e6e99eabadde3caf9bcda2c5cb00962569dc393b7f4e340a5bcc52638fb"
     },
     {
       "name": "urology",
       "keywords": [
         "urology"
       ],
-      "sha256": "a4962b6e09462b9a9987a09057a4c29828af09481c8ddb98235ef2292f7d1185"
+      "sha256": "ef79b6330f80a0d90f8947b7d4107b424969a79b1b3042267d19b728bff4d31d"
     },
     {
       "name": "user-shield-orange",
@@ -6257,14 +10087,14 @@
       "keywords": [
         "vaccines"
       ],
-      "sha256": "cf7e5a90cce4ca630f31d797e8c64e3d69c9ecf09dcf89c7913cc3e019896c4b"
+      "sha256": "bb9f5044f04284975441a7faac45472056aa0c7d65b5b86740080cade242ab8e"
     },
     {
       "name": "verified",
       "keywords": [
         "verified"
       ],
-      "sha256": "dd11ed16dcf8001a6394c35d885c8d9fa213813e92b4f93fc790d5f3a20beff8"
+      "sha256": "84d5d681c198ff6e474ca5d1fcd5a51eeb40f5f35cd363f2aa70cce4ef995a88"
     },
     {
       "name": "verified-off",
@@ -6272,7 +10102,7 @@
         "off",
         "verified"
       ],
-      "sha256": "d6e6649e451e0a8774b07b582a7b90b918b36a3f78bdd46f46c411f8ef00f9bb"
+      "sha256": "4d4fe3e62b22cf2bb031cbdd9c2c4c9a4edfc42239dcbcdc2537e16e453771de"
     },
     {
       "name": "verified-user",
@@ -6353,7 +10183,7 @@
       "keywords": [
         "visibility"
       ],
-      "sha256": "9e6c93eb019f82680e9af072d0ab59550e65e05ac0ae46d49b3498047b2da913"
+      "sha256": "a1b1a70befe06a281e051d930aef578d616c9f7b502dee4429ed7a5ce93461d3"
     },
     {
       "name": "visibility-lock",
@@ -6361,7 +10191,7 @@
         "lock",
         "visibility"
       ],
-      "sha256": "9d96f937712cf468af34165713df6dc6655f957004557960b9c1dcca313b9cb3"
+      "sha256": "908dd8004955ce3cdd48a82fa00e00bd15f3fa2fa111dc221528f7864248bc4f"
     },
     {
       "name": "visibility-off",
@@ -6369,7 +10199,7 @@
         "off",
         "visibility"
       ],
-      "sha256": "fa8ac9292a6c5d08d7c1bc0aa4f39aefa20434e9e7a94848d5d78d4e6590b6f6"
+      "sha256": "8ab9f0aa4c70e62a15511bc0cf85e9f12ac1e5ad183d81c88fb4c1ba646deb87"
     },
     {
       "name": "vision",
@@ -6384,7 +10214,7 @@
         "signs",
         "vital"
       ],
-      "sha256": "dfd6801b8f3fcd47dcf0095d2f9ac22c3602d90f1938ce6369aeb31f2b6bc6be"
+      "sha256": "a55fdfafa97fc3a2accb8034768885342bd2a7d95ed49bc9ebc2caa3579e4dd0"
     },
     {
       "name": "voice-chat",
@@ -6399,7 +10229,7 @@
       "keywords": [
         "voicemail"
       ],
-      "sha256": "e5b516e320facabf0b5c646ab61427bde8cbd8dccbd8ad2032f8299be2647e64"
+      "sha256": "ed92d0572701afdf535fe360cafc271906043e774a8ce78c29c8458936cea46e"
     },
     {
       "name": "volume-down",
@@ -6455,9 +10285,9 @@
       "sha256": "e912fc66ffa799899524e105ac84263b806a69dea77e7670c961f0c0b7291187"
     },
     {
-      "name": "warning-oof",
+      "name": "warning-off",
       "keywords": [
-        "oof",
+        "off",
         "warning"
       ],
       "sha256": "13c7c928dc093f4f99272c00c4275f38aed82efbde3b1c492379529fec4eb30f"
@@ -6579,7 +10409,7 @@
         "location",
         "wrong"
       ],
-      "sha256": "7b412eda424c3c656856a1f8565395ea838c2a7b6911082036b58b19ea4d1938"
+      "sha256": "a8d58e123d021c8d4924cbcd3522d8813b0364c7c05e4102f28d1f68935fd64e"
     },
     {
       "name": "zoom-in",
@@ -6587,7 +10417,7 @@
         "in",
         "zoom"
       ],
-      "sha256": "eab3265c6020c19ebf00502e740ba04500ce7d518d291d02b19c4459f59155d2"
+      "sha256": "1ee1d3d55f41dd0457e8a70e93b2880dbd02697d524782d080f22c44e62dfc7b"
     },
     {
       "name": "zoom-out",
@@ -6595,31 +10425,42 @@
         "out",
         "zoom"
       ],
-      "sha256": "20066b64fb4aa17a3b7c5f305bfcd30d568332cd6e69e9dc48fac6e88144e83f"
+      "sha256": "e49916e627579bdfe0aa84e7126143b2c554b576f18aa02daad2a0fb628091cc"
     }
   ],
-  "deprecated": {},
-  "retired": {
+  "deprecated": {
     "alert-warning": null,
     "check-circle": null,
+    "chief-compliant": "chief-complaint",
     "close-x": null,
     "document": null,
     "download-tray": null,
+    "dummy": null,
     "edit-pencil": null,
     "filter-funnel": null,
     "gear-old": "settings-gear",
     "info-circle": null,
-    "legacy-search": "search-magnifier",
     "plans": null,
-    "preg-list": null,
+    "preg-list": "pregnant-woman",
     "search-magnifier": null,
     "settings-gear": null,
     "sync-refresh": null,
-    "t-inj": null,
-    "vitals": null,
+    "t-inj": "syringe",
+    "vitals": "stethoscope",
     "web-encounter": "web-encounter-enabled"
   },
+  "retired": {
+    "legacy-search": "search-magnifier"
+  },
   "verifiedRequestIds": [
+    "ICON-REQ-20261217-40EC60",
+    "ICON-REQ-20261217-7E1E73",
+    "ICON-REQ-20261217-7F7AFD",
+    "ICON-REQ-20261217-89A615",
+    "ICON-REQ-20261217-AFF066",
+    "ICON-REQ-20261217-DF83EA",
+    "ICON-REQ-20261223-122B56",
+    "ICON-REQ-20261223-382ECA",
     "WRIKE-90481224"
   ]
 }
