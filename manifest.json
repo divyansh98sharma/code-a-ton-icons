@@ -1,7 +1,7 @@
 {
-  "version": "3.1.0",
-  "releasedAt": "2026-12-28T11:18:59.257Z",
-  "contentHash": "a2df1de9c6b01b011b7f22bcea97639f3b7085ba85acc11b933f61e505d5d1ae",
+  "version": "3.1.1",
+  "releasedAt": "2026-12-28T11:28:36.016Z",
+  "contentHash": "fbb22a1805a6dffef3f5f9c4b5939050ae5ef4a39c9499e689576de0b6098387",
   "activeIcons": [
     {
       "name": "accessible",
